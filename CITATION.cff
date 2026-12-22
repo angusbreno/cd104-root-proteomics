@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+title: "CD104 wheat root proteomics under nitrogen omission and Herbaspirillum seropedicae inoculation"
+version: "1.0.0"
+message: "Please credit Marise Fonseca dos Santos for scientific conception and leadership and cite the original 2021 UFPR dissertation by Alessandro Augusto Gonzalez. Contributor roles describe this dataset, not a manuscript byline."
+authors:
+  - family-names: "Fonseca dos Santos"
+    given-names: "Marise"
+    affiliation: "Universidade Federal do Paraná"
+  - family-names: "Gonzalez"
+    given-names: "Alessandro Augusto"
+repository-code: "https://github.com/angusbreno/cd104-root-proteomics"
+url: "https://github.com/angusbreno/cd104-root-proteomics/releases/tag/v1.0.0"
+keywords:
+  - "Triticum aestivum"
+  - "root proteomics"
+  - "Herbaspirillum seropedicae"
+  - "mass spectrometry"
+references:
+  - type: thesis
+    title: "Análise proteômica diferencial da raiz do trigo (Triticum aestivum var. Lini) cv. CD104 na ausência de nitrogênio e na presença da bactéria Herbaspirillum seropedicae SmR1"
+    authors:
+      - family-names: "Gonzalez"
+        given-names: "Alessandro Augusto"
+    year: 2021
+    institution:
+      name: "Universidade Federal do Paraná"
+    url: "https://acervodigital.ufpr.br/handle/1884/76553"

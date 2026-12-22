@@ -1,0 +1,91 @@
+familia	enzima	biologica	condicao	peptideos_distintos	corridas_com_sinal
+GS	Glutamina sintetase	B1	CN_B	17	2
+GS	Glutamina sintetase	B3	CN_B	15	2
+GS	Glutamina sintetase	B4	CN_B	18	2
+GS	Glutamina sintetase	A1	SN_A	13	2
+GS	Glutamina sintetase	A3	SN_A	16	2
+GS	Glutamina sintetase	A4	SN_A	16	2
+GS	Glutamina sintetase	C1	SNI_C	15	2
+GS	Glutamina sintetase	C2	SNI_C	14	2
+GS	Glutamina sintetase	C4	SNI_C	17	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	B1	CN_B	13	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	B3	CN_B	10	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	B4	CN_B	12	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	A1	SN_A	3	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	A3	SN_A	6	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	A4	SN_A	6	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	C1	SNI_C	6	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	C2	SNI_C	6	2
+GOGAT_Fd	Glutamato sintase dependente de ferredoxina	C4	SNI_C	4	2
+GOGAT_NADH	Glutamato sintase dependente de NADH	B1	CN_B	1	1
+GOGAT_NADH	Glutamato sintase dependente de NADH	B3	CN_B	2	2
+GOGAT_NADH	Glutamato sintase dependente de NADH	B4	CN_B	1	1
+GOGAT_NADH	Glutamato sintase dependente de NADH	A1	SN_A	0	0
+GOGAT_NADH	Glutamato sintase dependente de NADH	A3	SN_A	0	0
+GOGAT_NADH	Glutamato sintase dependente de NADH	A4	SN_A	0	0
+GOGAT_NADH	Glutamato sintase dependente de NADH	C1	SNI_C	2	2
+GOGAT_NADH	Glutamato sintase dependente de NADH	C2	SNI_C	0	0
+GOGAT_NADH	Glutamato sintase dependente de NADH	C4	SNI_C	0	0
+GDH	Glutamato desidrogenase	B1	CN_B	21	2
+GDH	Glutamato desidrogenase	B3	CN_B	20	2
+GDH	Glutamato desidrogenase	B4	CN_B	21	2
+GDH	Glutamato desidrogenase	A1	SN_A	19	2
+GDH	Glutamato desidrogenase	A3	SN_A	18	2
+GDH	Glutamato desidrogenase	A4	SN_A	20	2
+GDH	Glutamato desidrogenase	C1	SNI_C	19	2
+GDH	Glutamato desidrogenase	C2	SNI_C	16	2
+GDH	Glutamato desidrogenase	C4	SNI_C	19	2
+NiR	Nitrito redutase dependente de ferredoxina	B1	CN_B	9	2
+NiR	Nitrito redutase dependente de ferredoxina	B3	CN_B	8	2
+NiR	Nitrito redutase dependente de ferredoxina	B4	CN_B	9	2
+NiR	Nitrito redutase dependente de ferredoxina	A1	SN_A	0	0
+NiR	Nitrito redutase dependente de ferredoxina	A3	SN_A	0	0
+NiR	Nitrito redutase dependente de ferredoxina	A4	SN_A	0	0
+NiR	Nitrito redutase dependente de ferredoxina	C1	SNI_C	0	0
+NiR	Nitrito redutase dependente de ferredoxina	C2	SNI_C	0	0
+NiR	Nitrito redutase dependente de ferredoxina	C4	SNI_C	0	0
+NR	Nitrato redutase	B1	CN_B	0	0
+NR	Nitrato redutase	B3	CN_B	0	0
+NR	Nitrato redutase	B4	CN_B	0	0
+NR	Nitrato redutase	A1	SN_A	0	0
+NR	Nitrato redutase	A3	SN_A	0	0
+NR	Nitrato redutase	A4	SN_A	0	0
+NR	Nitrato redutase	C1	SNI_C	0	0
+NR	Nitrato redutase	C2	SNI_C	0	0
+NR	Nitrato redutase	C4	SNI_C	0	0
+AS	Asparagina sintetase	B1	CN_B	2	2
+AS	Asparagina sintetase	B3	CN_B	2	2
+AS	Asparagina sintetase	B4	CN_B	1	1
+AS	Asparagina sintetase	A1	SN_A	0	0
+AS	Asparagina sintetase	A3	SN_A	0	0
+AS	Asparagina sintetase	A4	SN_A	0	0
+AS	Asparagina sintetase	C1	SNI_C	0	0
+AS	Asparagina sintetase	C2	SNI_C	0	0
+AS	Asparagina sintetase	C4	SNI_C	0	0
+AMT	Transportador de amônio	B1	CN_B	2	2
+AMT	Transportador de amônio	B3	CN_B	2	2
+AMT	Transportador de amônio	B4	CN_B	1	2
+AMT	Transportador de amônio	A1	SN_A	2	2
+AMT	Transportador de amônio	A3	SN_A	2	2
+AMT	Transportador de amônio	A4	SN_A	2	2
+AMT	Transportador de amônio	C1	SNI_C	3	2
+AMT	Transportador de amônio	C2	SNI_C	2	2
+AMT	Transportador de amônio	C4	SNI_C	3	2
+AlaAT	Alanina aminotransferase	B1	CN_B	22	2
+AlaAT	Alanina aminotransferase	B3	CN_B	20	2
+AlaAT	Alanina aminotransferase	B4	CN_B	17	2
+AlaAT	Alanina aminotransferase	A1	SN_A	17	2
+AlaAT	Alanina aminotransferase	A3	SN_A	16	2
+AlaAT	Alanina aminotransferase	A4	SN_A	20	2
+AlaAT	Alanina aminotransferase	C1	SNI_C	21	2
+AlaAT	Alanina aminotransferase	C2	SNI_C	20	2
+AlaAT	Alanina aminotransferase	C4	SNI_C	22	2
+AspAT	Aspartato aminotransferase	B1	CN_B	35	2
+AspAT	Aspartato aminotransferase	B3	CN_B	35	2
+AspAT	Aspartato aminotransferase	B4	CN_B	32	2
+AspAT	Aspartato aminotransferase	A1	SN_A	30	2
+AspAT	Aspartato aminotransferase	A3	SN_A	29	2
+AspAT	Aspartato aminotransferase	A4	SN_A	30	2
+AspAT	Aspartato aminotransferase	C1	SNI_C	33	2
+AspAT	Aspartato aminotransferase	C2	SNI_C	33	2
+AspAT	Aspartato aminotransferase	C4	SNI_C	36	2

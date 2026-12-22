@@ -6,7 +6,13 @@ const browser=await chromium.launch({headless:true,executablePath:process.env.CH
 const pc=await browser.newPage({viewport:{width:1430,height:932},acceptDownloads:true});pc.setDefaultTimeout(4200);
 const errors=[];pc.on("pageerror",e=>{errors.push(e);console.log(e)});pc.on("request",r=>{if(r.url().startsWith("http"))errors.push(r.url())});
 const click=s=>pc.locator(s).first().click(),grab=async n=>{await pc.waitForTimeout(415);await pc.screenshot({path:dest+n+'.png'});assert.equal(await pc.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)};
-const nav=async s=>{await click('nav a[href="#'+s+'"]');await pc.waitForURL(url+'#'+s)};
+const nav=async s=>{
+ const direct=pc.locator('#nav .navUnit>a[href="#'+s+'"]');
+ if(await direct.isVisible())await direct.click();
+ else if(await pc.locator('#allPages').isVisible()){await click('#allPages');await click('.siteIndex a[href="#'+s+'"]')}
+ else {const item=pc.locator('.navList a[href="#'+s+'"]');await item.locator('../..').locator('button').click();await item.click()}
+ await pc.waitForURL(url+'#'+s)
+};
 try{
 await pc.goto(url);await pc.locator('#space').waitFor();await grab('pagina');await click('[data-act=rotate]');await click('[data-act=flat]');await click('[data-act=reset]');
 await click('[data-reg="B+A+C"]');await pc.locator('#tot').waitFor();await grab('vennp');

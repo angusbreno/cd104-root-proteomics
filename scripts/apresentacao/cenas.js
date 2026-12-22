@@ -59,7 +59,7 @@ function scenarios(){
  const guide=story.map((s,i)=>'<button type="button" data-scene="'+i+'"><small>'+two(i+1)+'</small>'+s.name+'</button>').join('');
  root.innerHTML='<div class="showcase">'+heading('Entre a raiz e a bactéria','Raízes de trigo CD104 · Reanálise dos mesmos dados da dissertação da UFPR (2021).')+
  '<div class="chapters" aria-label="Cenas">'+guide+'</div><section class="panel cinema"><div class="cinemaview">'+
- '<div class="showframe"><canvas id="bio" width="1600" height="920" role="img"></canvas></div>'+
+ '<div class="showframe"><div class="sceneImage"><canvas id="bio" width="1600" height="920" role="img"></canvas></div><small class="sceneHint">Deslize a cena para os lados</small><div class="zoomScene"><button id="sceneZoom" aria-pressed="false">Ampliar cena</button><button id="scenePlay"></button></div></div>'+
  '<div class="script"><div id="stepcopy" aria-live="polite" aria-atomic="true"></div><div id="links"></div></div></div>'+
  '<div class="scenecontrol"><div class="parts"></div><div class="seek"><button id="play">Pausar</button><input aria-label="Posição na cena" type="range" id="time" min="0" max="'+duration*100+'" value="0"><span id="clock"></span>'+
  '<button id="restart" title="Voltar ao início desta cena">Reiniciar</button><select id="speed" aria-label="Velocidade"><option value="0.5">0,5×</option><option selected value="1">1×</option><option value="1.5">1,5×</option></select>'+
@@ -84,7 +84,7 @@ function scenarios(){
   if(phase!==i)updateStep(i);
   $('#time').value=Math.round(t*100);$('#time').setAttribute('aria-valuetext',Math.floor(t)+' de '+duration+' segundos');
   $('#clock').textContent='0:'+two(Math.floor(t))+' / 0:'+duration;
-  $('#play').textContent=on?'Pausar':t>=duration?'Rever':'Reproduzir';
+  $('#scenePlay').textContent=$('#play').textContent=on?'Pausar':t>=duration?'Rever':'Reproduzir';
   paint(story[scene].parts[i].art,(t-i*partSeconds)/partSeconds);
  }
  function chapter(i,auto){
@@ -103,6 +103,14 @@ function scenarios(){
  }
  $('#time').oninput=e=>{on=false;t=Number(e.target.value)/100;render()};
  $('#play').onclick=()=>{if(t>=duration)t=0;on=!on;render()};
+ $('#scenePlay').onclick=()=>$('#play').click();
+ $('#sceneZoom').onclick=e=>{
+  const zoom=$('.showframe').classList.toggle('zoomed'),el=$('.sceneImage');
+  e.currentTarget.setAttribute('aria-pressed',String(zoom));
+  e.currentTarget.textContent=zoom?'Ajustar cena':'Ampliar cena';
+  el.scrollLeft=0;
+  if(zoom)el.scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'})
+ };
  $('#speed').onchange=e=>speed=+e.target.value;
  $('#restart').onclick=()=>chapter(scene,!reduce);
  $('#advance').onclick=()=>chapter((scene+1)%story.length,!reduce);

@@ -66,7 +66,7 @@ function functionsView(){
     csvHead=['Código','Categoria',...head,'B norm.','A norm.','C norm.'];
     csvRows=v.map(x=>[sel,locTitle(sel),x.key,x.title,x.member,...x.nums,...x.areas]);
     $('#nShown').textContent=f(v.length)+' registros';
-    $('#results').innerHTML=v.length?tbl(head,v.map(x=>clickrow((multi?'g':'p')+x.key,idcell(x.key)+'<td class="name">'+esc(x.title)+'</td><td>'+x.member+'</td>'+columns(x.nums,n=>n+'/3'))).join('')):empty;
+    $('#results').innerHTML=v.length?tbl(head,v.map(x=>clickrow((multi?'g':'p')+x.key,idcell(x.key)+'<td class="name">'+esc(x.title)+'</td><td>'+x.member+'</td>'+columns(x.nums,n=>n+'/3'))).join('')):empty;labelRecords();
    }
    $('#query').oninput=e=>{query=e.target.value;detailRows()};detailRows()
  }

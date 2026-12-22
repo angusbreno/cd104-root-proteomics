@@ -52,7 +52,7 @@ function venn(home=false){
  return s+'</svg></div>'
 }
 function vennPanel(home){
- return '<section class="panel vside">'+box(home?'Proteínas compartilhadas':'Detecções por região',lim===2?'404 proteínas vegetais em ≥ 2 de 3 réplicas.':'502 proteínas vegetais em ≥ 1 de 3 réplicas.',home?button('go:venn','Explorar ↗','bare'):'')+venn(home)+(home?'':'<div class="menu">'+button('outside',lim===2?'98 abaixo do critério':'0 abaixo do critério',region==='Fora'?'active':'')+(lim===2?button('vennpdf','Índice PDF ↓'):'')+'</div>')+'<div class="note">Clique na região para ver as identidades. A área dos círculos é esquemática.</div></section>'
+ return '<section class="panel vside">'+box(home?'Proteínas compartilhadas':'Detecções por região',lim===2?'404 proteínas vegetais em ≥ 2 de 3 réplicas.':'502 proteínas vegetais em ≥ 1 de 3 réplicas.',home?button('go:venn','Explorar ↗','bare'):'')+venn(home)+(home?'':'<div class="menu">'+button('outside',lim===2?'98 abaixo do critério':'0 abaixo do critério',region==='Fora'?'active':'')+(lim===2?button('vennpdf','Índice PDF ↓'):'')+'</div>')+(home?'':button('viewIDs','Ver identidades · '+f(D.venn['Planta'+lim][region]??(lim===2?98:0))+' ↓','vennID'))+'<div class="note">Selecione uma região para ver as identidades. A área dos círculos é esquemática.</div></section>'
 }
 function overview(){
  root.innerHTML=heading('Proteoma das raízes de trigo','Três tratamentos · Nove amostras biológicas · 18 medições · Referência ampliada')+
@@ -95,7 +95,7 @@ function plot3d(){
    labels.push([x+a,y+b]);ln([x+a*.45,y+b*.45],[x+a*.72,y+b*.72],colors[k]+'99');ctx.font='bold 12px -apple-system,Arial';ctx.fillStyle=colors[k];ctx.fillText(id,x+a,y+b+4);p.label=[x+a,y+b]
   }
  }
- function render(t){if(!cv.isConnected)return;if(auto&&!drag&&!flat&&!hover&&t-last>32){turn+=.0024;last=t;draw()}tick=requestAnimationFrame(render)}
+ function render(t){if(!cv.isConnected)return;if(auto&&!drag&&!flat&&!hover&&!drawer.open&&!document.hidden&&t-last>32){turn+=.0024;last=t;draw()}tick=requestAnimationFrame(render)}
  function update(){btn('rotate').textContent=auto?'Pausar':'Girar';btn('flat').textContent=flat?'3D':'2D';btn('rotate').disabled=flat;$('#axes').textContent=flat?'PC1 42,3%   /   PC2 31,2%':'PC1 42,3%   /   PC2 31,2%   /   PC3 12,6%';$('.pca .top p').textContent=flat?'PCA de 139 perfis · 73,5% da variação em dois eixos':'PCA de 139 perfis · 86,1% da variação em três eixos';draw()}
  btn('rotate').onclick=()=>{auto=!auto;update()};btn('reset').onclick=()=>{turn=-.48;tilt=.34;flat=false;auto=false;update()};btn('flat').onclick=()=>{flat=!flat;turn=flat?0:-.48;tilt=flat?0:.34;auto=false;update()};
  const under=e=>{let r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;return [...stored].reverse().find(p=>Math.hypot(x-p.u,y-p.v)<12||Math.hypot(x-p.label[0],y-p.label[1])<13)};
@@ -121,8 +121,8 @@ function listView(){
  if($('#kind'))$('#kind').onchange=e=>{kind=e.target.value;rowsLimit=75;refresh()}
  }else if(page==='mapa'){
  root.innerHTML=heading('Mapa de calor','Perfis com valores nas nove amostras. Cada linha é padronizada em relação à própria média.')+
- '<div class="options">'+switches('how',[['24','24 de maior variação'],['all','Todos os 139 perfis']],how)+search()+button('csv','Matriz CSV ↓')+'</div>'+
- '<section class="panel">'+box('Abundância relativa','<span id="tot" aria-live="polite"></span> · Selecione uma proteína para consultar suas intensidades.','<div class="keyline">−2 <i class="scale"></i> +2 desvios</div>')+'<div style="height:17px"></div><div id="results"></div><div class="note">Os tons azuis indicam valores menores e os alaranjados, maiores que a média da linha. A cor é limitada a ±2 e o valor de Z é mostrado em cada célula.</div></section>'
+ '<div class="options">'+switches('how',[['24','24 de maior variação'],['all','Todos os 139 perfis']],how)+search('Buscar proteína')+button('csv','Matriz CSV ↓')+'</div>'+
+ '<section class="panel">'+box('Abundância relativa','<span id="tot" aria-live="polite"></span> · Selecione uma proteína para consultar suas intensidades.','<div class="keyline">−2 <i class="scale"></i> +2 desvios</div>')+'<div style="height:17px"></div><div id="results"></div><div class="note">Os tons azuis indicam valores menores e os alaranjados, maiores que a média da linha. A cor é limitada a ±2 e os valores de Z estão disponíveis na matriz.</div></section>'
  }else{
  root.innerHTML=heading('Comparações dos tratamentos','187 proteínas vegetais com abundância relativa em pelo menos duas amostras de cada condição.')+
  '<div class="options">'+switches('pair',[[0,'A / B · Retirada de N'],[1,'C / A · Inoculação'],[2,'C / B · Comparação com o controle']],pair)+button('csv','Exportar CSV ↓')+'</div><section class="panel"><div id="plot"></div>'+
@@ -160,12 +160,12 @@ function refresh(){
  }
  shown=rows;$('#tot').textContent=f(rows.length)+(page==='grupos'?' registros':rows.length===1?' proteína':' proteínas')+(page==='venn'?' · Peptídeos únicos no estudo e réplicas com identificação em B, A e C.':'');
  const n=page==='mapa'?200:rowsLimit;
- $('#results').innerHTML=!rows.length?empty:(page==='mapa'?heatTable(rows):tbl(head,rows.slice(0,n).map(render).join('')))+(rows.length>n?button('more','Mostrar mais · '+n+' de '+f(rows.length),'more'):'');
+ $('#results').innerHTML=!rows.length?empty:(page==='mapa'?heatTable(rows):tbl(head,rows.slice(0,n).map(render).join('')))+(rows.length>n?button('more','Mostrar mais · '+n+' de '+f(rows.length),'more'):'');labelRecords();
 }
 function matchProtein(a){return !query||hit([a,prot[a][1],prot[a][3],prot[a][20],prot[a][21],...D.pep[a].map(t=>t[0])].join(' '))}
 function heatTable(rows){
  function cell(v){const end=v<0?[40,99,195]:[220,103,41],k=Math.min(1,Math.abs(v)/2);let rgb=[212,222,235].map((z,i)=>Math.round(z*(1-k)+end[i]*k));return '<td class="value"><div style="background:rgb('+rgb.join(',')+');color:'+(v< -1.18?'white':'#10212a')+'">'+f(v,2)+'</div></td>'}
- return tbl(['Acesso','Proteína',...samples],rows.map(r=>clickrow('p'+r[0],idcell(r[0])+'<td class="name">'+esc(r[2])+'</td>'+r.slice(3).map(cell).join(''))).join(''),'hm')
+ return visualTools('heat')+tbl(['Acesso','Proteína',...samples],rows.map(r=>clickrow('p'+r[0],idcell(r[0])+'<td class="name">'+esc(r[2])+'</td>'+r.slice(3).map(cell).join(''))).join(''),'hm')
 }
 function volcano(data){
  let lo=data.filter(r=>r[3]<0&&r[7]<.05).length,hi=data.filter(r=>r[3]>0&&r[7]<.05).length;
@@ -178,7 +178,7 @@ function volcano(data){
  let color=r[7]<.05?(r[3]>0?'#ffa15e':'#74b7ff'):'#698493';
  s+='<circle data-open="p'+r[0]+'" data-info="'+esc(r[0]+' · '+r[1]+' / '+f(r[4],2)+'×')+'" cx="'+X(r[3])+'" cy="'+Y(-Math.log10(r[7]))+'" r="'+(r[7]<.05?5:3.4)+'" fill="'+color+'" opacity="'+(matchProtein(r[0])?'.9':'.14')+'"/>'
  }
- $('#plot').innerHTML=box('Abundância diferencial · '+data[0][2],'q ajustado entre todos os pares. Selecione um ponto para abrir os dados.','<div class="legend"><span style="color:var(--b)">'+lo+' menores</span><span style="color:var(--a)">'+hi+' maiores</span></div>')+'<div class="plot">'+s+'</svg></div>'
+ $('#plot').innerHTML=box('Abundância diferencial · '+data[0][2],'q ajustado entre todos os pares. Selecione um ponto para abrir os dados.','<div class="legend"><span style="color:var(--b)">'+lo+' menores</span><span style="color:var(--a)">'+hi+' maiores</span></div>')+visualTools('plot')+'<div class="plot">'+s+'</svg></div>'
 }
 function bars(vs){const max=Math.max(...vs.map(x=>x||0),1);return '<div class="bars">'+vs.map((v,i)=>'<section class="'+T[i].toLowerCase()+'"><small>'+T[i]+' · '+label[i]+'</small><div class="bar"><i style="width:'+100*(v||0)/max+'%"></i></div><b class="accent">'+f(v)+'</b></section>').join('')+'</div>'}
 function showProtein(id){
@@ -190,8 +190,9 @@ function showProtein(id){
  s+='<h3>Intensidade normalizada</h3>'+bars(p.slice(4,7))+'<small>Média geométrica das áreas disponíveis. O traço indica ausência de medida.</small>';
  s+='<h3>Identificação por tratamento</h3>'+tbl(['Grupo','Réplicas','Peptídeos','Únicos','Cobertura'],T.map((k,j)=>'<tr><td class="left">'+k+'</td><td class="left">'+v[2+4*j]+'/3</td><td>'+v[3+4*j]+'</td><td>'+v[4+4*j]+'</td><td>'+pct(v[5+4*j])+'</td></tr>').join(''));
  s+='<h3>Peptídeos exclusivos</h3><p>Os valores indicam o número de réplicas biológicas com a sequência.</p>'+tbl(['Sequência','B','A','C'],D.pep[id].map(x=>'<tr><td class="sequence left">'+esc(x[0])+'</td>'+columns(x.slice(1),v=>v+'/3')+'</tr>').join(''));
- s+='<h3>Áreas nas nove amostras</h3>'+tbl(['Amostra','Área normalizada','Únicos'],samples.map((b,i)=>'<tr><td class="left accent '+b[0].toLowerCase()+'">'+b+'</td><td class="left">'+f(a[i+2])+'</td><td>'+a[i+11]+'</td></tr>').join(''));
- if(sum.length)s+='<h3>Comparações</h3>'+tbl(['Par','Razão','IC 95%','q ajustado'],sum.map(t=>'<tr><td class="left">'+t[2]+'</td><td class="left">'+f(t[4],2)+'</td><td>'+f(t[5],2)+' – '+f(t[6],2)+'</td><td>'+esc(qval(t[7]))+'</td></tr>').join(''));
+ const profile=allhm.find(r=>r[0]===id);
+ s+='<h3>Áreas nas nove amostras</h3>'+tbl(['Amostra','Área normalizada','Únicos',...(profile?['Z']:[])],samples.map((b,i)=>'<tr><td class="left accent '+b[0].toLowerCase()+'">'+b+'</td><td class="left">'+f(a[i+2])+'</td><td>'+a[i+11]+'</td>'+(profile?'<td>'+f(profile[i+3],2)+'</td>':'')+'</tr>').join(''));
+ if(profile)s+='<p>Z mostra quantos desvios-padrão a medida se afasta da média do perfil relativo.</p>';if(sum.length)s+='<h3>Comparações</h3>'+tbl(['Par','Razão','IC 95%','q ajustado'],sum.map(t=>'<tr><td class="left">'+t[2]+'</td><td class="left">'+f(t[4],2)+'</td><td>'+f(t[5],2)+' – '+f(t[6],2)+'</td><td>'+esc(qval(t[7]))+'</td></tr>').join(''));
  else s+='<p>Sem teste diferencial neste painel. Exige origem vegetal e perfil relativo em pelo menos duas amostras de cada condição.</p>';
  showDrawer('Proteína · '+id,s+annotations([id]))
 }
@@ -224,10 +225,83 @@ function method(){
  ];
  root.innerHTML=heading('Como ler os dados','Critérios de inclusão, medidas e limites da comparação.')+'<div class="copygrid">'+items.map(([h,t])=>'<section class="panel pad"><h2>'+h+'</h2><p>'+t+'</p></section>').join('')+'</div>'
 }
+// Desktop and touch navigation share the same destinations and scientific grouping.
+const sections=[
+ ['inicio','Visão geral','Início',['inicio']],
+ ['proteinas','Proteínas','Proteínas',['proteinas','grupos','funcoes']],
+ ['pares','Comparações','Comparar',['pares','venn','mapa']],
+ ['sinais','Interpretação','Achados',['sinais','cenas']],
+ ['metodo','Método','Método',['metodo']]
+];
+const routeLabels={...presets,inicio:'Visão geral',proteinas:'Proteínas',grupos:'Grupos de proteínas',funcoes:'GO e KEGG',pares:'Contrastes',venn:'Diagrama de Venn',sinais:'Achados',cenas:'Cenários animados',metodo:'Método e critérios'};
+function icon(key){
+ const paths={
+  inicio:'<rect x="3" y="3" width="7" height="8" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="3" y="15" width="7" height="6" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/>',
+  proteinas:'<circle cx="6" cy="14" r="3"/><circle cx="12" cy="5" r="2.6"/><circle cx="18" cy="15" r="3.5"/><path d="m7.7 11.4 3-4.2m2.7.1 2.8 4.6M9 14.5h5.5"/>',
+  pares:'<path d="M3 20h18M6 16v-6m6 6V4m6 12V7" stroke-width="2.3"/>',
+  sinais:'<path d="m3 15 5-6 5 4 7-9M15 4h5v5M3 20h18"/>',
+  metodo:'<rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M9 11h6m-6 4h4"/>',
+  all:'<path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/>',
+  chevron:'<path d="m6 9 6 6 6-6"/>'
+ };
+ return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">'+paths[key]+'</svg>'
+}
+function navigation(){
+ if(page==='inicio'||page==='metodo')delete document.body.dataset.section;else document.body.dataset.section=page;
+ const group=sections.find(x=>x[3].includes(page));
+ const item=(key,name)=>'<a href="#'+key+'"'+(page===key?' aria-current="page"':'')+'>'+name+'</a>';
+ const nav=$('#nav');
+ nav.innerHTML=sections.map(([k,t,short,children])=>'<div class="navUnit '+(group[0]===k?'current':'')+'" data-family="'+k+'"><a href="#'+k+'"'+(page===k?' aria-current="page"':'')+'>'+icon(k)+'<span class="wideLabel">'+t+'</span><span class="shortLabel">'+short+'</span></a>'+
+ (children.length<2?'':'<button type="button" aria-label="Abrir submenu de '+t+'" aria-controls="sub-'+k+'" aria-expanded="false">'+icon('chevron')+'</button><div id="sub-'+k+'" class="navList">'+children.map(key=>item(key,routeLabels[key])).join('')+'</div>')+'</div>').join('')+
+ '<button type="button" id="allPages" aria-haspopup="dialog" class="'+(page==='metodo'?'selected':'')+'">'+icon('all')+'Menu</button>';
+ $('#allPages').onclick=()=>showDrawer('Navegar pelo estudo','<div class="siteIndex">'+sections.map(([k,t,short,children])=>'<section>'+(children.length>1?'<h3>'+t+'</h3>':'')+children.map(key=>item(key,routeLabels[key])).join('')+'</section>').join('')+$('.authorship').outerHTML+'</div>');
+ root.querySelector('.heading')?.insertAdjacentHTML('afterend',group[3].length>1?'<div class="contextNav" role="navigation" aria-label="'+group[1]+'">'+group[3].map(key=>item(key,routeLabels[key])).join('')+'</div>':'');
+}
+function closeMenus(){
+ for(const el of document.querySelectorAll('.navUnit button[aria-expanded="true"]'))el.setAttribute('aria-expanded','false');
+}
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('.navUnit button'),open=btn?.getAttribute('aria-expanded')==='true';
+ closeMenus();
+ if(btn&&!open)btn.setAttribute('aria-expanded','true');
+ const link=e.target.closest('a[href^="#"]');
+ if(link&&link.hash==='#'+page){
+  if(drawer.open)drawer.close();
+  window.scrollTo({top:0,behavior:reduce?'instant':'smooth'})
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){
+  const btn=$('.navUnit button[aria-expanded="true"]');
+  if(btn){closeMenus();btn.focus()}
+ }
+});
+document.addEventListener('focusin',e=>{if(!e.target.closest('.navUnit:has(button[aria-expanded=true])'))closeMenus()});
+function visualTools(kind){
+ const heat=kind==='heat';
+ return '<div class="touchOnly"><span>'+(heat?'Nove amostras · valor Z':'Toque em um ponto')+'</span><button type="button" data-zoom="'+kind+'" aria-pressed="false">'+(heat?'Mostrar valores':'Ampliar gráfico')+'</button></div>'
+}
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('[data-zoom]');
+ if(!btn)return;
+ const heat=btn.dataset.zoom==='heat';
+ const area=btn.parentElement.nextElementSibling,expanded=area.classList.toggle(heat?'detailed':'zoomed');
+ btn.setAttribute('aria-pressed',String(expanded));
+ btn.textContent=heat?(expanded?'Ver todas':'Mostrar valores'):(expanded?'Ajustar gráfico':'Ampliar gráfico');
+ btn.previousElementSibling.textContent=expanded?'Deslize para os lados':heat?'Nove amostras · valor Z':'Toque em um ponto';
+ area.scrollLeft=(!heat&&expanded)?(area.scrollWidth-area.clientWidth)/2:0;
+});
+function labelRecords(){
+ const table=$('#results table:not(.hm)');if(!table)return;
+ table.classList.add('records');
+ const headers=[...table.tHead.rows[0].cells].map(c=>c.textContent);
+ for(const row of table.tBodies[0].rows)for(const cell of row.cells)cell.dataset.column=headers[cell.cellIndex]
+}
+
 function view(scroll=true){
- cancelAnimationFrame(tick);tool({});$('#nav').innerHTML=Object.entries(presets).map(([k,t])=>'<a href="#'+k+'" class="'+(page===k?'on':'')+'">'+t+'</a>').join('');
+ cancelAnimationFrame(tick);tool({});
  if(page==='inicio')overview();else if(page==='metodo')method();else if(page==='funcoes')functionsView();else if(page==='sinais')insights();else if(page==='cenas')scenarios();else listView();
- if(scroll)scrollTo(0,0)
+ navigation();if(scroll)scrollTo(0,0)
 }
 function route(){
  page=location.hash.slice(1);if(!Object.hasOwn(presets,page))page='inicio';query='';rowsLimit=75;org=nextOrg;nextOrg='Planta';if(drawer.open)drawer.close();view()
@@ -248,6 +322,7 @@ function action(e){
  case 'close':drawer.close();return;
  case 'file':case 'vennpdf':{let file=val||'Venn_com_identidades.pdf';let raw=atob(D.anexos[file]);let arr=new Uint8Array(raw.length);for(let i=0;i<arr.length;i++)arr[i]=raw.charCodeAt(i);let url=URL.createObjectURL(new Blob([arr],{type:file.endsWith('.pdf')?'application/pdf':'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));save(url,file);setTimeout(()=>URL.revokeObjectURL(url),10000);return}
  case 'csv':download();return;
+ case 'viewIDs':$('.vennsplit .panel:last-child').scrollIntoView({behavior:reduce?'instant':'smooth',block:'start'});return;
  case 'outside':selectVenn('Fora');return;
  case 'how':how=val;break;
  case 'lim':lim=Number(val);if(region==='Fora'&&lim===1)region='B+A+C';break;
