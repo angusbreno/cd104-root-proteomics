@@ -1,0 +1,73 @@
+{
+  "database": {
+    "fasta": "bancos/contraprova/busca_ampliada.fasta",
+    "bucket_size": 65536,
+    "enzyme": {
+      "missed_cleavages": 0,
+      "min_len": 7,
+      "max_len": 30,
+      "cleave_at": "KR",
+      "restrict": null,
+      "c_terminal": true,
+      "semi_enzymatic": false
+    },
+    "fragment_min_mz": 70,
+    "fragment_max_mz": 2000,
+    "peptide_min_mass": 500,
+    "peptide_max_mass": 4000,
+    "ion_kinds": [
+      "b",
+      "y"
+    ],
+    "static_mods": {
+      "C": 57.021464
+    },
+    "variable_mods": {
+      "M": [
+        15.994915
+      ],
+      "[": [
+        42.010565
+      ]
+    },
+    "max_variable_mods": 2,
+    "generate_decoys": true,
+    "decoy_tag": "rev_"
+  },
+  "precursor_tol": {
+    "ppm": [
+      -10,
+      10
+    ]
+  },
+  "fragment_tol": {
+    "da": [
+      -0.5,
+      0.5
+    ]
+  },
+  "deisotope": false,
+  "precursor_charge": [
+    2,
+    6
+  ],
+  "isotope_errors": [
+    0,
+    2
+  ],
+  "chimeric": false,
+  "report_psms": 1,
+  "min_matched_peaks": 5,
+  "predict_rt": true,
+  "quant": {
+    "lfq": true,
+    "lfq_settings": {
+      "peak_scoring": "Hybrid",
+      "integration": "Sum",
+      "ppm_tolerance": 5.0,
+      "combine_charge_states": true,
+      "spectral_angle": 0.7
+    }
+  },
+  "max_fragment_charge": 2
+}

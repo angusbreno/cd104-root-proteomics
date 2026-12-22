@@ -1,0 +1,339 @@
+Origem	Eixo	ID	Grupo	Acessos	B	A	C	Nos três	Sistema KEGG
+Planta	Slim MF	GO:0003824	Atividade catalítica	148	95	101	85	65	
+Planta	Slim MF	GO:0005488	Ligação molecular	116	70	80	70	48	
+Planta	Slim MF	GO:0016787	Atividade de hidrolase	81	41	40	44	25	
+Planta	Slim MF	GO:0016740	Atividade de transferase	67	37	44	34	24	
+Planta	Slim MF	GO:0005198	Função estrutural	59	38	43	29	26	
+Planta	Slim MF	GO:0000166	Ligação a nucleotídeos	53	38	30	28	24	
+Planta	Slim MF	GO:0003723	Ligação ao RNA	39	29	29	19	19	
+Planta	Slim MF	GO:0005515	Ligação a proteínas	30	20	24	15	13	
+Planta	Slim MF	GO:0005215	Transporte de substâncias	19	15	15	12	11	
+Planta	Slim MF	GO:0030234	Regulação de enzimas	13	8	9	6	5	
+Planta	Slim MF	GO:0003677	Ligação ao DNA	9	3	3	3	0	
+Planta	Slim MF	GO:0016301	Atividade de quinase	8	6	6	5	3	
+Planta	Slim MF	GO:0008289	Ligação a lipídios	7	5	4	0	0	
+Planta	Slim MF	GO:0030246	Ligação a carboidratos	5	2	1	1	1	
+Planta	Slim MF	GO:0003682	Ligação à cromatina	3	0	1	2	0	
+Planta	Slim MF	GO:0003700	Fator de transcrição que se liga ao DNA	1	1	0	0	0	
+Planta	Slim MF	GO:0038023	Receptor de sinalização	1	1	1	0	0	
+Planta	Slim MF	-	Sem grupo neste nível	76	45	39	35	22	
+Planta	Slim BP	GO:0009056	Catabolismo	98	50	65	58	37	
+Planta	Slim BP	GO:0006950	Resposta ao estresse	81	49	58	44	31	
+Planta	Slim BP	GO:0009058	Biossíntese	59	46	43	33	30	
+Planta	Slim BP	GO:0005975	Metabolismo de carboidratos	55	34	27	29	19	
+Planta	Slim BP	GO:0008152	Metabolismo	51	34	38	29	24	
+Planta	Slim BP	GO:0006412	Tradução	50	36	39	28	26	
+Planta	Slim BP	GO:0019538	Metabolismo de proteínas	43	24	24	27	18	
+Planta	Slim BP	GO:0006139	Metabolismo de compostos com bases nitrogenadas	42	32	28	25	21	
+Planta	Slim BP	GO:0009987	Processo celular	36	17	20	13	10	
+Planta	Slim BP	GO:0006091	Geração de metabólitos precursores e energia	34	24	20	20	16	
+Planta	Slim BP	GO:0006810	Transporte	33	17	17	9	8	
+Planta	Slim BP	GO:0042221	Resposta a substâncias químicas	26	16	16	13	9	
+Planta	Slim BP	GO:0016043	Organização de componentes celulares	24	13	14	11	7	
+Planta	Slim BP	GO:0019748	Metabolismo secundário	19	8	14	9	7	
+Planta	Slim BP	GO:0006629	Metabolismo de lipídios	18	14	11	11	7	
+Planta	Slim BP	GO:0009605	Resposta a estímulo externo	11	6	4	4	3	
+Planta	Slim BP	GO:0009607	Resposta a estímulo biótico	11	6	4	4	3	
+Planta	Slim BP	GO:0009416	Resposta à luz	9	7	6	6	6	
+Planta	Slim BP	GO:0019725	Homeostase celular	9	7	7	7	5	
+Planta	Slim BP	GO:0009628	Resposta a estímulo abiótico	8	6	6	4	4	
+Planta	Slim BP	GO:0015979	Fotossíntese	8	7	4	5	4	
+Planta	Slim BP	GO:0007165	Transdução de sinais	5	4	2	1	0	
+Planta	Slim BP	GO:0007275	Desenvolvimento de organismo multicelular	5	3	3	3	1	
+Planta	Slim BP	GO:0007049	Ciclo celular	3	1	2	1	1	
+Planta	Slim BP	GO:0009719	Resposta a estímulo endógeno	3	3	1	1	0	
+Planta	Slim BP	GO:0016049	Crescimento celular	3	2	1	3	1	
+Planta	Slim BP	GO:0030154	Diferenciação celular	3	2	2	3	1	
+Planta	Slim BP	GO:0012501	Morte celular programada	2	2	0	0	0	
+Planta	Slim BP	GO:0036211	Modificação de proteínas	2	1	1	1	1	
+Planta	Slim BP	GO:0040029	Regulação epigenética da expressão gênica	2	0	1	0	0	
+Planta	Slim BP	GO:0006259	Metabolismo do DNA	1	0	0	0	0	
+Planta	Slim BP	GO:0009908	Desenvolvimento floral	1	0	1	1	0	
+Planta	Slim BP	GO:0048856	Desenvolvimento de estruturas anatômicas	1	0	0	1	0	
+Planta	Slim BP	-	Sem grupo neste nível	122	69	64	56	38	
+Planta	Slim CC	GO:0005829	Citosol	91	60	65	47	40	
+Planta	Slim CC	GO:0005737	Citoplasma	81	40	49	37	24	
+Planta	Slim CC	GO:0016020	Membrana	58	37	31	25	18	
+Planta	Slim CC	GO:0005618	Parede celular	48	25	36	27	17	
+Planta	Slim CC	GO:0005840	Ribossomo	48	35	37	25	24	
+Planta	Slim CC	GO:0005576	Região extracelular	32	19	19	15	12	
+Planta	Slim CC	GO:0005634	Núcleo	29	15	19	15	10	
+Planta	Slim CC	GO:0005739	Mitocôndria	27	18	17	14	12	
+Planta	Slim CC	GO:0009507	Cloroplasto	21	17	9	9	7	
+Planta	Slim CC	GO:0005886	Membrana plasmática	17	10	11	11	6	
+Planta	Slim CC	GO:0005856	Citoesqueleto	10	6	6	6	4	
+Planta	Slim CC	GO:0005773	Vacúolo	9	7	5	5	4	
+Planta	Slim CC	GO:0009579	Tilacoide	9	9	5	6	5	
+Planta	Slim CC	GO:0005622	Estrutura intracelular	8	2	4	3	1	
+Planta	Slim CC	GO:0005794	Complexo de Golgi	8	3	2	0	0	
+Planta	Slim CC	GO:0005783	Retículo endoplasmático	6	4	4	4	4	
+Planta	Slim CC	GO:0005730	Nucléolo	5	2	2	1	1	
+Planta	Slim CC	GO:0005635	Envoltório nuclear	4	1	2	2	1	
+Planta	Slim CC	GO:0005777	Peroxissomo	4	2	2	2	2	
+Planta	Slim CC	GO:0005768	Endossomo	2	1	1	0	0	
+Planta	Slim CC	GO:0005764	Lisossomo	1	0	0	0	0	
+Planta	Slim CC	GO:0009536	Plastídio	1	1	0	1	0	
+Planta	Slim CC	-	Sem grupo neste nível	162	103	94	87	64	
+Planta	Via	map01100	Vias metabólicas	156	99	104	93	67	Global and overview maps
+Planta	Via	map01110	Biossíntese de metabólitos secundários	98	60	67	56	40	Global and overview maps
+Planta	Via	map03010	Ribossomo	44	34	36	24	23	Translation
+Planta	Via	map00940	Biossíntese de fenilpropanoides	43	25	35	24	18	Biosynthesis of other secondary metabolites
+Planta	Via	map01200	Metabolismo do carbono	30	21	16	20	14	Global and overview maps
+Planta	Via	map01230	Biossíntese de aminoácidos	19	12	10	13	9	Global and overview maps
+Planta	Via	map00480	Metabolismo de glutationa	18	7	13	10	7	Metabolism of other amino acids
+Planta	Via	map00010	Glicólise e gliconeogênese	16	9	7	10	6	Carbohydrate metabolism
+Planta	Via	map00520	Metabolismo de aminoaçúcares e açúcares nucleotídicos	14	7	7	5	3	Glycan biosynthesis and metabolism
+Planta	Via	map01240	Biossíntese de cofatores	13	9	8	5	5	Global and overview maps
+Planta	Via	map00710	Fixação de carbono pelo ciclo de Calvin	12	10	7	10	6	Energy metabolism
+Planta	Via	map00051	Metabolismo de frutose e manose	11	7	7	7	3	Carbohydrate metabolism
+Planta	Via	map00500	Metabolismo de amido e sacarose	11	6	6	3	2	Carbohydrate metabolism
+Planta	Via	map01250	Biossíntese de açúcares nucleotídicos	11	7	6	4	3	Global and overview maps
+Planta	Via	map00630	Metabolismo de glioxilato e dicarboxilatos	10	8	6	7	6	Carbohydrate metabolism
+Planta	Via	map00030	Via das pentoses fosfato	8	5	5	6	4	Carbohydrate metabolism
+Planta	Via	map00260	Metabolismo de glicina, serina e treonina	7	3	2	3	2	Amino acid metabolism
+Planta	Via	map00053	Metabolismo de ascorbato e aldarato	6	4	3	3	3	Carbohydrate metabolism
+Planta	Via	map00196	Proteínas antena da fotossíntese	6	6	4	4	4	Energy metabolism
+Planta	Via	map01210	Metabolismo de ácidos 2-oxocarboxílicos	6	4	3	5	3	Global and overview maps
+Planta	Via	map03018	Degradação de RNA	6	4	3	2	2	Folding, sorting and degradation
+Planta	Via	map04141	Processamento de proteínas no retículo endoplasmático	6	3	3	3	3	Folding, sorting and degradation
+Planta	Via	map04142	Biogênese de lisossomos	6	4	4	3	2	Transport and catabolism
+Planta	Via	map04144	Endocitose	6	4	4	5	2	Transport and catabolism
+Planta	Via	map00190	Fosforilação oxidativa	5	4	4	4	3	Energy metabolism
+Planta	Via	map00592	Metabolismo de ácido α-linolênico	5	5	4	4	4	Lipid metabolism
+Planta	Via	map00670	Transferência de um carbono pelo folato	5	5	3	3	2	Metabolism of cofactors and vitamins
+Planta	Via	map00999	Biossíntese de metabólitos secundários vegetais	5	3	2	3	2	Biosynthesis of other secondary metabolites
+Planta	Via	map03050	Proteassomo	5	2	3	4	2	Folding, sorting and degradation
+Planta	Via	map04146	Peroxissomo	5	4	4	4	4	Transport and catabolism
+Planta	Via	map00052	Metabolismo de galactose	4	2	1	1	1	Carbohydrate metabolism
+Planta	Via	map00230	Metabolismo de purinas	4	3	4	3	3	Nucleotide metabolism
+Planta	Via	map00250	Metabolismo de alanina, aspartato e glutamato	4	3	1	3	1	Amino acid metabolism
+Planta	Via	map00280	Degradação de valina, leucina e isoleucina	4	3	2	3	2	Amino acid metabolism
+Planta	Via	map00620	Metabolismo de piruvato	4	4	1	2	1	Carbohydrate metabolism
+Planta	Via	map00901	Biossíntese de alcaloides indólicos	4	2	3	3	2	Biosynthesis of other secondary metabolites
+Planta	Via	map03040	Spliceossomo	4	3	4	2	2	Transcription
+Planta	Via	map03440	Recombinação homóloga	4	0	1	2	0	Replication and repair
+Planta	Via	map04145	Fagocitose	4	2	2	3	2	Transport and catabolism
+Planta	Via	map00020	Ciclo do ácido cítrico	3	2	2	2	2	Carbohydrate metabolism
+Planta	Via	map00195	Fotossíntese	3	3	1	2	1	Energy metabolism
+Planta	Via	map00240	Metabolismo de pirimidinas	3	2	3	2	2	Nucleotide metabolism
+Planta	Via	map00270	Metabolismo de cisteína e metionina	3	1	0	2	0	Amino acid metabolism
+Planta	Via	map00460	Metabolismo de cianoaminoácidos	3	2	2	2	2	Metabolism of other amino acids
+Planta	Via	map00564	Metabolismo de glicerofosfolipídios	3	2	2	3	1	Lipid metabolism
+Planta	Via	map00565	Metabolismo de lipídios de éter	3	2	2	3	1	Lipid metabolism
+Planta	Via	map01232	Metabolismo de nucleotídeos	3	2	3	2	2	Global and overview maps
+Planta	Via	map03013	Transporte nucleocitoplasmático	3	1	1	0	0	Translation
+Planta	Via	map04016	Sinalização MAPK em plantas	3	0	2	1	0	Signal transduction
+Planta	Via	map04156	Resposta integrada ao estresse	3	3	1	1	1	Cell growth and death
+Planta	Via	map04814	Proteínas motoras	3	3	2	3	2	Cell motility
+Planta	Via	map04900	Sinalização do eixo hipotálamo-hipófise	3	3	3	3	3	Endocrine system
+Planta	Via	map00040	Interconversões de pentoses e glicuronato	2	1	1	1	1	Carbohydrate metabolism
+Planta	Via	map00071	Degradação de ácidos graxos	2	2	1	1	1	Lipid metabolism
+Planta	Via	map00130	Biossíntese de ubiquinona e outras quinonas terpenoides	2	1	2	0	0	Metabolism of cofactors and vitamins
+Planta	Via	map00330	Metabolismo de arginina e prolina	2	2	0	0	0	Amino acid metabolism
+Planta	Via	map00360	Metabolismo de fenilalanina	2	2	2	2	2	Amino acid metabolism
+Planta	Via	map00380	Metabolismo de triptofano	2	2	1	1	1	Amino acid metabolism
+Planta	Via	map00402	Biossíntese de benzoxazinoides	2	2	1	2	1	Biosynthesis of other secondary metabolites
+Planta	Via	map00410	Metabolismo de β-alanina	2	2	1	1	1	Metabolism of other amino acids
+Planta	Via	map00541	Biossíntese de vários açúcares nucleotídicos	2	1	0	0	0	Glycan biosynthesis and metabolism
+Planta	Via	map00562	Metabolismo de fosfatos de inositol	2	1	1	2	1	Carbohydrate metabolism
+Planta	Via	map00591	Metabolismo de ácido linoleico	2	2	0	1	0	Lipid metabolism
+Planta	Via	map00740	Metabolismo de riboflavina	2	2	2	1	1	Metabolism of cofactors and vitamins
+Planta	Via	map01212	Metabolismo de ácidos graxos	2	1	2	1	1	Global and overview maps
+Planta	Via	map03008	Biogênese de ribossomos em eucariotos	2	1	1	0	0	Translation
+Planta	Via	map03015	Vigilância do RNA mensageiro	2	1	1	0	0	Translation
+Planta	Via	map04820	Citoesqueleto de células musculares	2	1	1	1	1	Cell motility
+Planta	Via	map00061	Biossíntese de ácidos graxos	1	0	1	0	0	Lipid metabolism
+Planta	Via	map00100	Biossíntese de esteroides	1	0	0	0	0	Lipid metabolism
+Planta	Via	map00220	Biossíntese de arginina	1	1	0	1	0	Amino acid metabolism
+Planta	Via	map00310	Degradação de lisina	1	1	0	0	0	Amino acid metabolism
+Planta	Via	map00340	Metabolismo de histidina	1	1	0	0	0	Amino acid metabolism
+Planta	Via	map00350	Metabolismo de tirosina	1	1	1	1	1	Amino acid metabolism
+Planta	Via	map00561	Metabolismo de glicerolipídios	1	1	0	0	0	Lipid metabolism
+Planta	Via	map00640	Metabolismo de propanoato	1	1	1	1	1	Carbohydrate metabolism
+Planta	Via	map00650	Metabolismo de butanoato	1	1	1	1	1	Carbohydrate metabolism
+Planta	Via	map00750	Metabolismo de vitamina B6	1	0	0	0	0	Metabolism of cofactors and vitamins
+Planta	Via	map00760	Metabolismo de nicotinato e nicotinamida	1	0	1	0	0	Metabolism of cofactors and vitamins
+Planta	Via	map00780	Metabolismo de biotina	1	0	1	0	0	Metabolism of cofactors and vitamins
+Planta	Via	map00790	Biossíntese de folato	1	1	0	0	0	Metabolism of cofactors and vitamins
+Planta	Via	map00902	Biossíntese de monoterpenoides	1	1	1	0	0	Metabolism of terpenoids and polyketides
+Planta	Via	map00920	Metabolismo do enxofre	1	1	0	1	0	Energy metabolism
+Planta	Via	map00941	Biossíntese de flavonoides	1	0	1	0	0	Biosynthesis of other secondary metabolites
+Planta	Via	map00945	Biossíntese de estilbenoides, diarilheptanoides e gingerol	1	0	1	0	0	Biosynthesis of other secondary metabolites
+Planta	Via	map00950	Biossíntese de alcaloides isoquinolínicos	1	1	1	1	1	Biosynthesis of other secondary metabolites
+Planta	Via	map00965	Biossíntese de betalaínas	1	1	1	1	1	Biosynthesis of other secondary metabolites
+Planta	Via	map00970	Biossíntese de aminoacil-tRNA	1	1	1	1	1	Translation
+Planta	Via	map01040	Biossíntese de ácidos graxos insaturados	1	1	1	1	1	Lipid metabolism
+Planta	Via	map01320	Ciclo do enxofre	1	1	0	1	0	Global and overview maps
+Planta	Via	map03030	Replicação do DNA	1	0	0	0	0	Replication and repair
+Planta	Via	map03082	Remodelação da cromatina dependente de ATP	1	0	0	0	0	Chromosome
+Planta	Via	map04075	Transdução de sinais de hormônios vegetais	1	0	1	0	0	Signal transduction
+Planta	Via	map04148	Eferocitose	1	0	0	1	0	Transport and catabolism
+Planta	Via	map04517	Sinalização de moléculas de adesão IgSF	1	1	1	1	1	Signaling molecules and interaction
+Planta	Via	map04519	Sinalização por caderinas	1	0	1	0	0	Signaling molecules and interaction
+Planta	Via	map04626	Interação planta-patógeno	1	0	1	0	0	Environmental adaptation
+Planta	Via	map04981	Transporte e metabolismo de folato	1	1	1	1	1	Digestive system
+Planta	Via	-	Sem grupo neste nível	259	147	150	122	85	
+SmR1	Slim MF	GO:0016491	Atividade de oxidorredutase	54	0	0	40	0	
+SmR1	Slim MF	GO:0016740	Atividade de transferase	41	1	0	33	0	
+SmR1	Slim MF	GO:0003723	Ligação ao RNA	27	0	0	20	0	
+SmR1	Slim MF	GO:0005198	Função estrutural	27	0	0	23	0	
+SmR1	Slim MF	GO:0005215	Transporte de substâncias	27	1	0	21	0	
+SmR1	Slim MF	GO:0016787	Atividade de hidrolase	27	0	0	19	0	
+SmR1	Slim MF	GO:0016829	Atividade de liase	18	0	0	12	0	
+SmR1	Slim MF	GO:0140096	Catálise sobre proteínas	13	1	0	9	0	
+SmR1	Slim MF	GO:0140657	Atividade dependente de ATP	12	0	0	9	0	
+SmR1	Slim MF	GO:0016874	Atividade de ligase	10	0	0	9	0	
+SmR1	Slim MF	GO:0016853	Atividade de isomerase	9	0	0	7	0	
+SmR1	Slim MF	GO:0003677	Ligação ao DNA	6	0	0	6	0	
+SmR1	Slim MF	GO:0016209	Atividade antioxidante	6	0	0	4	0	
+SmR1	Slim MF	GO:0140098	Catálise sobre RNA	5	0	0	5	0	
+SmR1	Slim MF	GO:0140299	Sensor molecular	4	1	0	2	0	
+SmR1	Slim MF	GO:0003924	Atividade de GTPase	3	0	0	3	0	
+SmR1	Slim MF	GO:0060089	Transdutor molecular	3	0	0	1	0	
+SmR1	Slim MF	GO:0098772	Regulação de função molecular	3	0	0	2	0	
+SmR1	Slim MF	GO:0044183	Chaperona de dobramento proteico	2	0	0	2	0	
+SmR1	Slim MF	GO:0140097	Catálise sobre DNA	2	0	0	2	0	
+SmR1	Slim MF	GO:0008289	Ligação a lipídios	1	0	0	1	0	
+SmR1	Slim MF	GO:0140110	Regulação da transcrição	1	0	0	0	0	
+SmR1	Slim MF	-	Sem grupo neste nível	81	1	1	63	1	
+SmR1	Slim BP	GO:0006091	Geração de metabólitos precursores e energia	26	0	0	20	0	
+SmR1	Slim BP	GO:0006412	Tradução	26	0	0	22	0	
+SmR1	Slim BP	GO:0006810	Transporte	26	0	0	20	0	
+SmR1	Slim BP	GO:0044283	Biossíntese de moléculas pequenas	23	0	0	14	0	
+SmR1	Slim BP	GO:0006520	Metabolismo de aminoácidos	21	0	0	17	0	
+SmR1	Slim BP	GO:0050896	Resposta a estímulos	19	0	0	13	0	
+SmR1	Slim BP	GO:0055086	Metabolismo de pequenas moléculas com bases nitrogenadas	19	0	0	15	0	
+SmR1	Slim BP	GO:1901135	Metabolismo de derivados de carboidratos	16	0	0	11	0	
+SmR1	Slim BP	GO:0006629	Metabolismo de lipídios	11	0	0	8	0	
+SmR1	Slim BP	GO:0005975	Metabolismo de carboidratos	9	0	0	8	0	
+SmR1	Slim BP	GO:0006351	Transcrição a partir do DNA	8	0	0	6	0	
+SmR1	Slim BP	GO:0006790	Metabolismo de compostos de enxofre	8	0	0	6	0	
+SmR1	Slim BP	GO:0006457	Dobramento de proteínas	6	0	0	4	0	
+SmR1	Slim BP	GO:0023052	Sinalização	6	0	0	4	0	
+SmR1	Slim BP	GO:0006355	Regulação da transcrição a partir do DNA	5	0	0	3	0	
+SmR1	Slim BP	GO:0061024	Organização das membranas	3	0	0	2	0	
+SmR1	Slim BP	GO:0006575	Metabolismo de aminoácidos modificados	2	0	0	1	0	
+SmR1	Slim BP	GO:0016070	Metabolismo do RNA	2	0	0	2	0	
+SmR1	Slim BP	GO:0033013	Metabolismo de tetrapirróis	2	0	0	2	0	
+SmR1	Slim BP	GO:0000910	Citocinese	1	0	0	1	0	
+SmR1	Slim BP	GO:0006260	Replicação do DNA	1	0	0	1	0	
+SmR1	Slim BP	GO:0006281	Reparo do DNA	1	0	0	1	0	
+SmR1	Slim BP	GO:0006310	Recombinação do DNA	1	0	0	1	0	
+SmR1	Slim BP	GO:0007155	Adesão celular	1	0	0	0	0	
+SmR1	Slim BP	GO:0016071	Metabolismo do RNA mensageiro	1	0	0	1	0	
+SmR1	Slim BP	GO:0042178	Catabolismo de xenobióticos	1	0	0	1	0	
+SmR1	Slim BP	GO:0042254	Biogênese dos ribossomos	1	0	0	1	0	
+SmR1	Slim BP	GO:0065003	Montagem de complexos proteicos	1	0	0	0	0	
+SmR1	Slim BP	GO:0071554	Organização ou biogênese da parede celular	1	0	0	1	0	
+SmR1	Slim BP	GO:0098754	Desintoxicação	1	0	0	0	0	
+SmR1	Slim BP	-	Sem grupo neste nível	124	3	1	95	1	
+SmR1	Slim CC	GO:0005737	Citoplasma	103	0	0	79	0	
+SmR1	Slim CC	GO:0005886	Membrana plasmática	27	1	0	19	0	
+SmR1	Slim CC	GO:0005840	Ribossomo	25	0	0	21	0	
+SmR1	Slim CC	GO:0009279	Membrana externa celular	14	0	0	14	0	
+SmR1	Slim CC	GO:0042597	Espaço periplasmático	11	0	0	10	0	
+SmR1	Slim CC	GO:0005576	Região extracelular	2	0	0	2	0	
+SmR1	Slim CC	GO:0042995	Projeção celular	2	0	0	1	0	
+SmR1	Slim CC	GO:0043226	Organela	1	0	0	1	0	
+SmR1	Slim CC	-	Sem grupo neste nível	125	2	1	96	1	
+SmR1	Via	map01100	Vias metabólicas	106	0	0	85	0	Global and overview maps
+SmR1	Via	map01120	Metabolismo microbiano em diversos ambientes	57	0	0	50	0	Global and overview maps
+SmR1	Via	map01110	Biossíntese de metabólitos secundários	53	0	0	45	0	Global and overview maps
+SmR1	Via	map01200	Metabolismo do carbono	32	0	0	28	0	Global and overview maps
+SmR1	Via	map03010	Ribossomo	25	0	0	21	0	Translation
+SmR1	Via	map02010	Transportadores ABC	23	0	0	22	0	Membrane transport
+SmR1	Via	map02020	Sistema de dois componentes	23	1	0	14	0	Signal transduction
+SmR1	Via	map01230	Biossíntese de aminoácidos	19	0	0	15	0	Global and overview maps
+SmR1	Via	map00190	Fosforilação oxidativa	16	0	0	10	0	Energy metabolism
+SmR1	Via	map00620	Metabolismo de piruvato	16	0	0	13	0	Carbohydrate metabolism
+SmR1	Via	map00020	Ciclo do ácido cítrico	15	0	0	15	0	Carbohydrate metabolism
+SmR1	Via	map01210	Metabolismo de ácidos 2-oxocarboxílicos	15	0	0	13	0	Global and overview maps
+SmR1	Via	map01240	Biossíntese de cofatores	13	0	0	10	0	Global and overview maps
+SmR1	Via	map00640	Metabolismo de propanoato	12	0	0	11	0	Carbohydrate metabolism
+SmR1	Via	map00720	Outras vias de fixação de carbono	12	0	0	10	0	Energy metabolism
+SmR1	Via	map00650	Metabolismo de butanoato	11	0	0	11	0	Carbohydrate metabolism
+SmR1	Via	map00010	Glicólise e gliconeogênese	10	0	0	9	0	Carbohydrate metabolism
+SmR1	Via	map00280	Degradação de valina, leucina e isoleucina	10	0	0	10	0	Amino acid metabolism
+SmR1	Via	map02024	Percepção de quórum	10	0	0	8	0	Cellular community - prokaryotes
+SmR1	Via	map00630	Metabolismo de glioxilato e dicarboxilatos	9	0	0	9	0	Carbohydrate metabolism
+SmR1	Via	map00680	Metabolismo de metano	8	0	0	5	0	Energy metabolism
+SmR1	Via	map01212	Metabolismo de ácidos graxos	8	0	0	6	0	Global and overview maps
+SmR1	Via	map02030	Quimiotaxia bacteriana	8	0	0	5	0	Cell motility
+SmR1	Via	map00230	Metabolismo de purinas	7	0	0	6	0	Nucleotide metabolism
+SmR1	Via	map00710	Fixação de carbono pelo ciclo de Calvin	7	0	0	4	0	Energy metabolism
+SmR1	Via	map00310	Degradação de lisina	6	0	0	6	0	Amino acid metabolism
+SmR1	Via	map00380	Metabolismo de triptofano	6	0	0	6	0	Amino acid metabolism
+SmR1	Via	map00562	Metabolismo de fosfatos de inositol	6	0	0	6	0	Carbohydrate metabolism
+SmR1	Via	map00785	Metabolismo de ácido lipoico	6	0	0	6	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00071	Degradação de ácidos graxos	5	0	0	5	0	Lipid metabolism
+SmR1	Via	map00270	Metabolismo de cisteína e metionina	5	0	0	5	0	Amino acid metabolism
+SmR1	Via	map00300	Biossíntese de lisina	5	0	0	4	0	Amino acid metabolism
+SmR1	Via	map00541	Biossíntese de vários açúcares nucleotídicos	5	0	0	4	0	Glycan biosynthesis and metabolism
+SmR1	Via	map00660	Metabolismo de ácidos dibásicos ramificados C5	5	0	0	3	0	Carbohydrate metabolism
+SmR1	Via	map01232	Metabolismo de nucleotídeos	5	0	0	5	0	Global and overview maps
+SmR1	Via	map01250	Biossíntese de açúcares nucleotídicos	5	0	0	4	0	Global and overview maps
+SmR1	Via	map03018	Degradação de RNA	5	0	0	5	0	Folding, sorting and degradation
+SmR1	Via	map00061	Biossíntese de ácidos graxos	4	0	0	2	0	Lipid metabolism
+SmR1	Via	map00250	Metabolismo de alanina, aspartato e glutamato	4	0	0	4	0	Amino acid metabolism
+SmR1	Via	map00260	Metabolismo de glicina, serina e treonina	4	0	0	4	0	Amino acid metabolism
+SmR1	Via	map00360	Metabolismo de fenilalanina	4	0	0	4	0	Amino acid metabolism
+SmR1	Via	map00362	Degradação de benzoato	4	0	0	4	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00410	Metabolismo de β-alanina	4	0	0	4	0	Metabolism of other amino acids
+SmR1	Via	map00480	Metabolismo de glutationa	4	0	0	3	0	Metabolism of other amino acids
+SmR1	Via	map00625	Degradação de cloroalcanos e cloroalcenos	4	0	0	4	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00670	Transferência de um carbono pelo folato	4	0	0	3	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00780	Metabolismo de biotina	4	0	0	2	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00910	Metabolismo do nitrogênio	4	0	0	4	0	Energy metabolism
+SmR1	Via	map00030	Via das pentoses fosfato	3	0	0	1	0	Carbohydrate metabolism
+SmR1	Via	map00051	Metabolismo de frutose e manose	3	0	0	1	0	Carbohydrate metabolism
+SmR1	Via	map00261	Biossíntese de monobactâmicos	3	0	0	2	0	Biosynthesis of other secondary metabolites
+SmR1	Via	map00290	Biossíntese de valina, leucina e isoleucina	3	0	0	1	0	Amino acid metabolism
+SmR1	Via	map00350	Metabolismo de tirosina	3	0	0	3	0	Amino acid metabolism
+SmR1	Via	map01310	Ciclo do nitrogênio	3	0	0	3	0	Global and overview maps
+SmR1	Via	map03020	RNA polimerase	3	0	0	3	0	Transcription
+SmR1	Via	map03070	Sistema de secreção bacteriano	3	0	0	1	0	Membrane transport
+SmR1	Via	map03440	Recombinação homóloga	3	0	0	3	0	Replication and repair
+SmR1	Via	map00220	Biossíntese de arginina	2	0	0	2	0	Amino acid metabolism
+SmR1	Via	map00430	Metabolismo de taurina e hipotaurina	2	0	0	1	0	Metabolism of other amino acids
+SmR1	Via	map00470	Metabolismo de D-aminoácidos	2	0	0	2	0	Metabolism of other amino acids
+SmR1	Via	map00627	Degradação de aminobenzoato	2	0	0	2	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00860	Metabolismo de porfirinas	2	0	0	2	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00907	Degradação de pineno, cânfora e geraniol	2	0	0	2	0	Metabolism of terpenoids and polyketides
+SmR1	Via	map01503	Resistência a peptídeos antimicrobianos catiônicos	2	0	0	2	0	Drug resistance: antimicrobial
+SmR1	Via	map02040	Montagem do flagelo	2	0	0	2	0	Cell motility
+SmR1	Via	map04146	Peroxissomo	2	0	0	2	0	Transport and catabolism
+SmR1	Via	map04156	Resposta integrada ao estresse	2	0	0	2	0	Cell growth and death
+SmR1	Via	map00040	Interconversões de pentoses e glicuronato	1	0	0	1	0	Carbohydrate metabolism
+SmR1	Via	map00053	Metabolismo de ascorbato e aldarato	1	0	0	1	0	Carbohydrate metabolism
+SmR1	Via	map00130	Biossíntese de ubiquinona e outras quinonas terpenoides	1	0	0	0	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00240	Metabolismo de pirimidinas	1	0	0	1	0	Nucleotide metabolism
+SmR1	Via	map00330	Metabolismo de arginina e prolina	1	0	0	1	0	Amino acid metabolism
+SmR1	Via	map00361	Degradação de clorocicloexano e clorobenzeno	1	0	0	1	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00364	Degradação de fluorobenzoato	1	0	0	1	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00400	Biossíntese de fenilalanina, tirosina e triptofano	1	0	0	1	0	Amino acid metabolism
+SmR1	Via	map00401	Biossíntese de novobiocina	1	0	0	1	0	Biosynthesis of other secondary metabolites
+SmR1	Via	map00450	Metabolismo de compostos de selênio	1	0	0	0	0	Metabolism of other amino acids
+SmR1	Via	map00460	Metabolismo de cianoaminoácidos	1	0	0	1	0	Metabolism of other amino acids
+SmR1	Via	map00520	Metabolismo de aminoaçúcares e açúcares nucleotídicos	1	0	0	0	0	Glycan biosynthesis and metabolism
+SmR1	Via	map00521	Biossíntese de estreptomicina	1	0	0	1	0	Biosynthesis of other secondary metabolites
+SmR1	Via	map00540	Biossíntese de lipopolissacarídeos	1	0	0	1	0	Glycan biosynthesis and metabolism
+SmR1	Via	map00592	Metabolismo de ácido α-linolênico	1	0	0	1	0	Lipid metabolism
+SmR1	Via	map00623	Degradação de tolueno	1	0	0	1	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00626	Degradação de naftaleno	1	0	0	1	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00633	Degradação de nitrotolueno	1	0	0	1	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00730	Metabolismo de tiamina	1	0	0	1	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00760	Metabolismo de nicotinato e nicotinamida	1	0	0	1	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00770	Biossíntese de pantotenato e CoA	1	0	0	1	0	Metabolism of cofactors and vitamins
+SmR1	Via	map00900	Biossíntese do esqueleto dos terpenoides	1	0	0	1	0	Metabolism of terpenoids and polyketides
+SmR1	Via	map00930	Degradação de caprolactama	1	0	0	1	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map00966	Metabolismo de glucosinolatos	1	0	0	0	0	Biosynthesis of other secondary metabolites
+SmR1	Via	map00970	Biossíntese de aminoacil-tRNA	1	0	0	1	0	Translation
+SmR1	Via	map00984	Degradação de esteroides	1	0	0	1	0	Xenobiotics biodegradation and metabolism
+SmR1	Via	map01220	Degradação de compostos aromáticos	1	0	0	1	0	Global and overview maps
+SmR1	Via	map01501	Resistência a β-lactâmicos	1	0	0	1	0	Drug resistance: antimicrobial
+SmR1	Via	map03030	Replicação do DNA	1	0	0	1	0	Replication and repair
+SmR1	Via	map03060	Exportação de proteínas	1	0	0	0	0	Folding, sorting and degradation
+SmR1	Via	map03430	Reparo de pareamentos incorretos	1	0	0	1	0	Replication and repair
+SmR1	Via	map04141	Processamento de proteínas no retículo endoplasmático	1	0	0	1	0	Folding, sorting and degradation
+SmR1	Via	map04148	Eferocitose	1	0	0	0	0	Transport and catabolism
+SmR1	Via	-	Sem grupo neste nível	97	2	1	68	1	

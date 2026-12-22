@@ -1,0 +1,371 @@
+{
+  "global": {
+    "ms1": 67193,
+    "ms2": 280149,
+    "psm": 137257,
+    "total": 131476,
+    "planta": 123397,
+    "contaminante": 2030,
+    "compartilhado": 349,
+    "tambem_no_trigo": 0,
+    "candidato_SmR1": 5700,
+    "porcentagem": 46.931
+  },
+  "condicoes": {
+    "CN_B": {
+      "ms1": 22494,
+      "ms2": 92381,
+      "psm": 45448,
+      "total": 43509,
+      "planta": 42897,
+      "contaminante": 498,
+      "compartilhado": 106,
+      "tambem_no_trigo": 0,
+      "candidato_SmR1": 8,
+      "porcentagem": 47.097
+    },
+    "SN_A": {
+      "ms1": 22677,
+      "ms2": 91155,
+      "psm": 44636,
+      "total": 42685,
+      "planta": 41620,
+      "contaminante": 958,
+      "compartilhado": 101,
+      "tambem_no_trigo": 0,
+      "candidato_SmR1": 6,
+      "porcentagem": 46.827
+    },
+    "SNI_C": {
+      "ms1": 22022,
+      "ms2": 96613,
+      "psm": 47173,
+      "total": 45282,
+      "planta": 38880,
+      "contaminante": 574,
+      "compartilhado": 142,
+      "tambem_no_trigo": 0,
+      "candidato_SmR1": 5686,
+      "porcentagem": 46.869
+    }
+  },
+  "sequencias_distintas_IL": {
+    "planta": 9187,
+    "candidato_SmR1": 1090,
+    "contaminante": 125,
+    "compartilhado": 33
+  },
+  "conjuntos": {
+    "planta": 4928,
+    "candidato_SmR1": 297,
+    "contaminante": 50,
+    "compartilhado": 33
+  },
+  "bacteria": {
+    "CN_B": {
+      "repetidos": 0,
+      "so_neste_grupo": 0,
+      "acessos": []
+    },
+    "SN_A": {
+      "repetidos": 0,
+      "so_neste_grupo": 0,
+      "acessos": []
+    },
+    "SNI_C": {
+      "repetidos": 129,
+      "so_neste_grupo": 129,
+      "acessos": [
+        "A7L4W6",
+        "D8INT8",
+        "D8INU2",
+        "D8IPB3",
+        "D8IPE3",
+        "D8IPE9",
+        "D8IPF0",
+        "D8IPN4",
+        "D8IPP8",
+        "D8IPT1",
+        "D8IPX8",
+        "D8IQP1",
+        "D8IQR4",
+        "D8IR41",
+        "D8IR48",
+        "D8IRE4",
+        "D8IRG1",
+        "D8IRH3",
+        "D8IRM9",
+        "D8IRY4",
+        "D8IRY9",
+        "D8IRZ2",
+        "D8IS17",
+        "D8IS61",
+        "D8ISI8",
+        "D8ISV2",
+        "D8IT11",
+        "D8IT18",
+        "D8IT51",
+        "D8IT55",
+        "D8IT97",
+        "D8ITK9",
+        "D8ITN4",
+        "D8ITN7",
+        "D8ITN8",
+        "D8ITP1",
+        "D8ITX2",
+        "D8ITX3",
+        "D8ITX4",
+        "D8ITY3",
+        "D8ITY7",
+        "D8ITZ0",
+        "D8ITZ1",
+        "D8ITZ9",
+        "D8IU15",
+        "D8IU23",
+        "D8IU65",
+        "D8IU79",
+        "D8IUF6",
+        "D8IUF7",
+        "D8IUJ7",
+        "D8IUK4",
+        "D8IUM6",
+        "D8IUN2",
+        "D8IUP7",
+        "D8IUR9",
+        "D8IUS4",
+        "D8IUT1",
+        "D8IUT3",
+        "D8IUU7",
+        "D8IUV1",
+        "D8IUX2",
+        "D8IUY1",
+        "D8IUZ2",
+        "D8IV46",
+        "D8IVF2",
+        "D8IVF9",
+        "D8IVG0",
+        "D8IVG2",
+        "D8IVG7",
+        "D8IVI1",
+        "D8IVI4",
+        "D8IVI7",
+        "D8IVI8",
+        "D8IVJ0",
+        "D8IVM2",
+        "D8IVM3",
+        "D8IVM4",
+        "D8IVP7",
+        "D8IVY3",
+        "D8IVY4",
+        "D8IW54",
+        "D8IWG7",
+        "D8IWJ4",
+        "D8IWS3",
+        "D8IXD3",
+        "D8IXH8",
+        "D8IY16",
+        "D8IY57",
+        "D8IYH4",
+        "D8IYL4",
+        "D8IYL6",
+        "D8IYL7",
+        "D8IYT0",
+        "D8IZ51",
+        "D8IZ82",
+        "D8IZK3",
+        "D8IZK4",
+        "D8IZK5",
+        "D8IZT0",
+        "D8IZW5",
+        "D8IZW6",
+        "D8IZW7",
+        "D8IZW8",
+        "D8IZX1",
+        "D8IZX4",
+        "D8IZX7",
+        "D8J0D0",
+        "D8J0G1",
+        "D8J0I9",
+        "D8J0K2",
+        "D8J0N7",
+        "D8J0N9",
+        "D8J0S6",
+        "D8J0T4",
+        "D8J0V8",
+        "D8J0Z9",
+        "D8J105",
+        "D8J113",
+        "D8J142",
+        "D8J170",
+        "D8J1A7",
+        "D8J1B4",
+        "D8J1H6",
+        "D8J1P1",
+        "D8J1U4",
+        "D8J1X3",
+        "D8J1Z4",
+        "D8J225"
+      ]
+    }
+  },
+  "nitrogenase": {
+    "nifH": 71,
+    "nifD": 35,
+    "nifK": 59
+  },
+  "direta": {
+    "testaveis": 904,
+    "globais": 123,
+    "r_entre_tecnicas": [
+      0.5518,
+      0.9138,
+      0.9638
+    ],
+    "SN_A_vs_CN_B": {
+      "q_abaixo_005": 66,
+      "aumentaram": 20,
+      "diminuiram": 46,
+      "mesmo_sentido": 66
+    },
+    "SNI_C_vs_SN_A": {
+      "q_abaixo_005": 78,
+      "aumentaram": 40,
+      "diminuiram": 38,
+      "mesmo_sentido": 78
+    },
+    "SNI_C_vs_CN_B": {
+      "q_abaixo_005": 56,
+      "aumentaram": 30,
+      "diminuiram": 26,
+      "mesmo_sentido": 56
+    },
+    "aproximacao_com_dois_q": 29,
+    "aproximacao_com_dois_q_e_sinais_estaveis": 29,
+    "familias_comparaveis": [
+      "GS",
+      "GOGAT_Fd",
+      "GDH",
+      "AlaAT",
+      "AspAT"
+    ],
+    "proximidade": [
+      "783",
+      "SN_A",
+      {
+        "SN_A": 9
+      }
+    ],
+    "proximidade_nitrogenio": [
+      "5",
+      "SN_A",
+      {
+        "SN_A": 9
+      }
+    ]
+  },
+  "alinhada": {
+    "testaveis": 1354,
+    "globais": 466,
+    "r_entre_tecnicas": [
+      0.6806,
+      0.9217,
+      0.9663
+    ],
+    "SN_A_vs_CN_B": {
+      "q_abaixo_005": 299,
+      "aumentaram": 128,
+      "diminuiram": 171,
+      "mesmo_sentido": 299
+    },
+    "SNI_C_vs_SN_A": {
+      "q_abaixo_005": 299,
+      "aumentaram": 145,
+      "diminuiram": 154,
+      "mesmo_sentido": 299
+    },
+    "SNI_C_vs_CN_B": {
+      "q_abaixo_005": 277,
+      "aumentaram": 133,
+      "diminuiram": 144,
+      "mesmo_sentido": 277
+    },
+    "aproximacao_com_dois_q": 140,
+    "aproximacao_com_dois_q_e_sinais_estaveis": 140,
+    "familias_comparaveis": [
+      "GS",
+      "GOGAT_Fd",
+      "GOGAT_NADH",
+      "GDH",
+      "NiR",
+      "AS",
+      "AlaAT",
+      "AspAT"
+    ],
+    "proximidade": [
+      "1354",
+      "SN_A",
+      {
+        "SN_A": 9
+      }
+    ],
+    "proximidade_nitrogenio": [
+      "8",
+      "SN_A",
+      {
+        "SN_A": 9
+      }
+    ]
+  },
+  "local": {
+    "testaveis": 1044,
+    "globais": 496,
+    "r_entre_tecnicas": [
+      0.9797,
+      0.9849,
+      0.9893
+    ],
+    "SN_A_vs_CN_B": {
+      "q_abaixo_005": 365,
+      "aumentaram": 175,
+      "diminuiram": 190,
+      "mesmo_sentido": 365
+    },
+    "SNI_C_vs_SN_A": {
+      "q_abaixo_005": 377,
+      "aumentaram": 207,
+      "diminuiram": 170,
+      "mesmo_sentido": 377
+    },
+    "SNI_C_vs_CN_B": {
+      "q_abaixo_005": 238,
+      "aumentaram": 140,
+      "diminuiram": 98,
+      "mesmo_sentido": 238
+    },
+    "aproximacao_com_dois_q": 207,
+    "aproximacao_com_dois_q_e_sinais_estaveis": 207,
+    "familias_comparaveis": [
+      "GS",
+      "GOGAT_Fd",
+      "GDH",
+      "AMT",
+      "AlaAT",
+      "AspAT"
+    ],
+    "proximidade": [
+      "898",
+      "CN_B",
+      {
+        "CN_B": 9
+      }
+    ],
+    "proximidade_nitrogenio": [
+      "5",
+      "SN_A",
+      {
+        "SN_A": 5,
+        "CN_B": 4
+      }
+    ]
+  }
+}

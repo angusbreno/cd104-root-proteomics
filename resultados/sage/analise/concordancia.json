@@ -1,0 +1,37 @@
+{
+  "SN_A_vs_CN_B": {
+    "testaveis_nas_tres": 143,
+    "mesmo_sinal_e_tres_q": 0,
+    "aumentaram": 0,
+    "estaveis": 0
+  },
+  "SNI_C_vs_SN_A": {
+    "testaveis_nas_tres": 143,
+    "mesmo_sinal_e_tres_q": 0,
+    "aumentaram": 0,
+    "estaveis": 0
+  },
+  "SNI_C_vs_CN_B": {
+    "testaveis_nas_tres": 143,
+    "mesmo_sinal_e_tres_q": 0,
+    "aumentaram": 0,
+    "estaveis": 0
+  },
+  "aproximacao_concordante": 0,
+  "conjuntos_completos_em_comum": 130,
+  "local": {
+    "AB": 0.88297,
+    "AC": 0.83699,
+    "BC": 0.31734
+  },
+  "direta": {
+    "AB": -0.92496,
+    "AC": 0.17121,
+    "BC": -0.3269
+  },
+  "alinhada": {
+    "AB": -0.45795,
+    "AC": 0.57297,
+    "BC": 0.14365
+  }
+}

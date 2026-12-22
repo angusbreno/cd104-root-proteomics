@@ -1,0 +1,12 @@
+__pycache__/
+.DS_Store
+.cache/
+node_modules/
+review/
+originais/
+MSRaizCD104*/
+ferramentas/
+*.RAW
+*.mzML
+*.zip
+PRIDE/

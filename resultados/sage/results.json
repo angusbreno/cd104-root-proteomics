@@ -1,0 +1,108 @@
+{
+  "version": "0.14.6",
+  "database": {
+    "bucket_size": 65536,
+    "enzyme": {
+      "missed_cleavages": 2,
+      "min_len": 7,
+      "max_len": 50,
+      "cleave_at": "KR",
+      "restrict": null,
+      "c_terminal": true,
+      "semi_enzymatic": false
+    },
+    "fragment_min_mz": 70.0,
+    "fragment_max_mz": 2000.0,
+    "peptide_min_mass": 500.0,
+    "peptide_max_mass": 6000.0,
+    "ion_kinds": [
+      "b",
+      "y"
+    ],
+    "min_ion_index": 2,
+    "static_mods": {
+      "C": 57.021465
+    },
+    "variable_mods": {
+      "M": [
+        15.994915
+      ],
+      "[": [
+        42.010567
+      ]
+    },
+    "max_variable_mods": 3,
+    "decoy_tag": "rev_",
+    "generate_decoys": true,
+    "fasta": "bancos/busca_com_contaminantes.fasta"
+  },
+  "quant": {
+    "tmt": null,
+    "tmt_settings": {
+      "level": 3,
+      "sn": false
+    },
+    "lfq": true,
+    "lfq_settings": {
+      "peak_scoring": "Hybrid",
+      "integration": "Sum",
+      "spectral_angle": 0.7,
+      "ppm_tolerance": 5.0,
+      "combine_charge_states": true
+    }
+  },
+  "precursor_tol": {
+    "ppm": [
+      -10.0,
+      10.0
+    ]
+  },
+  "fragment_tol": {
+    "da": [
+      -0.5,
+      0.5
+    ]
+  },
+  "precursor_charge": [
+    2,
+    6
+  ],
+  "isotope_errors": [
+    0,
+    2
+  ],
+  "deisotope": false,
+  "chimera": false,
+  "wide_window": false,
+  "min_peaks": 15,
+  "max_peaks": 150,
+  "max_fragment_charge": null,
+  "min_matched_peaks": 5,
+  "report_psms": 1,
+  "predict_rt": true,
+  "mzml_paths": [
+    "resultados/mzML/20201113_47720_Marise_B1_3.mzML",
+    "resultados/mzML/20201113_47720_Marise_B1_4.mzML",
+    "resultados/mzML/20201113_47920_Marise_B3_3.mzML",
+    "resultados/mzML/20201113_47920_Marise_B3_5.mzML",
+    "resultados/mzML/20201113_48020_Marise_B4_3.mzML",
+    "resultados/mzML/20201113_48020_Marise_B4_4.mzML",
+    "resultados/mzML/20201113_47320_Marise_A1_3.mzML",
+    "resultados/mzML/20201113_47320_Marise_A1_4.mzML",
+    "resultados/mzML/20201113_47520_Marise_A3_3.mzML",
+    "resultados/mzML/20201113_47520_Marise_A3_4.mzML",
+    "resultados/mzML/20201113_47620_Marise_A4_3.mzML",
+    "resultados/mzML/20201113_47620_Marise_A4_4.mzML",
+    "resultados/mzML/20201113_48120_Marise_C1_3.mzML",
+    "resultados/mzML/20201113_48120_Marise_C1_4.mzML",
+    "resultados/mzML/20201113_48220_Marise_C2_5.mzML",
+    "resultados/mzML/20201113_48220_Marise_C2_6.mzML",
+    "resultados/mzML/20201113_48420_Marise_C4_3.mzML",
+    "resultados/mzML/20201113_48420_Marise_C4_4.mzML"
+  ],
+  "output_paths": [
+    "resultados/sage/results.sage.tsv",
+    "resultados/sage/lfq.tsv",
+    "resultados/sage/results.json"
+  ]
+}

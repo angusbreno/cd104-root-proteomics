@@ -1,0 +1,235 @@
+Acesso	ID	Proteína	B1	B3	B4	A1	A3	A4	C1	C2	C4
+D8IZK3	R0203	Nitrogenase molybdenum-iron protein beta chain							-0.46879170172980444	0.3653021614057135	0.0
+D8IZK5	R0205	Nitrogenase iron protein							-0.44284043283204255	0.0	0.1606494204312945
+D8IZK4	R0204	Nitrogenase protein alpha chain							-0.3786145566969559	0.3876497545789306	0.0
+P52894	R0409	Alanine aminotransferase 2									
+P12783	R0326	Phosphoglycerate kinase, cytosolic	-0.033766496879820806	-0.19429008000988546	-0.13715790870264755	0.021216364994032233	-0.8954962029591798	0.0	0.40145680377684556	0.6683925374586508	0.5372399612350023
+Q8L5C6	R0489	Xylanase inhibitor protein 1	-0.5912132406078365	-0.16218985518833406	-0.05461551693751687	-0.6446603998071367	-0.600027810450932	0.06226241587413739	0.2238684088080536	0.5415976148911916	0.5470435168985279
+Q43470	R0477	14-3-3-like protein B				0.27495248809221096	-0.3256142353832914	0.0			
+Q4LB22	R0484	S-adenosylmethionine synthase 3	-0.26667976518485936	-0.22649693077614685	-0.8518665121680442	-0.08548599295890913	0.23262141591391838	0.19805277003884925			
+P05167	R0280	Thiol protease aleurain	-0.5608099434572473	-0.6956709472261409	0.16462279484560227	0.2530842028075	0.0814683521505053		-0.0814683521505053	-0.34590208892473484	0.22698301873463578
+D9YT79	R0254	Nucleotide pyrophosphatase/phosphodiesterase 1	0.0	0.0		-0.0952949480348444	0.10898075854431966	-0.3426951435018992	0.3900740244683192	0.504768530681373	-0.37865709264023906
+P00413	R0263	Cytochrome c oxidase subunit 2		-0.1763428388919266	-0.031182874259876314	0.26699029161514787	-0.20308920685618048	0.2920922769163177	0.031182874259879867	0.34985944566595606	-0.06356086627700819
+P20858	R0343	ATP synthase subunit beta, chloroplastic	0.3930073846186133	0.0	-0.39125598815728324						
+Q9ZRA8	R0506	Tubulin beta-5 chain		-0.2284204076346299		0.0		0.15523497557367705			
+D8J0V8	R0229	Chaperonin GroEL							-0.12880683109018776	0.4449825260114686	0.0
+D8IZX7	R0219	Aconitate hydratase							-0.14795882620931877	0.5062604445400538	0.0
+D8J0S6	R0227	alcohol dehydrogenase							-0.33038054010052864	0.5024266294629669	0.0
+D8IVM2	R0159	ATP synthase subunit beta							-0.15775197640596517	0.4883472391324446	0.0
+D8IUN2	R0126	Outer membrane (Porin) protein							-0.07088190273182171	0.43464341619476343	0.0
+D8IPP8	R0045	ABC-type branched-chain amino acid transport system,…							-0.2248799726303865	0.2515092794525522	0.0
+D8IY57	R0187	ABC-type urea transport system, periplasmic component…							-0.28344762336932305	0.1466943886122536	0.0
+D8IZW7	R0215	2-oxoglutarate dehydrogenase E1 component							-0.06865398629116903	0.3592116940692591	0.0
+D8IS61	R0071	NAD+ dependent acetaldehyde dehydrogenase protein							-0.16522459625127794	0.5782713606035585	0.0
+D8IPT1	R0046	NADPH:quinone oxidoreductase protein							-0.12649111310512584	0.22981711465525123	-0.0046937571527978506
+D8IVI7	R0156	Transferase kinase protein							-0.5067655703161194	0.24108764239978342	0.0
+D8J142	R0234	Glutamine synthetase							-0.21013096648571583	0.3174139880743656	0.0
+D8IRZ2	R0065	ABC-type glutamate/aspartate transport system,…							-0.9761379263768006	0.307313127889687	0.0
+D8IT51	R0085	Chaperone protein ClpB							-0.962419824333697	0.4673483958995277	0.0
+D8ITX2	R0097	Membrane protein							-0.36839218205579094	0.17408118831172104	0.0
+D8ITY3	R0101	Elongation factor Tu							-0.43563716353326853	0.30847417680787714	0.0
+D8IWS3	R0174	D-xylose-binding periplasmic protein							-0.6221078810248422	0.8570261113139139	0.0
+D8IT11	R0082	Flagellin							0.0	0.48344705279162525	-0.056277892850715716
+D8IU79	R0115	Outer membrane porin protein							-0.2212866656218928	0.2945358369968005	0.0
+D8IUK4	R0124	ABC-type transport system, periplasmic…							0.0	0.19650785624759948	-0.003451910870873931
+D8IVM4	R0161	ATP synthase subunit alpha							-0.0889797021223071	0.37019148545108926	0.0
+D8IZX4	R0218	Malate dehydrogenase							-0.3631426557389137	0.35032168592763746	0.0
+D8IT55	R0087	Isocitrate lyase							0.0	0.9781221864418068	-0.5738290685383767
+D8ITN7	R0093	NAD_dependent epimerase/dehydratase protein							-0.30378022515826864	0.48097442613634733	0.0
+D8IUJ7	R0122	Porin transmembrane protein							0.0	0.03345229907378133	-0.047582707437959115
+D8IUZ2	R0144	Outer membrane protein (Porin) signal peptide protein							-0.6816356871217764	0.23702404580892988	0.0
+D8IVI4	R0154	ABC-type sugar transport system, periplasmic component…							-0.820469829141679	0.027201987246399995	0.0
+D8IVY3	R0165	3-hydroxyacyl-CoA dehydrogenase oxidoreductase protein							-0.15110777305099887	0.49953405914356885	0.0
+D8J105	R0232	Outer membrane (Porin) protein							-0.624806900570718	0.0342795828876401	0.0
+D8J1A7	R0237	Outer membrane W protein							-0.9467786986296396	0.711953709634706	0.0
+D8IUY1	R0143	ABC-type branched-chain amino acid transport system,…							-0.5094990745684402	0.36215758797308695	0.0
+D8IV46	R0146	Acetyl-CoA acetyltransferase (Acetoacetyl-CoA thiolase)…							-0.19926383685007032	0.5097918289059304	0.0
+D8IVI8	R0157	Acetolactate synthase protein							-0.5500373883419751	0.1353411945876637	0.0
+D8IWG7	R0171	Universal stress protein							-0.3383070181466401	0.30413223541096457	0.0
+D8IRH3	R0061	ABC-type branched-chain amino acid transport system,…							-0.5509459176203535	0.44681310283354136	0.0
+D8ISI8	R0075	L-asparaginase/archaeal Glu-tRNAGln amidotransferase…							-0.33999722953200084	0.5795679055176386	0.0
+D8IZ51	R0195	ABC-type amino acid transport system, periplasmic…							-0.5682209514229335	0.0	0.16396805758088462
+D8IZW5	R0213	Dihydrolipoyl dehydrogenase							-0.02593559597672801	0.5262279140065385	0.0
+D8IZW6	R0214	Dihydrolipoyllysine-residue succinyltransferase…							0.0	0.46892397187200885	-0.07498873605143075
+D8IRE4	R0059	Polyribonucleotide nucleotidyltransferase							-0.2619510323578016	0.5459863177261965	0.0
+D8IQR4	R0054	ABC-type branched-chain amino acid transport system,…							-0.19844726798237744	0.4205579501141692	0.0
+D8IUP7	R0129	Alkyl hydroperoxide reductase C							-0.2550854506817348	0.35322805014841663	0.0
+D8IWJ4	R0172	Isocitrate dehydrogenase [NADP]									
+D8IYT0	R0193	Enolase							-0.09249217229226048	0.3551128717860621	0.0
+D8IZW8	R0216	Citrate synthase							-0.2239110965828015	0.49062850270139435	0.0
+D8IZX1	R0217	Succinate dehydrogenase flavoprotein subunit							-0.9988163238322159	0.4951123259629391	0.0
+D8J0N9	R0226	NADH:flavin oxidoreductase/NADH oxidase family protein							-0.8006175796604218	0.3143536352625773	0.0
+D8INT8	R0027	Catalase-peroxidase							-0.4989399418910949	0.7275803136411945	0.0
+D8IQP1	R0053	Phasin family protein protein							-0.7110949083989944	0.2452441451903482	0.0
+D8IR48	R0058	Signal peptide protein							-1.3721091422351455	0.49273700788697816	0.0
+D8ITY7	R0102	Large ribosomal subunit protein uL1							-0.815919465546374	0.3307437969804816	0.0
+D8IVF2	R0147	Molecular chaperone, small heat shock protein							-1.059367583846349	0.6838346182412263	0.0
+D8IVF9	R0148	Periplasmic or secreted lipoprotein							-0.4218032747759395	0.5461764868037804	0.0
+D8IYL6	R0191	Succinate--CoA ligase [ADP-forming] subunit beta							-0.6234150158467422	0.284805139428439	0.0
+D8J0N7	R0225	Probable cytosol aminopeptidase							-0.16666278908060228	0.404227065415359	0.020722968795816143
+D8J0Z9	R0231	ABC-type sugar transport system, periplasmic component…							-0.5609787598073162	0.12711339638900654	0.0
+A7L4W6	R0014	Molybdate-binding protein ModA							-0.5112603587554716	0.6263744111908416	0.0
+D8ITK9	R0090	ABC-type uncharacterized transport system, periplasmic…							-0.897792543662387	0.20762248771147185	0.0
+D8ITX3	R0098	Nitrogen regulatory PII-like protein							-0.45287784722614965	0.17159017675523636	0.0
+D8IU23	R0112	Outer membrane protein assembly factor BamA							-0.3087332205145099	0.49514203502308085	0.0
+D8IUF7	R0118	UDP-N-acetylglucosamine 2-epimerase protein							-0.17276384845417248	0.0	0.017033917338759252
+D8IVY4	R0166	acetyl-CoA C-acyltransferase							-0.47299443533698593	0.6789595787970786	0.0
+D8J0G1	R0222	Malate synthase							0.0	0.42456861117430833	-0.07244204851166103
+D8J1H6	R0242	ABC-type spermidine/putrescine transport system,…							-0.18513360397828293	0.253271839526823	0.0
+D8J1Z4	R0251	Aspartate-semialdehyde dehydrogenase							-0.6673154551514173	0.619747819684143	0.0
+D8INU2	R0028	Beta-hydroxybutyrate dehydrogenase protein							-0.372072399805603	0.6881948026661373	0.0
+D8IR41	R0057	30S ribosomal protein S1							-0.23733497980255436	0.4564759894029997	0.0
+D8IRM9	R0062	Glutathione-binding protein GsiB							-0.14678323299919427	0.3777470417519737	0.0
+D8IT97	R0088	ABC-type amino acid transport/signal transduction…									
+D8ITZ9	R0108	Large ribosomal subunit protein uL3							-0.02684745955358636	0.044978905324803975	-0.027671002144831647
+D8IUU7	R0139	DNA-directed RNA polymerase subunit alpha							-0.3991670054571621	0.5272790864041461	0.0
+D8IUX2	R0142	Carboxy-terminal processing protease transmembrane protein									
+D8IVG7	R0152	Phosphate acetyl/butaryl transferase protein							-0.08578514425450834	0.9822523614625709	0.0
+D8IVI1	R0153	Myo-inositol 2-dehydrogenase protein							-0.9523604661243965	0.0	0.10361999415578893
+D8IYL4	R0190	Protein RecA									
+D8IYL7	R0192	Succinate--CoA ligase [ADP-forming] subunit alpha		3.0124664623411306					-0.37453866724519536	0.34421833549767555	0.0
+D8IPB3	R0035	Glyceraldehyde-3-phosphate dehydrogenase							-0.8316442400982211	0.11692578688696642	0.0
+D8IRY4	R0063	Small ribosomal subunit protein uS9									
+D8IT18	R0083	Large ribosomal subunit protein bL9							-0.8400908676087973	0.4174540745709443	0.0
+D8ITX4	R0099	Ammonium transporter							-0.2695393170407261	0.0	-0.1933875440653008
+D8IU15	R0110	Small ribosomal subunit protein uS2									
+D8IUM6	R0125	Adenosylhomocysteinase							-0.25393980772449076	0.28434931832543064	0.0
+D8IUR9	R0130	Elongation factor G							-0.2118654410644467	0.5864529845619941	0.0
+D8IUT1	R0134	Large ribosomal subunit protein uL14							-0.6721252894795384	0.43490799164739613	0.0
+D8IUT2	R0135	Large ribosomal subunit protein uL24									
+D8IUT6	R0136	Large ribosomal subunit protein uL6									
+D8IVP7	R0162	OmpA family protein							-0.32665339784482583	0.9347983225347996	0.0
+D8IYH4	R0189	Chaperone protein DnaK							-0.00028576261359347654	0.5063734194382086	-0.10293245750481006
+D8J0D0	R0220	Acetoacetyl-CoA reductase protein							-0.26807905704294743	-0.0472396260468253	0.0
+D8J113	R0233	ABC-type sugar transport system, periplasmic component…									
+D8J1X3	R0249	Transmembrane lipoprotein							-0.046845143919334475	0.3085803527974882	-0.024782839580831606
+D8J225	R0253	Acetylornithine aminotransferase							-0.7054518053711849	0.30514371091792825	0.0
+D8IPE9	R0038	Pyruvate dehydrogenase E1 component									
+D8IPN4	R0044	Arginine/lysine/ornithine decarboxylase protein							-0.9471814975462749	0.0	0.0698423823355121
+D8IPX8	R0048	Large ribosomal subunit protein bL19							-1.475662015418056	0.32374731846149096	0.0
+D8IRG1	R0060	NADH-quinone oxidoreductase							-0.28019553465993496	0.2048108296003157	0.0
+D8IS17	R0067	Universal stress protein							-1.0491462563804816	0.5142806907632718	0.0
+D8ITN4	R0091	Dehydrogenase protein							0.05332157729436915	-0.2920065011381787	0.0
+D8ITN8	R0094	DegT/DnrJ/EryC1/StrS aminotransferase family protein							-0.8606845047742517	0.19075306476097253	0.0
+D8ITP1	R0095	Beta sliding clamp							-0.5605221381017458	0.5902921253503024	0.0
+D8ITZ0	R0104	DNA-directed RNA polymerase subunit beta									
+D8IUS4	R0131	Large ribosomal subunit protein uL2							-0.7670125205591063	0.1450802541539744	0.0
+D8IUV1	R0140	Thioredoxin peroxidase							-0.29282698542764507	0.43266119955269744	0.0
+D8IVG2	R0150	Phasin family protein							-0.8155955081994577	0.39439967422605804	0.0
+D8IVM3	R0160	ATP synthase gamma chain									
+D8IW54	R0167	HU histone family DNA-binding protein									
+D8IY16	R0186	Hemolysin protein							-0.12058718642891364	0.5668804690744231	0.0
+D8IZT0	R0209	ABC-type amino acid transport system, periplasmic…							-0.24967456052925918	0.5080962279839714	0.0
+D8J0T4	R0228	ABC-type sugar transport system, periplasmic component…							-0.8028783707428708	0.39793075213411555	0.0
+D8J1U4	R0248	Osmotically-inducible protein Y							-0.5169795953242016	0.12605239035767113	0.0
+D8IRY9	R0064	ABC-type glutamate/aspartate transport system, ATPase…							-0.39108259331367634	0.2992352909458047	-0.003353436473446436
+D8ISV2	R0080	Cytochrome b							-0.365270713057658	0.0806732715056917	0.0
+D8ITZ1	R0105	DNA-directed RNA polymerase subunit beta'							0.0	0.45459020261432315	-0.19452889428020015
+D8IU65	R0114	Permease of the major facilitator superfamily protein							0.0	0.32801581842267424	-0.40465045341432315
+D8IUF6	R0117	UDP-glucose 4-epimerase							-0.31351036244942776	0.5550434392507562	0.0
+D8IVG0	R0149	Universal stress protein							-0.8774376544327147	0.24745456944265243	0.0
+D8IVJ0	R0158	Myo-inositol catabolism protein							-0.4814203676682105	0.0	0.1312137731026688
+D8IXD3	R0176	Protein-L-isoaspartate O-methyltransferase							-0.2586744463811499	0.7251317318061652	0.0
+D8IXH8	R0177	Trigger factor							-1.0809041045161791	0.37720311152035535	0.0
+D8IZ82	R0199	Signal peptide protein							-0.3219054934299521	0.0	0.1578878555002241
+D8IZV4	R0212	Nucleoside diphosphate kinase							-0.8988993209050555	0.5172200486137015	0.0
+D8J0I9	R0223	Cytochrome bd-type quinol oxidase, subunit 1, protein							0.0	0.5320169315633123	-0.3983258113257193
+D8J0K2	R0224	Intracellular protease/amidase protein									
+D8J170	R0236	Aminotransferase							-1.1037913511111235	0.06464862455369058	0.0
+D8J1M6	R0243	ABC-type dipeptide transporter, periplasmic…							-0.27307914866206673	0.584814240749342	0.0
+P11383	R0313	Ribulose bisphosphate carboxylase large chain	0.4228953911315436	0.22430101522300916					-0.26790091078157374	0.0	-0.7938255055121672
+P11955	R0317	26 kDa endochitinase 1				0.5811971359291306	-0.6558538900240762	0.40768692908373083	-1.1965096813262228	-0.4076869290837344	0.7665274676363509
+P52184	R0405	Profilin-1	-0.4626854081328524	-0.32812757338422927	0.0	0.051293083495593805	1.0157001692056156	0.5059690732628717	-0.24114554438672542	0.37380771265191726	-0.0654973500045557
+Q1XH04	R0451	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-…	0.5270970755036117	0.0	-0.40389087778493504						
+Q9XPT0	R0505	ATP synthase subunit a, chloroplastic	1.2898741811542678	1.8133691661134534	-1.3733941735507287	0.0					-0.22888069406660705
+D8IZ55	R0196	methylmalonate-semialdehyde dehydrogenase (CoA acylating)									
+D8IZ76	R0198	Outer membrane W protein							-1.7097592858599917	0.8688898048737599	0.0
+D8IPF1	R0040	Dihydrolipoyl dehydrogenase									
+D8IQ11	R0049	Fumarate hydratase class I									
+D8IVG6	R0151	Enoyl-[acyl-carrier-protein] reductase [NADH]									
+D8IVI6	R0155	ABC-type sugar transport system, ATPase component protein							-0.3645934089492897	0.0	0.03095932270708701
+D8J1P1	R0244	NADP-dependent malic enzyme oxidoreductase protein									
+D8J1X4	R0250	4-hydroxy-tetrahydrodipicolinate synthase									
+D8IP73	R0032	Glycolate/propanediol utilization protein									
+D8IPE3	R0037	D-amino acid dehydrogenase, small subunit, protein									
+D8IPF0	R0039	Acetyltransferase component of pyruvate dehydrogenase…									
+D8IPK7	R0042	Enoyl-[acyl-carrier-protein] reductase [NADH]									
+D8IQY7	R0055	Acetolactate synthase									
+D8IS13	R0066	Short-chain alcohol dehydrogenase protein									
+D8IS53	R0069	Glutamate synthase [NADPH] large chain									
+D8ISB7	R0074	Chemotaxis signal transduction protein							-0.4709216535695404	0.2283545046373554	0.0
+D8ITN6	R0092	Lipopolysaccharide biosynthesis protein									
+D8IU00	R0109	Large ribosomal subunit protein uL4									
+D8IU16	R0111	Elongation factor Ts									
+D8IUI7	R0120	ABC-type amino acid transport/signal transduction…									
+D8IUJ8	R0123	Thiamine pyrimidine synthase							0.0	0.2718292036806673	-0.03788211107977446
+D8IWJ7	R0173	phosphoserine phosphatase									
+D8IXY1	R0183	Acyl CoA:acetate/3-ketoacid CoA transferase, beta…									
+D8IZC6	R0201	ABC-type sugar transport system, periplasmic component…									
+D8J0Z5	R0230	ABC-type sugar transport system, periplasmic component…							-0.5388660957577862	0.36428690732600444	0.0
+D8J1B4	R0238	Cbb3-type cytochrome c oxidase subunit									
+D8J1S9	R0247	Large ribosomal subunit protein bL28									
+D8IP40	R0031	Outer membrane protein (Porin) signal peptide protein									
+D8IP95	R0033	ATP-dependent protease (ATP-binding specificity…									
+D8IPB1	R0034	Transketolase									
+D8IPD6	R0036	NAD-dependent aldehyde dehydrogenase protein							-0.6316301505611115	0.0	0.27168207930756694
+D8IPG0	R0041	Uncharacterized protein							-1.0262452704146128	0.4154292480061308	0.0
+D8IPL7	R0043	Methyl-accepting chemotaxis protein									
+D8IPT2	R0047	Nuclear transport factor 2 family protein									
+D8IQ24	R0050	ABC-type amino acid transport system, periplasmic…									
+D8IQC0	R0051	NADPH:quinone oxidoreductase protein									
+D8IQN5	R0052	Peptidyl-prolyl cis-trans isomerase							-0.7718928151603102	0.431228756613649	0.0
+D8IS50	R0068	SPFH domain-containing protein									
+D8IS60	R0070	Nitrogen regulatory P-II protein									
+D8IS67	R0072	Thioredoxin reductase									
+D8IS96	R0073	Probable periplasmic serine endoprotease DegP-like							-0.5233965816596573	0.6488413691421826	0.0
+D8ISV0	R0078	Stringent starvation transcription regulator A protein									
+D8ISV1	R0079	Cytochrome c1 transmembrane protein									
+D8ISV3	R0081	Ubiquinol-cytochrome c reductase iron-sulfur subunit									
+D8IT23	R0084	ATPase, phosphate starvation-inducible, protein							-1.0095889230961994	0.3296140641507641	0.0
+D8IT53	R0086	4-hydroxy-4-methyl-2-oxoglutarate aldolase									
+D8ITC0	R0089	Ribosome-binding ATPase YchF									
+D8ITS8	R0096	Acyl-CoA transferase protein							-1.1101407973087731	0.09291448433096505	0.0
+D8ITX6	R0100	Glutathione synthetase							-0.43817247613889876	0.01802479345075625	0.0
+D8ITY8	R0103	Large ribosomal subunit protein uL10									
+D8ITZ6	R0106	Elongation factor G							-0.07832165101653388	0.23347389897801918	0.0
+D8IU42	R0113	Inosine-5'-monophosphate dehydrogenase									
+D8IUH8	R0119	Inorganic triphosphatase									
+D8IUJ1	R0121	Adenine deaminase							-1.2994802475025722	0.23031554987851166	0.0
+D8IUN8	R0128	Acetylglutamate kinase							-0.5699470513902938	0.32410719591745263	0.0
+D8IUS6	R0132	Large ribosomal subunit protein uL22									
+D8IUS8	R0133	Large ribosomal subunit protein uL16									
+D8IUT7	R0137	Large ribosomal subunit protein uL18									
+D8IUT8	R0138	Small ribosomal subunit protein uS5									
+D8IUV8	R0141	Delta-aminolevulinic acid dehydratase							-0.7944971439872788	0.14483494188501567	0.0
+D8IV06	R0145	Aspartate--tRNA(Asp/Asn) ligase									
+D8IVQ4	R0163	Probable periplasmic serine endoprotease DegP-like									
+D8IW74	R0168	Protein translocase subunit SecA									
+D8IW91	R0169	Large ribosomal subunit protein bL21									
+D8IW92	R0170	Large ribosomal subunit protein bL27									
+D8IXC9	R0175	Acriflavin resistance lipoprotein A protein							-0.8406409722848167	0.01456010001661312	0.0
+D8IXI5	R0178	Signal transduction protein									
+D8IXI8	R0179	L-lactate dehydrogenase protein									
+D8IXM9	R0180	ABC-type branched-chain amino acid transport system,…									
+D8IXR1	R0181	Uncharacterized protein									
+D8IXV7	R0182	histidine kinase	-0.045730844070128285	-0.09823841954472456	-0.017868258418754834		0.2570900641345233	0.27621877680723017		0.017868258418754834	
+D8IXY2	R0184	Acyl CoA:acetate/3-ketoacid CoA transferase, alpha…									
+D8IXZ1	R0185	Omega-amino acid/pyruvate aminotransferase protein									
+D8IYE8	R0188	N6-adenine-specific DNA methylase protein	-0.04114351051606491	-0.39776653179826127	-0.052890022888966826	0.8583110885797254	0.5074483992446055	0.6792566049265751	0.0	0.17974027601818676	-0.10554885296596694
+D8IYZ5	R0194	Electron transfer flavoprotein, alpha subunit, protein							0.0	-0.2985072677083771	0.2471444345001821
+D8IZ71	R0197	Fructose-1,6-bisphosphate aldolase							-0.11340960650672827	0.0	0.014565578285374414
+D8IZ85	R0200	Adenylosuccinate lyase									
+D8IZE2	R0202	Type VI secretion system effector Hcp domain-containing…									
+D8IZK8	R0206	Uncharacterized protein							-0.6745300296298744	0.05270052850306328	0.0
+D8IZM6	R0207	Molybdenum transport protein							0.0	0.5166467431521866	-0.23212986543862613
+D8IZS4	R0208	Phosphoenolpyruvate carboxylase									
+D8IZU3	R0210	Protein HflC									
+D8IZU8	R0211	Outer membrane protein assembly factor BamB									
+D8J0D1	R0221	Poly(3-hydroxyalkanoate) synthetase protein									
+D8J163	R0235	Methyl-accepting chemotaxis transducer transmembrane…									
+D8J1B5	R0239	Cbb3-type cytochrome c oxidase, subunit II…									
+D8J1B6	R0240	cytochrome-c oxidase									
+D8J1G8	R0241	PKHD-type hydroxylase protein									
+D8J1R1	R0245	Superoxide dismutase									
+D8J1R7	R0246	Adenylate kinase							-0.1433720542743373	0.4336066429310961	0.0
+D8J209	R0252	Glutathione reductase protein									

@@ -1,0 +1,110 @@
+{
+  "01_injecoes_e_amostras": [
+    18,
+    9
+  ],
+  "02_PSM_tres_filtros_revisado_ampliado": [
+    33323,
+    131476
+  ],
+  "03_proteinas_por_origem": {
+    "Planta": 502,
+    "SmR1": 285
+  },
+  "04_Venn_1_de_3_e_2_de_3": [
+    {
+      "A": 59,
+      "A+C": 31,
+      "B": 34,
+      "B+A": 56,
+      "B+A+C": 253,
+      "B+C": 42,
+      "C": 27
+    },
+    {
+      "A": 56,
+      "A+C": 22,
+      "B": 43,
+      "B+A": 46,
+      "B+A+C": 188,
+      "B+C": 28,
+      "C": 21,
+      "Fora": 98
+    }
+  ],
+  "05_grupos_vegetais_sem_exclusivo_externo": 3403,
+  "06_classes": 2480,
+  "07_comparaveis_e_completas": [
+    187,
+    139
+  ],
+  "08_contrastes_q_menor_005": {
+    "A_B": 69,
+    "C_A": 77,
+    "C_B": 56
+  },
+  "09_nifD": [
+    33,
+    6,
+    [
+      "C1",
+      "C2",
+      "C4"
+    ]
+  ],
+  "09_nifH": [
+    55,
+    6,
+    [
+      "C1",
+      "C2",
+      "C4"
+    ]
+  ],
+  "09_nifK": [
+    51,
+    10,
+    [
+      "C1",
+      "C2",
+      "C4"
+    ]
+  ],
+  "10_GO_KO_via_Planta": [
+    468,
+    295,
+    243
+  ],
+  "10_GO_KO_via_SmR1": [
+    251,
+    244,
+    188
+  ],
+  "11_grupos_vegetais_map00910": [
+    "T1064",
+    "T1860",
+    "T1861",
+    "T1950",
+    "T2356",
+    "T2357",
+    "T2750",
+    "T2751",
+    "T2752",
+    "T3672",
+    "T3673",
+    "T4114",
+    "T4190",
+    "T4191",
+    "T4319"
+  ],
+  "12_alvos_bacterianos_verificados": 15,
+  "13_categorias_testes_e_q_menor_005": [
+    534,
+    6
+  ],
+  "14_C_em_relacao_a_A_e_B": {
+    "abaixo": 6,
+    "acima": 19,
+    "demais": 162
+  }
+}

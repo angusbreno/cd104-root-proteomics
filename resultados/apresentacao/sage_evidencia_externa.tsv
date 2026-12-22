@@ -1,0 +1,575 @@
+Grupo	Acesso	Nome	Único fora	Sequências compatíveis no estudo
+R0331	P13564	Glutamine synthetase leaf isozyme, chloroplastic	False	16
+R0449	Q06378	Glutamine synthetase	False	7
+R0371	P31922	Sucrose synthase 1	False	42
+R0460	Q40002	V-type proton ATPase catalytic subunit A (Fragment)	False	28
+R0424	P83970	Plasma membrane ATPase	False	27
+R0265	P00828	ATP synthase subunit beta, chloroplastic	False	26
+R0265	P20858	ATP synthase subunit beta, chloroplastic	True	28
+R0265	P62614	ATP synthase subunit beta, chloroplastic	False	26
+R0385	P36183	Endoplasmin homolog	False	26
+R0482	Q43772	UTP--glucose-1-phosphate uridylyltransferase	False	25
+R0288	P05698	Ribulose bisphosphate carboxylase large chain	False	28
+R0288	P11383	Ribulose bisphosphate carboxylase large chain	True	29
+R0288	P25413	Ribulose bisphosphate carboxylase large chain (Fragment)	False	22
+R0288	P25414	Ribulose bisphosphate carboxylase large chain (Fragment)	False	22
+R0465	Q40078	V-type proton ATPase subunit B 1	False	24
+R0465	Q40079	V-type proton ATPase subunit B 2	False	22
+R0002	A1E9I8	ATP synthase subunit alpha, chloroplastic	False	22
+R0002	P12112	ATP synthase subunit alpha, chloroplastic	False	23
+R0324	P12782	Phosphoglycerate kinase, chloroplastic	False	23
+R0374	P32112	Adenosylhomocysteinase	False	21
+R0329	P12862	ATP synthase subunit alpha, mitochondrial	False	19
+R0390	P41378	Eukaryotic initiation factor 4A	False	18
+R0354	P26517	Glyceraldehyde-3-phosphate dehydrogenase 1, cytosolic	False	21
+R0302	P08823	RuBisCO large subunit-binding protein subunit alpha, chloroplastic (Fragment)	False	15
+R0345	P20973	Ubiquitin-activating enzyme E1 1	False	20
+R0345	P31251	Ubiquitin-activating enzyme E1 2	False	19
+R0483	Q43831	RuBisCO large subunit-binding protein subunit beta, chloroplastic (Fragment)	False	15
+R0298	P08477	Glyceraldehyde-3-phosphate dehydrogenase 2, cytosolic (Fragment)	False	18
+R0468	Q41629	ADP/ATP translocase 1, mitochondrial	False	17
+R0468	Q41630	ADP/ATP translocase 2	False	14
+R0391	P42210	Phytepsin	False	13
+R0408	P52589	Protein disulfide-isomerase	False	21
+R0408	P80284	Protein disulfide-isomerase	False	14
+R0462	Q40073	Ribulose bisphosphate carboxylase/oxygenase activase A, chloroplastic	False	18
+R0387	P38076	Cysteine synthase	False	12
+R0425	P93176	Tubulin beta chain	False	25
+R0425	Q9ZRA8	Tubulin beta-5 chain	True	26
+R0425	Q9ZRA9	Tubulin beta-4 chain	False	25
+R0425	Q9ZRB0	Tubulin beta-3 chain	False	25
+R0425	Q9ZRB1	Tubulin beta-2 chain	False	23
+R0425	Q9ZRB2	Tubulin beta-1 chain	False	24
+R0450	Q06572	Pyrophosphate-energized vacuolar membrane proton pump	False	12
+R0501	Q9SCB9	V-type proton ATPase subunit C	False	12
+R0305	P09447	Photosystem II CP47 reaction center protein	False	11
+R0305	P10900	Photosystem II CP47 reaction center protein	False	11
+R0305	P24065	Photosystem II CP47 reaction center protein	False	11
+R0423	P80602	2-Cys peroxiredoxin BAS1, chloroplastic (Fragment)	False	11
+R0423	Q96468	2-Cys peroxiredoxin BAS1, chloroplastic (Fragment)	False	11
+R0439	Q00434	Oxygen-evolving enhancer protein 2, chloroplastic	False	11
+R0448	Q05855	Peroxidase	False	14
+R0466	Q40082	Xylose isomerase	False	11
+R0480	Q43473	Tubulin alpha-1 chain	False	18
+R0480	Q96460	Tubulin alpha-2 chain	False	21
+R0480	Q9ZRB7	Tubulin alpha chain	False	21
+R0480	Q9ZRR5	Tubulin alpha-3 chain	False	20
+R0394	P46225	Triosephosphate isomerase, chloroplastic	False	11
+R0415	P55308	Catalase isozyme 2	False	15
+R0415	P55310	Catalase	False	12
+R0418	P62785	Histone H4 variant TH011	False	10
+R0418	P62786	Histone H4 variant TH091	False	10
+R0003	A1E9J0	Photosystem I P700 chlorophyll a apoprotein A2	False	9
+R0003	P58386	Photosystem I P700 chlorophyll a apoprotein A2	False	9
+R0005	A1E9K3	Cytochrome f	False	9
+R0005	P05151	Cytochrome f	False	9
+R0255	F8RP11	Hsp70-Hsp90 organizing protein	False	9
+R0281	P05336	Alcohol dehydrogenase 1	False	10
+R0310	P10804	Photosystem II CP43 reaction center protein	False	11
+R0310	P11095	Photosystem II CP43 reaction center protein	False	11
+R0310	Q9XPS4	Photosystem II CP43 reaction center protein	False	9
+R0362	P29114	Linoleate 9S-lipoxygenase 1	False	9
+R0396	P46274	Mitochondrial outer membrane porin	False	9
+R0441	Q01548	Peroxidase 2 (Fragment)	False	9
+R0459	Q38J50	Tricetin 3',4',5'-O-trimethyltransferase	False	12
+R0459	Q84N28	Flavone O-methyltransferase 1	False	16
+R0360	P27665	Oxygen-evolving enhancer protein 1, chloroplastic	False	8
+R0363	P29305	14-3-3-like protein A	False	14
+R0375	P34742	Glucan endo-1,3-beta-glucosidase GI	False	8
+R0397	P46285	Sedoheptulose-1,7-bisphosphatase, chloroplastic	False	8
+R0407	P52589	Protein disulfide-isomerase	False	21
+R0443	Q02438	Glucan endo-1,3-beta-glucosidase GV	False	8
+R0444	Q03033	Elongation factor 1-alpha	False	19
+R0283	P05337	Photosystem II protein D1	False	7
+R0283	P12463	Photosystem II protein D1	False	7
+R0308	P10803	Photosystem II D2 protein	False	7
+R0308	P11849	Photosystem II D2 protein	False	7
+R0308	Q36814	Photosystem II D2 protein	False	7
+R0312	P10848	Alcohol dehydrogenase 3	False	12
+R0335	P15737	Glucan endo-1,3-beta-glucosidase GII	False	7
+R0416	P55748	Serine carboxypeptidase II-2 (Fragment)	False	7
+R0470	Q42831	Anaerobic nitrite reductase GLB1	False	7
+R0474	Q43206	Catalase-1	False	8
+R0487	Q84N28	Flavone O-methyltransferase 1	False	16
+R0496	Q96460	Tubulin alpha-2 chain	False	21
+R0496	Q9ZRB7	Tubulin alpha chain	False	21
+R0496	Q9ZRR5	Tubulin alpha-3 chain	False	20
+R0500	Q9MBC2	Methionine S-methyltransferase	False	7
+R0004	A1E9J1	Photosystem I P700 chlorophyll a apoprotein A1	False	6
+R0004	P58311	Photosystem I P700 chlorophyll a apoprotein A1	False	6
+R0008	A6XMY9	S-adenosylmethionine synthase 1	False	17
+R0008	B0LXM0	S-adenosylmethionine synthase	False	12
+R0008	P50299	S-adenosylmethionine synthase 1	False	15
+R0008	Q4LB21	S-adenosylmethionine synthase 4	False	12
+R0008	Q4LB22	S-adenosylmethionine synthase 3	True	20
+R0008	Q4LB23	S-adenosylmethionine synthase 2	False	18
+R0287	P05698	Ribulose bisphosphate carboxylase large chain	False	28
+R0287	P11383	Ribulose bisphosphate carboxylase large chain	True	29
+R0315	P11515	Serine carboxypeptidase 3	False	7
+R0315	P21529	Serine carboxypeptidase 3	False	7
+R0340	P16098	Beta-amylase	False	9
+R0340	P82993	Beta-amylase	False	9
+R0342	P18492	Glutamate-1-semialdehyde 2,1-aminomutase, chloroplastic	False	6
+R0353	P26302	Phosphoribulokinase, chloroplastic	False	6
+R0364	P29305	14-3-3-like protein A	False	14
+R0364	Q43470	14-3-3-like protein B	True	12
+R0376	P34824	Elongation factor 1-alpha	False	13
+R0376	Q03033	Elongation factor 1-alpha	False	19
+R0376	Q40034	Elongation factor 1-alpha	False	16
+R0380	P34937	Triosephosphate isomerase, cytosolic	False	8
+R0380	P46226	Triosephosphate isomerase, cytosolic	False	10
+R0412	P55307	Catalase isozyme 1	False	8
+R0412	P55313	Catalase	False	8
+R0475	Q43207	70 kDa peptidyl-prolyl isomerase	False	6
+R0492	Q8VYX1	Phosphoethanolamine N-methyltransferase 1	False	8
+R0021	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	False	17
+R0023	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	False	17
+R0023	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	True	13
+R0023	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	False	15
+R0023	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	False	14
+R0023	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic	False	9
+R0306	P0CG83	Polyubiquitin (Fragment)	False	5
+R0306	P0CG86	Ubiquitin-ribosomal protein eS31z fusion protein	False	6
+R0306	P0CG87	Ubiquitin-ribosomal protein eS31y fusion protein	False	6
+R0306	P69326	Ubiquitin	False	5
+R0311	P10847	Alcohol dehydrogenase 2	False	7
+R0311	P10848	Alcohol dehydrogenase 3	False	12
+R0372	P31922	Sucrose synthase 1	False	42
+R0372	P31923	Sucrose synthase 2	False	10
+R0373	P31923	Sucrose synthase 2	False	10
+R0377	P34824	Elongation factor 1-alpha	False	13
+R0377	Q40034	Elongation factor 1-alpha	False	16
+R0419	P68428	Histone H3.2	False	7
+R0420	P68538	ATP synthase protein MI25	False	5
+R0429	P93176	Tubulin beta chain	False	25
+R0429	Q9ZRA8	Tubulin beta-5 chain	True	26
+R0429	Q9ZRB1	Tubulin beta-2 chain	False	23
+R0429	Q9ZRB2	Tubulin beta-1 chain	False	24
+R0445	Q03033	Elongation factor 1-alpha	False	19
+R0445	Q40034	Elongation factor 1-alpha	False	16
+R0447	Q03387	Eukaryotic translation initiation factor isoform 4G-1	False	7
+R0447	Q41583	Eukaryotic translation initiation factor isoform 4G-2	False	5
+R0463	Q40073	Ribulose bisphosphate carboxylase/oxygenase activase A, chloroplastic	False	18
+R0463	Q42450	Ribulose bisphosphate carboxylase/oxygenase activase B, chloroplastic	False	11
+R0469	Q42450	Ribulose bisphosphate carboxylase/oxygenase activase B, chloroplastic	False	11
+R0479	Q43473	Tubulin alpha-1 chain	False	18
+R0493	Q949H0	Small ribosomal subunit protein eS7	False	7
+R0510	Q9ZRB0	Tubulin beta-3 chain	False	25
+R0001	A0A3B6EFE3	Nucleotide pyrophosphatase/phosphodiesterase 2	False	4
+R0001	D9YT79	Nucleotide pyrophosphatase/phosphodiesterase 1	True	6
+R0007	A6XMY9	S-adenosylmethionine synthase 1	False	17
+R0261	O64394	Thioredoxin H-type	False	4
+R0284	P05621	Histone H2B.2	False	6
+R0284	P27807	Histone H2B.1	False	5
+R0284	Q43215	Histone H2B.4	False	5
+R0284	Q43216	Histone H2B.5	False	6
+R0284	Q43217	Histone H2B.3	False	6
+R0299	P08477	Glyceraldehyde-3-phosphate dehydrogenase 2, cytosolic (Fragment)	False	18
+R0299	P26517	Glyceraldehyde-3-phosphate dehydrogenase 1, cytosolic	False	21
+R0300	P08818	Serine carboxypeptidase 2	False	4
+R0300	P08819	Serine carboxypeptidase 2	False	6
+R0359	P27523	Chlorophyll a-b binding protein of LHCII type III, chloroplastic	False	5
+R0361	P27806	Histone H1	False	4
+R0388	P40621	HMG1/2-like protein	False	4
+R0398	P46524	Dehydrin COR410	False	4
+R0434	P93596	Obtusifoliol 14-alpha demethylase (Fragment)	False	4
+R0461	Q40024	Betaine aldehyde dehydrogenase	False	4
+R0473	Q43199	Adenine phosphoribosyltransferase 1	False	4
+R0488	Q84XW5	Daphnetin O-methyltransferase 1	False	4
+R0491	Q8LRM8	Translationally-controlled tumor protein homolog	False	6
+R0491	Q9M5G3	Translationally-controlled tumor protein homolog	False	4
+R0508	Q9ZRA9	Tubulin beta-4 chain	False	25
+R0017	B6DXP5	Fructan 1-exohydrolase	False	5
+R0017	B6DZC8	Fructan 1-exohydrolase w3	False	5
+R0017	B6DZD0	Fructan 1-exohydrolase	False	6
+R0017	B6DZD1	Fructan 1-exohydrolase	False	6
+R0017	B6DZD2	Fructan 1-exohydrolase	False	6
+R0017	Q84LA1	Fructan 1-exohydrolase w2	False	6
+R0017	Q84PN8	Fructan 1-exohydrolase w1	False	6
+R0258	O24473	Eukaryotic translation initiation factor 2 subunit beta	False	3
+R0291	P06528	ATP synthase subunit b, chloroplastic	False	3
+R0321	P11955	26 kDa endochitinase 1	True	8
+R0321	Q9FRV1	Basic endochitinase A	False	7
+R0330	P13192	Photosystem I reaction center subunit III, chloroplastic	False	3
+R0334	P15290	Oxalate oxidase GF-2.8	False	6
+R0334	P26759	Oxalate oxidase GF-3.8	False	8
+R0334	P45851	Oxalate oxidase 2	False	8
+R0346	P20973	Ubiquitin-activating enzyme E1 1	False	20
+R0346	P31251	Ubiquitin-activating enzyme E1 2	False	19
+R0346	P31252	Ubiquitin-activating enzyme E1 3	False	3
+R0348	P22988	L-lactate dehydrogenase A	False	6
+R0349	P22988	L-lactate dehydrogenase A	False	6
+R0349	P22989	L-lactate dehydrogenase B (Fragment)	False	3
+R0350	P23902	3-oxoacyl-[acyl-carrier-protein] synthase I, chloroplastic	False	3
+R0357	P27337	Peroxidase 1	False	7
+R0367	P30110	Glutathione S-transferase 1	False	4
+R0367	P30111	Glutathione S-transferase 2	False	4
+R0395	P46226	Triosephosphate isomerase, cytosolic	False	10
+R0402	P50299	S-adenosylmethionine synthase 1	False	15
+R0402	Q4LB22	S-adenosylmethionine synthase 3	True	20
+R0402	Q4LB23	S-adenosylmethionine synthase 2	False	18
+R0414	P55308	Catalase isozyme 2	False	15
+R0417	P60162	Cytochrome b6	False	3
+R0467	Q41629	ADP/ATP translocase 1, mitochondrial	False	17
+R0476	Q43210	Phenylalanine ammonia-lyase	False	3
+R0478	Q43472	Glycine-rich RNA-binding protein blt801	False	3
+R0495	Q96460	Tubulin alpha-2 chain	False	21
+R0495	Q9ZRB7	Tubulin alpha chain	False	21
+R0507	Q9ZRA8	Tubulin beta-5 chain	True	26
+R0507	Q9ZRB2	Tubulin beta-1 chain	False	24
+R0509	Q9ZRA9	Tubulin beta-4 chain	False	25
+R0509	Q9ZRB0	Tubulin beta-3 chain	False	25
+R0011	A6XMY9	S-adenosylmethionine synthase 1	False	17
+R0011	P50299	S-adenosylmethionine synthase 1	False	15
+R0011	Q4LB22	S-adenosylmethionine synthase 3	True	20
+R0011	Q4LB23	S-adenosylmethionine synthase 2	False	18
+R0015	B0LXM0	S-adenosylmethionine synthase	False	12
+R0015	Q4LB21	S-adenosylmethionine synthase 4	False	12
+R0020	C8YTM5	Phosphoethanolamine N-methyltransferase	False	2
+R0020	Q8VYX1	Phosphoethanolamine N-methyltransferase 1	False	8
+R0257	O24396	Adenylosuccinate synthetase, chloroplastic (Fragment)	False	2
+R0267	P00871	Ribulose bisphosphate carboxylase small subunit, chloroplastic 1	False	5
+R0267	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	False	5
+R0267	P26667	Ribulose bisphosphate carboxylase small subunit, chloroplastic 2	False	6
+R0267	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	False	7
+R0271	P02276	Histone H2A.2.1	False	3
+R0277	P04784	Chlorophyll a-b binding protein, chloroplastic	False	4
+R0290	P06353	Histone H3.3 (Fragment)	False	3
+R0290	P68428	Histone H3.2	False	7
+R0297	P08248	Plastocyanin, chloroplastic	False	2
+R0303	P08963	Chlorophyll a-b binding protein 2, chloroplastic	False	4
+R0309	P10804	Photosystem II CP43 reaction center protein	False	11
+R0309	P11095	Photosystem II CP43 reaction center protein	False	11
+R0320	P11955	26 kDa endochitinase 1	True	8
+R0320	Q9FRV0	Basic endochitinase C	False	4
+R0320	Q9FRV1	Basic endochitinase A	False	7
+R0325	P12782	Phosphoglycerate kinase, chloroplastic	False	23
+R0325	P12783	Phosphoglycerate kinase, cytosolic	True	24
+R0328	P12810	16.9 kDa class I heat shock protein 1	False	4
+R0328	Q41560	16.9 kDa class I heat shock protein 2	False	2
+R0333	P15290	Oxalate oxidase GF-2.8	False	6
+R0333	P26759	Oxalate oxidase GF-3.8	False	8
+R0333	P45850	Oxalate oxidase 1	False	5
+R0333	P45851	Oxalate oxidase 2	False	8
+R0344	P20973	Ubiquitin-activating enzyme E1 1	False	20
+R0352	P23993	Photosystem I reaction center subunit XI, chloroplastic	False	2
+R0355	P26667	Ribulose bisphosphate carboxylase small subunit, chloroplastic 2	False	6
+R0355	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	False	7
+R0356	P26759	Oxalate oxidase GF-3.8	False	8
+R0356	P45850	Oxalate oxidase 1	False	5
+R0356	P45851	Oxalate oxidase 2	False	8
+R0358	P27337	Peroxidase 1	False	7
+R0358	Q05855	Peroxidase	False	14
+R0365	P29546	Elongation factor 1-beta	False	2
+R0392	P43650	Putative ATP synthase protein YMF19	False	2
+R0403	P50299	S-adenosylmethionine synthase 1	False	15
+R0403	Q4LB23	S-adenosylmethionine synthase 2	False	18
+R0404	P50888	Large ribosomal subunit protein eL24	False	2
+R0426	P93176	Tubulin beta chain	False	25
+R0426	Q9ZRA8	Tubulin beta-5 chain	True	26
+R0426	Q9ZRA9	Tubulin beta-4 chain	False	25
+R0426	Q9ZRB0	Tubulin beta-3 chain	False	25
+R0426	Q9ZRB2	Tubulin beta-1 chain	False	24
+R0430	P93176	Tubulin beta chain	False	25
+R0430	Q9ZRA9	Tubulin beta-4 chain	False	25
+R0430	Q9ZRB0	Tubulin beta-3 chain	False	25
+R0430	Q9ZRB1	Tubulin beta-2 chain	False	23
+R0433	P93594	Beta-amylase Tri a 17	False	3
+R0440	Q01148	NADH-ubiquinone oxidoreductase chain 1	False	2
+R0454	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	False	15
+R0454	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	False	14
+R0456	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	False	14
+R0464	Q40078	V-type proton ATPase subunit B 1	False	24
+R0494	Q949H0	Small ribosomal subunit protein eS7	False	7
+R0494	Q9XET4	Small ribosomal subunit protein eS7	False	4
+R0497	Q96564	Small ribosomal subunit protein eS27	False	2
+R0504	Q9XHS0	Small ribosomal subunit protein eS12	False	2
+R0056	D8IQY9	Ketol-acid reductoisomerase (NADP(+))	False	7
+R0056	D8IRU1	Ketol-acid reductoisomerase (NADP(+))	False	7
+R0077	D8ISU1	Type VI secretion system contractile sheath large subunit	False	4
+R0077	D8IZE1	Type VI secretion system contractile sheath large subunit	False	4
+R0076	D8ISU0	Type VI secretion system effector Hcp domain-containing protein	False	2
+R0076	D8IZE2	Type VI secretion system effector Hcp domain-containing protein	True	3
+R0453	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	False	15
+R0458	Q38J50	Tricetin 3',4',5'-O-trimethyltransferase	False	12
+R0471	Q42836	Delta-aminolevulinic acid dehydratase, chloroplastic	False	3
+R0502	Q9SDM1	Chlorophyll a-b binding protein 1B-21, chloroplastic	False	3
+R0013	A6XMY9	S-adenosylmethionine synthase 1	False	17
+R0013	Q4LB22	S-adenosylmethionine synthase 3	True	20
+R0013	Q4LB23	S-adenosylmethionine synthase 2	False	18
+R0022	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	False	17
+R0022	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	True	13
+R0022	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	False	15
+R0022	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	False	14
+R0024	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	False	17
+R0024	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	True	13
+R0024	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	False	15
+R0024	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic	False	9
+R0256	O23979	Soluble inorganic pyrophosphatase	False	2
+R0259	O48604	4-hydroxyphenylpyruvate dioxygenase	False	2
+R0273	P04063	Alpha-amylase type B isozyme	False	4
+R0273	P04747	Alpha-amylase type B isozyme (Fragment)	False	3
+R0273	P04750	Alpha-amylase type B isozyme	False	4
+R0301	P08819	Serine carboxypeptidase 2	False	6
+R0327	P12810	16.9 kDa class I heat shock protein 1	False	4
+R0370	P30523	Glucose-1-phosphate adenylyltransferase small subunit, chloroplastic/amyloplastic	False	2
+R0370	P55238	Glucose-1-phosphate adenylyltransferase small subunit, chloroplastic/amyloplastic	False	3
+R0381	P35266	Large ribosomal subunit protein uL22z	False	3
+R0383	P35267	Large ribosomal subunit protein uL22y	False	4
+R0389	P40880	Carbonic anhydrase, chloroplastic	False	2
+R0437	P93693	Serpin-Z1B	False	4
+R0437	Q41593	Serpin-Z1A	False	3
+R0437	Q9ST58	Serpin-Z1C	False	2
+R0438	Q00327	Photosystem I reaction center subunit V, chloroplastic	False	2
+R0446	Q03387	Eukaryotic translation initiation factor isoform 4G-1	False	7
+R0452	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	True	13
+R0452	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	False	14
+R0481	Q43473	Tubulin alpha-1 chain	False	18
+R0481	Q9ZRR5	Tubulin alpha-3 chain	False	20
+R0490	Q8LRM8	Translationally-controlled tumor protein homolog	False	6
+R0503	Q9XET4	Small ribosomal subunit protein eS7	False	4
+R0006	A1E9M7	Large ribosomal subunit protein uL14c	False	1
+R0006	Q95H51	Large ribosomal subunit protein uL14c	False	1
+R0009	A6XMY9	S-adenosylmethionine synthase 1	False	17
+R0009	B0LXM0	S-adenosylmethionine synthase	False	12
+R0009	P50299	S-adenosylmethionine synthase 1	False	15
+R0009	Q4LB21	S-adenosylmethionine synthase 4	False	12
+R0009	Q4LB23	S-adenosylmethionine synthase 2	False	18
+R0010	A6XMY9	S-adenosylmethionine synthase 1	False	17
+R0010	B0LXM0	S-adenosylmethionine synthase	False	12
+R0010	Q4LB21	S-adenosylmethionine synthase 4	False	12
+R0010	Q4LB22	S-adenosylmethionine synthase 3	True	20
+R0010	Q4LB23	S-adenosylmethionine synthase 2	False	18
+R0012	A6XMY9	S-adenosylmethionine synthase 1	False	17
+R0012	Q4LB22	S-adenosylmethionine synthase 3	True	20
+R0016	B6DXP5	Fructan 1-exohydrolase	False	5
+R0016	B6DZC8	Fructan 1-exohydrolase w3	False	5
+R0016	B6DZD0	Fructan 1-exohydrolase	False	6
+R0016	B6DZD1	Fructan 1-exohydrolase	False	6
+R0016	B6DZD2	Fructan 1-exohydrolase	False	6
+R0016	Q70AT7	Fructan 1-exohydrolase	False	2
+R0016	Q84LA1	Fructan 1-exohydrolase w2	False	6
+R0016	Q84PN8	Fructan 1-exohydrolase w1	False	6
+R0018	B6DXP5	Fructan 1-exohydrolase	False	5
+R0018	B6DZD0	Fructan 1-exohydrolase	False	6
+R0018	B6DZD1	Fructan 1-exohydrolase	False	6
+R0018	B6DZD2	Fructan 1-exohydrolase	False	6
+R0018	Q84LA1	Fructan 1-exohydrolase w2	False	6
+R0018	Q84PN8	Fructan 1-exohydrolase w1	False	6
+R0019	B6DZC8	Fructan 1-exohydrolase w3	False	5
+R0019	B6DZD0	Fructan 1-exohydrolase	False	6
+R0019	B6DZD1	Fructan 1-exohydrolase	False	6
+R0019	B6DZD2	Fructan 1-exohydrolase	False	6
+R0019	Q70AT7	Fructan 1-exohydrolase	False	2
+R0019	Q84LA1	Fructan 1-exohydrolase w2	False	6
+R0019	Q84PN8	Fructan 1-exohydrolase w1	False	6
+R0025	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	False	17
+R0025	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	True	13
+R0025	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	False	14
+R0026	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	False	17
+R0026	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic	False	9
+R0260	O64393	Wheatwin-2	False	1
+R0260	P28814	Barwin	False	1
+R0262	P00068	Cytochrome c	False	1
+R0264	P00693	Alpha-amylase type A isozyme	False	2
+R0264	P04063	Alpha-amylase type B isozyme	False	4
+R0264	P04747	Alpha-amylase type B isozyme (Fragment)	False	3
+R0264	P04750	Alpha-amylase type B isozyme	False	4
+R0266	P00871	Ribulose bisphosphate carboxylase small subunit, chloroplastic 1	False	5
+R0268	P00871	Ribulose bisphosphate carboxylase small subunit, chloroplastic 1	False	5
+R0268	P26667	Ribulose bisphosphate carboxylase small subunit, chloroplastic 2	False	6
+R0269	P02275	Histone H2A.1	False	2
+R0269	P02276	Histone H2A.2.1	False	3
+R0269	P02277	Histone H2A.2.2	False	2
+R0269	Q43208	Histone H2A.4	False	1
+R0269	Q43213	Protein H2A.5	False	2
+R0269	Q43214	Protein H2A.6	False	2
+R0269	Q43312	Protein H2A.7	False	1
+R0270	P02275	Histone H2A.1	False	2
+R0270	Q43213	Protein H2A.5	False	2
+R0270	Q43214	Protein H2A.6	False	2
+R0272	P02277	Histone H2A.2.2	False	2
+R0274	P04063	Alpha-amylase type B isozyme	False	4
+R0274	P04750	Alpha-amylase type B isozyme	False	4
+R0275	P04399	Protein synthesis inhibitor II	False	1
+R0275	P22244	Protein synthesis inhibitor I	False	1
+R0276	P04464	Calmodulin	False	1
+R0276	P62162	Calmodulin	False	1
+R0278	P04784	Chlorophyll a-b binding protein, chloroplastic	False	4
+R0278	P08963	Chlorophyll a-b binding protein 2, chloroplastic	False	4
+R0279	P04784	Chlorophyll a-b binding protein, chloroplastic	False	4
+R0279	P08963	Chlorophyll a-b binding protein 2, chloroplastic	False	4
+R0279	P27523	Chlorophyll a-b binding protein of LHCII type III, chloroplastic	False	5
+R0282	P05336	Alcohol dehydrogenase 1	False	10
+R0282	P10847	Alcohol dehydrogenase 2	False	7
+R0285	P05621	Histone H2B.2	False	6
+R0285	P27807	Histone H2B.1	False	5
+R0285	Q43216	Histone H2B.5	False	6
+R0285	Q43217	Histone H2B.3	False	6
+R0286	P05621	Histone H2B.2	False	6
+R0286	Q41575	Histone H2B.6	False	1
+R0286	Q43215	Histone H2B.4	False	5
+R0286	Q43216	Histone H2B.5	False	6
+R0286	Q43217	Histone H2B.3	False	6
+R0289	P06353	Histone H3.3 (Fragment)	False	3
+R0292	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	False	5
+R0293	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	False	5
+R0293	Q38793	Ribulose bisphosphate carboxylase small subunit, chloroplastic	False	1
+R0293	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	False	7
+R0294	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	False	5
+R0294	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	False	7
+R0295	P07519	Serine carboxypeptidase 1	False	1
+R0296	P07747	Cytochrome b	False	1
+R0304	P09195	Fructose-1,6-bisphosphatase, chloroplastic	False	1
+R0307	P0CG86	Ubiquitin-ribosomal protein eS31z fusion protein	False	6
+R0307	P0CG87	Ubiquitin-ribosomal protein eS31y fusion protein	False	6
+R0314	P11515	Serine carboxypeptidase 3	False	7
+R0316	P11534	Large ribosomal subunit protein uL2cz/uL2cy	False	1
+R0316	P41096	Large ribosomal subunit protein uL2cz/uL2cy	False	1
+R0318	P11955	26 kDa endochitinase 1	True	8
+R0318	P23951	26 kDa endochitinase 2	False	3
+R0318	Q9FRV0	Basic endochitinase C	False	4
+R0318	Q9FRV1	Basic endochitinase A	False	7
+R0319	P11955	26 kDa endochitinase 1	True	8
+R0319	P23951	26 kDa endochitinase 2	False	3
+R0319	Q9FRV1	Basic endochitinase A	False	7
+R0322	P12112	ATP synthase subunit alpha, chloroplastic	False	23
+R0323	P12257	Lichenase-2 (Fragment)	False	1
+R0332	P15290	Oxalate oxidase GF-2.8	False	6
+R0332	P26759	Oxalate oxidase GF-3.8	False	8
+R0332	P45850	Oxalate oxidase 1	False	5
+R0336	P15984	Peroxidase (Fragment)	False	3
+R0336	P27337	Peroxidase 1	False	7
+R0337	P15984	Peroxidase (Fragment)	False	3
+R0337	P27337	Peroxidase 1	False	7
+R0337	Q05855	Peroxidase	False	14
+R0338	P16098	Beta-amylase	False	9
+R0338	P30271	Beta-amylase (Fragment)	False	3
+R0338	P82993	Beta-amylase	False	9
+R0339	P16098	Beta-amylase	False	9
+R0339	P30271	Beta-amylase (Fragment)	False	3
+R0339	P82993	Beta-amylase	False	9
+R0339	P93594	Beta-amylase Tri a 17	False	3
+R0341	P16347	Endogenous alpha-amylase/subtilisin inhibitor	False	1
+R0347	P21529	Serine carboxypeptidase 3	False	7
+R0351	P23951	26 kDa endochitinase 2	False	3
+R0366	P30110	Glutathione S-transferase 1	False	4
+R0368	P30111	Glutathione S-transferase 2	False	4
+R0369	P30271	Beta-amylase (Fragment)	False	3
+R0378	P34937	Triosephosphate isomerase, cytosolic	False	8
+R0379	P34937	Triosephosphate isomerase, cytosolic	False	8
+R0379	P46225	Triosephosphate isomerase, chloroplastic	False	11
+R0379	P46226	Triosephosphate isomerase, cytosolic	False	10
+R0382	P35266	Large ribosomal subunit protein uL22z	False	3
+R0382	P35267	Large ribosomal subunit protein uL22y	False	4
+R0384	P35792	Pathogenesis-related protein PRB1-2	False	1
+R0384	P35793	Pathogenesis-related protein PRB1-3	False	1
+R0384	Q05968	Pathogenesis-related protein 1	False	1
+R0386	P36886	Photosystem I reaction center subunit psaK, chloroplastic	False	1
+R0393	P45851	Oxalate oxidase 2	False	8
+R0399	P47815	Eukaryotic translation initiation factor 1A	False	1
+R0400	P49232	Profilin-1	False	2
+R0400	P49233	Profilin-2	False	2
+R0400	P49234	Profilin-3	False	2
+R0401	P49232	Profilin-1	False	2
+R0401	P49233	Profilin-2	False	2
+R0401	P49234	Profilin-3	False	2
+R0401	P52184	Profilin-1	True	2
+R0406	P52409	Glucan endo-1,3-beta-glucosidase	False	1
+R0410	P55238	Glucose-1-phosphate adenylyltransferase small subunit, chloroplastic/amyloplastic	False	3
+R0411	P55307	Catalase isozyme 1	False	8
+R0411	P55308	Catalase isozyme 2	False	15
+R0411	P55310	Catalase	False	12
+R0411	P55313	Catalase	False	8
+R0413	P55307	Catalase isozyme 1	False	8
+R0413	P55313	Catalase	False	8
+R0413	Q43206	Catalase-1	False	8
+R0421	P69443	ATP synthase epsilon chain, chloroplastic	False	1
+R0422	P80284	Protein disulfide-isomerase	False	14
+R0427	P93176	Tubulin beta chain	False	25
+R0427	Q9ZRA8	Tubulin beta-5 chain	True	26
+R0427	Q9ZRA9	Tubulin beta-4 chain	False	25
+R0427	Q9ZRB1	Tubulin beta-2 chain	False	23
+R0427	Q9ZRB2	Tubulin beta-1 chain	False	24
+R0428	P93176	Tubulin beta chain	False	25
+R0428	Q9ZRA8	Tubulin beta-5 chain	True	26
+R0428	Q9ZRB0	Tubulin beta-3 chain	False	25
+R0428	Q9ZRB1	Tubulin beta-2 chain	False	23
+R0428	Q9ZRB2	Tubulin beta-1 chain	False	24
+R0431	P93176	Tubulin beta chain	False	25
+R0431	Q9ZRA9	Tubulin beta-4 chain	False	25
+R0431	Q9ZRB1	Tubulin beta-2 chain	False	23
+R0432	P93176	Tubulin beta chain	False	25
+R0432	Q9ZRB1	Tubulin beta-2 chain	False	23
+R0435	P93693	Serpin-Z1B	False	4
+R0436	P93693	Serpin-Z1B	False	4
+R0436	Q41593	Serpin-Z1A	False	3
+R0442	Q02066	Abscisic acid-inducible protein kinase (Fragment)	False	1
+R0455	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	False	15
+R0455	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic	False	9
+R0457	Q2QKB4	Splicing factor U2af large subunit B	False	1
+R0472	Q42840	Oxygen-dependent coproporphyrinogen-III oxidase, chloroplastic	False	1
+R0485	Q5I7K9	Large ribosomal subunit protein eL30	False	1
+R0486	Q687E1	Nucleotide pyrophosphatase/phosphodiesterase (Fragment)	False	1
+R0498	Q9FRV0	Basic endochitinase C	False	4
+R0499	Q9LKJ3	Alpha-glucan phosphorylase, H isozyme	False	1
+R0107	D8ITZ6	Elongation factor G	True	3
+R0107	D8IUR9	Elongation factor G	True	6
+R0029	D8INU6	Methyl-accepting chemotaxis I protein	False	1
+R0029	D8INU7	Methyl-accepting chemotaxis I (Serine chemoreceptor) transmembrane protein	False	1
+R0029	D8INV8	Methyl-accepting chemotaxis protein I	False	1
+R0029	D8IP26	Aerotaxis sensor receptor (Chemotaxis transducer) transmembrane protein	False	1
+R0029	D8IP32	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IP57	Methyl-accepting chemotaxis protein	False	1
+R0029	D8IP59	Methyl-accepting chemotaxis sensory transducer transmembrane protein	False	1
+R0029	D8IPL7	Methyl-accepting chemotaxis protein	True	2
+R0029	D8IPS0	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IQ90	Methyl-accepting chemotaxis protein I, serine sensor receptor transmembrane protein	False	1
+R0029	D8IQT5	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IQW0	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IR72	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IR82	Methyl-accepting chemotaxis protein	False	1
+R0029	D8IRA7	Methyl-accepting chemotaxis I protein	False	1
+R0029	D8IRC5	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8ISM1	Methyl-accepting chemotaxis I MCP-I serine chemoreceptor transmembrane protein	False	1
+R0029	D8ITA4	Methyl-accepting chemotaxis transmembrane protein	False	1
+R0029	D8IWW7	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IWX2	Methyl-accepting chemotaxis transmembrane protein	False	1
+R0029	D8IX98	Aerotaxis sensor receptor transmembrane protein	False	1
+R0029	D8IXA5	Methyl-accepting chemotaxis protein	False	1
+R0029	D8IXQ6	Methyl-accepting chemotaxis I protein	False	1
+R0029	D8IXV9	Methyl-accepting chemotaxis protein I, serine sensor receptor protein	False	1
+R0029	D8IXY8	Methyl-accepting chemotaxis transmembrane protein	False	1
+R0029	D8IY00	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IY97	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8IYN4	Methyl-accepting chemotaxis transmembrane protein	False	1
+R0029	D8IYN7	Methyl-accepting chemotaxis transmembrane I protein	False	1
+R0029	D8IZB9	Methyl-accepting chemotaxis transducer transmembrane protein I	False	1
+R0029	D8IZR3	Methyl-accepting chemotaxis transducer transmembrane I protein	False	1
+R0029	D8IZR4	Methyl-accepting chemotaxis transducer transmembrane I protein	False	1
+R0029	D8J0G4	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8J0T8	Methyl-accepting chemotaxis transmembrane protein	False	1
+R0029	D8J139	Methyl-accepting chemotaxis sensory transducer protein	False	1
+R0029	D8J163	Methyl-accepting chemotaxis transducer transmembrane protein	True	2
+R0029	D8J173	Methyl-accepting chemotaxis sensory transducer protein	False	1
+R0029	D8J1E6	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0029	D8J1N7	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0030	D8INU8	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0030	D8INY4	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0030	D8INZ8	Methyl-accepting chemotaxis domain-containing protein	False	1
+R0030	D8IPF3	Methyl-accepting chemotaxis transmembrane protein	False	1
+R0030	D8IQ23	Methyl-accepting chemotaxis transducer transmembrane I protein	False	1
+R0030	D8IQB2	Methyl-accepting chemotaxis I protein	False	1
+R0030	D8ISJ8	Methyl-accepting chemotaxis I (Serine chemoreceptor protein) transmembrane protein	False	1
+R0030	D8IST0	Methyl-accepting chemotaxis protein I, serine sensor receptor protein	False	1
+R0030	D8IUD6	Methyl-accepting chemotaxis transducer transmembrane protein	False	1
+R0030	D8IX24	Methyl-accepting chemotaxis sensory transducer protein	False	1
+R0030	D8IX44	Methyl-accepting chemotaxis sensory transducer protein	False	1
+R0030	D8IZ37	Methyl-accepting chemotaxis protein I, serine sensor receptor protein	False	1
+R0030	D8J016	Methyl-accepting chemotaxis transmembrane protein	False	1
+R0116	D8IU79	Outer membrane porin protein	True	14
+R0116	D8IWW0	Transmembrane outer membrane porin signal peptide protein	False	1
+R0127	D8IUN2	Outer membrane (Porin) protein	True	20
+R0127	D8IUZ2	Outer membrane protein (Porin) signal peptide protein	True	13
+R0164	D8IVU9	Chaperonin GroEL	False	1
+R0164	D8J0V8	Chaperonin GroEL	True	32

@@ -1,0 +1,809 @@
+ID	Acesso	Nome completo	Gene	Representante	Resíduos	Cobertura	Peptídeos	Únicos
+R0001	A0A3B6EFE3	Nucleotide pyrophosphatase/phosphodiesterase 2		True	477	0.07966457023060797	4	0
+R0001	D9YT79	Nucleotide pyrophosphatase/phosphodiesterase 1	NPP	False	476	0.07983193277310924	4	0
+R0002	A1E9I8	ATP synthase subunit alpha, chloroplastic	atpA	False	504	0.48412698412698413	21	0
+R0002	P12112	ATP synthase subunit alpha, chloroplastic	atpA	True	504	0.48412698412698413	21	0
+R0003	A1E9J0	Photosystem I P700 chlorophyll a apoprotein A2	psaB	False	734	0.17438692098092642	9	0
+R0003	P58386	Photosystem I P700 chlorophyll a apoprotein A2	psaB	True	734	0.17438692098092642	9	0
+R0004	A1E9J1	Photosystem I P700 chlorophyll a apoprotein A1	psaA	False	750	0.07333333333333333	6	0
+R0004	P58311	Photosystem I P700 chlorophyll a apoprotein A1	psaA	True	750	0.07333333333333333	6	0
+R0005	A1E9K3	Cytochrome f	petA	False	320	0.259375	9	0
+R0005	P05151	Cytochrome f	petA	True	320	0.259375	9	0
+R0006	A1E9M7	Large ribosomal subunit protein uL14c	rpl14	False	123	0.08130081300813008	1	0
+R0006	Q95H51	Large ribosomal subunit protein uL14c	rpl14	True	123	0.08130081300813008	1	0
+R0007	A6XMY9	S-adenosylmethionine synthase 1	SAMS1	True	394	0.17766497461928935	4	0
+R0008	A6XMY9	S-adenosylmethionine synthase 1	SAMS1	False	394	0.1802030456852792	6	0
+R0008	B0LXM0	S-adenosylmethionine synthase	SAMS	True	396	0.17929292929292928	6	0
+R0008	P50299	S-adenosylmethionine synthase 1	SAM1	False	394	0.1802030456852792	6	0
+R0008	Q4LB21	S-adenosylmethionine synthase 4	SAM4	False	396	0.17929292929292928	6	0
+R0008	Q4LB22	S-adenosylmethionine synthase 3	SAM3	False	394	0.1802030456852792	6	0
+R0008	Q4LB23	S-adenosylmethionine synthase 2	SAM2	False	394	0.1802030456852792	6	0
+R0009	A6XMY9	S-adenosylmethionine synthase 1	SAMS1	False	394	0.03299492385786802	1	0
+R0009	B0LXM0	S-adenosylmethionine synthase	SAMS	True	396	0.03282828282828283	1	0
+R0009	P50299	S-adenosylmethionine synthase 1	SAM1	False	394	0.03299492385786802	1	0
+R0009	Q4LB21	S-adenosylmethionine synthase 4	SAM4	False	396	0.03282828282828283	1	0
+R0009	Q4LB23	S-adenosylmethionine synthase 2	SAM2	False	394	0.03299492385786802	1	0
+R0010	A6XMY9	S-adenosylmethionine synthase 1	SAMS1	False	394	0.03807106598984772	1	0
+R0010	B0LXM0	S-adenosylmethionine synthase	SAMS	True	396	0.03787878787878788	1	0
+R0010	Q4LB21	S-adenosylmethionine synthase 4	SAM4	False	396	0.03787878787878788	1	0
+R0010	Q4LB22	S-adenosylmethionine synthase 3	SAM3	False	394	0.03807106598984772	1	0
+R0010	Q4LB23	S-adenosylmethionine synthase 2	SAM2	False	394	0.03807106598984772	1	0
+R0011	A6XMY9	S-adenosylmethionine synthase 1	SAMS1	True	394	0.09137055837563451	2	0
+R0011	P50299	S-adenosylmethionine synthase 1	SAM1	False	394	0.09137055837563451	2	0
+R0011	Q4LB22	S-adenosylmethionine synthase 3	SAM3	False	394	0.09137055837563451	2	0
+R0011	Q4LB23	S-adenosylmethionine synthase 2	SAM2	False	394	0.09137055837563451	2	0
+R0012	A6XMY9	S-adenosylmethionine synthase 1	SAMS1	True	394	0.03807106598984772	1	0
+R0012	Q4LB22	S-adenosylmethionine synthase 3	SAM3	False	394	0.03807106598984772	1	0
+R0013	A6XMY9	S-adenosylmethionine synthase 1	SAMS1	True	394	0.04568527918781726	2	0
+R0013	Q4LB22	S-adenosylmethionine synthase 3	SAM3	False	394	0.04568527918781726	2	0
+R0013	Q4LB23	S-adenosylmethionine synthase 2	SAM2	False	394	0.04568527918781726	2	0
+R0014	A7L4W6	Molybdate-binding protein ModA	modA	True	251	0.3107569721115538	6	6
+R0015	B0LXM0	S-adenosylmethionine synthase	SAMS	True	396	0.050505050505050504	2	0
+R0015	Q4LB21	S-adenosylmethionine synthase 4	SAM4	False	396	0.050505050505050504	2	0
+R0016	B6DXP5	Fructan 1-exohydrolase	1-FEH	False	600	0.018333333333333333	1	0
+R0016	B6DZC8	Fructan 1-exohydrolase w3	1-FEHw3	False	596	0.018456375838926176	1	0
+R0016	B6DZD0	Fructan 1-exohydrolase	1-FEH	False	597	0.018425460636515914	1	0
+R0016	B6DZD1	Fructan 1-exohydrolase	1-FEH	False	595	0.018487394957983194	1	0
+R0016	B6DZD2	Fructan 1-exohydrolase	1-FEH	False	596	0.018456375838926176	1	0
+R0016	Q70AT7	Fructan 1-exohydrolase	1-FEH	False	599	0.018363939899833055	1	0
+R0016	Q84LA1	Fructan 1-exohydrolase w2	1-FEHw2	False	596	0.018456375838926176	1	0
+R0016	Q84PN8	Fructan 1-exohydrolase w1	1-FEHw1	True	597	0.018425460636515914	1	0
+R0017	B6DXP5	Fructan 1-exohydrolase	1-FEH	False	600	0.051666666666666666	3	0
+R0017	B6DZC8	Fructan 1-exohydrolase w3	1-FEHw3	False	596	0.05201342281879195	3	0
+R0017	B6DZD0	Fructan 1-exohydrolase	1-FEH	False	597	0.051926298157453935	3	0
+R0017	B6DZD1	Fructan 1-exohydrolase	1-FEH	False	595	0.052100840336134456	3	0
+R0017	B6DZD2	Fructan 1-exohydrolase	1-FEH	False	596	0.05201342281879195	3	0
+R0017	Q84LA1	Fructan 1-exohydrolase w2	1-FEHw2	False	596	0.05201342281879195	3	0
+R0017	Q84PN8	Fructan 1-exohydrolase w1	1-FEHw1	True	597	0.051926298157453935	3	0
+R0018	B6DXP5	Fructan 1-exohydrolase	1-FEH	False	600	0.018333333333333333	1	0
+R0018	B6DZD0	Fructan 1-exohydrolase	1-FEH	False	597	0.018425460636515914	1	0
+R0018	B6DZD1	Fructan 1-exohydrolase	1-FEH	False	595	0.018487394957983194	1	0
+R0018	B6DZD2	Fructan 1-exohydrolase	1-FEH	False	596	0.018456375838926176	1	0
+R0018	Q84LA1	Fructan 1-exohydrolase w2	1-FEHw2	False	596	0.018456375838926176	1	0
+R0018	Q84PN8	Fructan 1-exohydrolase w1	1-FEHw1	True	597	0.018425460636515914	1	0
+R0019	B6DZC8	Fructan 1-exohydrolase w3	1-FEHw3	False	596	0.020134228187919462	1	0
+R0019	B6DZD0	Fructan 1-exohydrolase	1-FEH	False	597	0.020100502512562814	1	0
+R0019	B6DZD1	Fructan 1-exohydrolase	1-FEH	False	595	0.020168067226890758	1	0
+R0019	B6DZD2	Fructan 1-exohydrolase	1-FEH	False	596	0.020134228187919462	1	0
+R0019	Q70AT7	Fructan 1-exohydrolase	1-FEH	False	599	0.02003338898163606	1	0
+R0019	Q84LA1	Fructan 1-exohydrolase w2	1-FEHw2	False	596	0.020134228187919462	1	0
+R0019	Q84PN8	Fructan 1-exohydrolase w1	1-FEHw1	True	597	0.020100502512562814	1	0
+R0020	C8YTM5	Phosphoethanolamine N-methyltransferase	PEAMT2	True	505	0.04356435643564356	2	0
+R0020	Q8VYX1	Phosphoethanolamine N-methyltransferase 1	PEAMT1	False	498	0.04417670682730924	2	0
+R0021	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	GLU1D	True	564	0.10460992907801418	5	0
+R0022	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	GLU1D	False	564	0.07801418439716312	2	0
+R0022	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	GLU1C	True	570	0.07719298245614035	2	0
+R0022	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	GLU1B	False	569	0.0773286467486819	2	0
+R0022	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	GLU1A	False	569	0.0773286467486819	2	0
+R0023	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	GLU1D	False	564	0.07624113475177305	5	0
+R0023	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	GLU1C	True	570	0.07543859649122807	5	0
+R0023	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	GLU1B	False	569	0.07557117750439367	5	0
+R0023	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	GLU1A	False	569	0.07557117750439367	5	0
+R0023	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic		False	568	0.07570422535211267	5	0
+R0024	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	GLU1D	False	564	0.05319148936170213	2	0
+R0024	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	GLU1C	True	570	0.05263157894736842	2	0
+R0024	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	GLU1B	False	569	0.05272407732864675	2	0
+R0024	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic		False	568	0.0528169014084507	2	0
+R0025	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	GLU1D	False	564	0.026595744680851064	1	0
+R0025	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	GLU1C	True	570	0.02631578947368421	1	0
+R0025	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	GLU1A	False	569	0.026362038664323375	1	0
+R0026	D5MTF8	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1d, chloroplastic	GLU1D	True	564	0.03546099290780142	1	0
+R0026	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic		False	568	0.035211267605633804	1	0
+R0027	D8INT8	Catalase-peroxidase	katG	True	748	0.12032085561497326	7	7
+R0028	D8INU2	Beta-hydroxybutyrate dehydrogenase protein	Hsero_1246	True	260	0.25384615384615383	5	5
+R0029	D8INU6	Methyl-accepting chemotaxis I protein	Hsero_1250	False	668	0.014970059880239521	1	0
+R0029	D8INU7	Methyl-accepting chemotaxis I (Serine chemoreceptor) transmembrane protein	cheD	False	574	0.017421602787456445	1	0
+R0029	D8INV8	Methyl-accepting chemotaxis protein I	Hsero_1262	False	541	0.018484288354898338	1	0
+R0029	D8IP26	Aerotaxis sensor receptor (Chemotaxis transducer) transmembrane protein	aer	False	536	0.018656716417910446	1	0
+R0029	D8IP32	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_1336	False	515	0.019417475728155338	1	0
+R0029	D8IP57	Methyl-accepting chemotaxis protein	Hsero_1361	False	576	0.017361111111111112	1	0
+R0029	D8IP59	Methyl-accepting chemotaxis sensory transducer transmembrane protein	Hsero_1363	False	585	0.017094017094017096	1	0
+R0029	D8IPL7	Methyl-accepting chemotaxis protein	Hsero_3434	False	583	0.017152658662092625	1	0
+R0029	D8IPS0	Methyl-accepting chemotaxis transducer transmembrane protein	tsr	False	542	0.01845018450184502	1	0
+R0029	D8IQ90	Methyl-accepting chemotaxis protein I, serine sensor receptor transmembrane protein	tsr	False	524	0.019083969465648856	1	0
+R0029	D8IQT5	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_1683	False	550	0.01818181818181818	1	0
+R0029	D8IQW0	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_1708	False	522	0.019157088122605363	1	0
+R0029	D8IR72	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_3720	False	553	0.018083182640144666	1	0
+R0029	D8IR82	Methyl-accepting chemotaxis protein	tar	False	571	0.017513134851138354	1	0
+R0029	D8IRA7	Methyl-accepting chemotaxis I protein	cheD3	False	516	0.01937984496124031	1	0
+R0029	D8IRC5	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_3773	False	532	0.018796992481203006	1	0
+R0029	D8ISM1	Methyl-accepting chemotaxis I MCP-I serine chemoreceptor transmembrane protein	cheD	False	556	0.017985611510791366	1	0
+R0029	D8ITA4	Methyl-accepting chemotaxis transmembrane protein	tar	False	603	0.01658374792703151	1	0
+R0029	D8IWW7	Methyl-accepting chemotaxis transducer transmembrane protein	tsr	False	597	0.01675041876046901	1	0
+R0029	D8IWX2	Methyl-accepting chemotaxis transmembrane protein	Hsero_4543	False	598	0.016722408026755852	1	0
+R0029	D8IX98	Aerotaxis sensor receptor transmembrane protein	aer	False	520	0.019230769230769232	1	0
+R0029	D8IXA5	Methyl-accepting chemotaxis protein	tar	False	563	0.017761989342806393	1	0
+R0029	D8IXQ6	Methyl-accepting chemotaxis I protein	cheM	False	517	0.019342359767891684	1	0
+R0029	D8IXV9	Methyl-accepting chemotaxis protein I, serine sensor receptor protein	Hsero_4615	False	516	0.01937984496124031	1	0
+R0029	D8IXY8	Methyl-accepting chemotaxis transmembrane protein	Hsero_4644	False	582	0.01718213058419244	1	0
+R0029	D8IY00	Methyl-accepting chemotaxis transducer transmembrane protein	tar	False	533	0.01876172607879925	1	0
+R0029	D8IY97	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_0538	False	547	0.018281535648994516	1	0
+R0029	D8IYN4	Methyl-accepting chemotaxis transmembrane protein	Hsero_2723	False	548	0.01824817518248175	1	0
+R0029	D8IYN7	Methyl-accepting chemotaxis transmembrane I protein	cheD	False	579	0.017271157167530225	1	0
+R0029	D8IZB9	Methyl-accepting chemotaxis transducer transmembrane protein I	tsr	False	547	0.018281535648994516	1	0
+R0029	D8IZR3	Methyl-accepting chemotaxis transducer transmembrane I protein	Hsero_2914	False	563	0.017761989342806393	1	0
+R0029	D8IZR4	Methyl-accepting chemotaxis transducer transmembrane I protein	Hsero_2915	False	535	0.018691588785046728	1	0
+R0029	D8J0G4	Methyl-accepting chemotaxis transducer transmembrane protein	tsr	False	536	0.018656716417910446	1	0
+R0029	D8J0T8	Methyl-accepting chemotaxis transmembrane protein	cheD	False	625	0.016	1	0
+R0029	D8J139	Methyl-accepting chemotaxis sensory transducer protein	cheD2	False	531	0.018832391713747645	1	0
+R0029	D8J163	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_3148	False	596	0.016778523489932886	1	0
+R0029	D8J173	Methyl-accepting chemotaxis sensory transducer protein	Hsero_3160	True	684	0.014619883040935672	1	0
+R0029	D8J1E6	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_3234	False	609	0.016420361247947456	1	0
+R0029	D8J1N7	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_1141	False	515	0.019417475728155338	1	0
+R0030	D8INU8	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_1252	False	596	0.016778523489932886	1	0
+R0030	D8INY4	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_1288	False	573	0.017452006980802792	1	0
+R0030	D8INZ8	Methyl-accepting chemotaxis domain-containing protein	Hsero_1302	False	568	0.017605633802816902	1	0
+R0030	D8IPF3	Methyl-accepting chemotaxis transmembrane protein	Hsero_1457	False	542	0.01845018450184502	1	0
+R0030	D8IQ23	Methyl-accepting chemotaxis transducer transmembrane I protein	Hsero_1556	False	551	0.018148820326678767	1	0
+R0030	D8IQB2	Methyl-accepting chemotaxis I protein	cheD4	False	646	0.015479876160990712	1	0
+R0030	D8ISJ8	Methyl-accepting chemotaxis I (Serine chemoreceptor protein) transmembrane protein	cheD	False	535	0.018691588785046728	1	0
+R0030	D8IST0	Methyl-accepting chemotaxis protein I, serine sensor receptor protein	tsr	False	544	0.01838235294117647	1	0
+R0030	D8IUD6	Methyl-accepting chemotaxis transducer transmembrane protein	tsr	False	581	0.01721170395869191	1	0
+R0030	D8IX24	Methyl-accepting chemotaxis sensory transducer protein	Hsero_4595	False	539	0.01855287569573284	1	0
+R0030	D8IX44	Methyl-accepting chemotaxis sensory transducer protein	cheD1	False	567	0.01763668430335097	1	0
+R0030	D8IZ37	Methyl-accepting chemotaxis protein I, serine sensor receptor protein	tsr	False	554	0.018050541516245487	1	0
+R0030	D8J016	Methyl-accepting chemotaxis transmembrane protein	Hsero_0835	True	657	0.015220700152207	1	0
+R0031	D8IP40	Outer membrane protein (Porin) signal peptide protein	ompC	True	352	0.045454545454545456	1	1
+R0032	D8IP73	Glycolate/propanediol utilization protein	glcG	True	135	0.3333333333333333	2	2
+R0033	D8IP95	ATP-dependent protease (ATP-binding specificity subunit) protein	clpA	True	767	0.01564537157757497	1	1
+R0034	D8IPB1	Transketolase	tktA	True	664	0.01957831325301205	1	1
+R0035	D8IPB3	Glyceraldehyde-3-phosphate dehydrogenase	gapA	True	337	0.2166172106824926	4	4
+R0036	D8IPD6	NAD-dependent aldehyde dehydrogenase protein	Hsero_1440	True	477	0.03563941299790356	1	1
+R0037	D8IPE3	D-amino acid dehydrogenase, small subunit, protein	dadA	True	436	0.08944954128440367	2	2
+R0038	D8IPE9	Pyruvate dehydrogenase E1 component	aceE	True	898	0.034521158129175944	3	3
+R0039	D8IPF0	Acetyltransferase component of pyruvate dehydrogenase complex	aceF	True	554	0.039711191335740074	2	2
+R0040	D8IPF1	Dihydrolipoyl dehydrogenase	lpdA	True	596	0.06040268456375839	3	3
+R0041	D8IPG0	Uncharacterized protein	Hsero_1464	True	254	0.03543307086614173	1	1
+R0042	D8IPK7	Enoyl-[acyl-carrier-protein] reductase [NADH]	fabI	True	260	0.08461538461538462	2	2
+R0043	D8IPL7	Methyl-accepting chemotaxis protein	Hsero_3434	True	583	0.015437392795883362	1	1
+R0044	D8IPN4	Arginine/lysine/ornithine decarboxylase protein	adiA	True	750	0.07066666666666667	3	3
+R0045	D8IPP8	ABC-type branched-chain amino acid transport system, periplasmic component protein	livK	True	380	0.5026315789473684	18	18
+R0046	D8IPT1	NADPH:quinone oxidoreductase protein	qor	True	342	0.7134502923976608	15	15
+R0047	D8IPT2	Nuclear transport factor 2 family protein	Hsero_3500	True	117	0.09401709401709402	1	1
+R0048	D8IPX8	Large ribosomal subunit protein bL19	rplS	True	127	0.2755905511811024	3	3
+R0049	D8IQ11	Fumarate hydratase class I	fumA	True	513	0.10526315789473684	3	3
+R0050	D8IQ24	ABC-type amino acid transport system, periplasmic component protein	Hsero_1557	True	265	0.03773584905660377	1	1
+R0051	D8IQC0	NADPH:quinone oxidoreductase protein	qor	True	324	0.037037037037037035	1	1
+R0052	D8IQN5	Peptidyl-prolyl cis-trans isomerase	fkpA	True	118	0.11016949152542373	1	1
+R0053	D8IQP1	Phasin family protein protein	Hsero_1639	True	187	0.5026737967914439	7	7
+R0054	D8IQR4	ABC-type branched-chain amino acid transport system, periplasmic component protein	livK	True	373	0.29222520107238603	8	8
+R0055	D8IQY7	Acetolactate synthase	ilvI	True	572	0.05244755244755245	2	2
+R0056	D8IQY9	Ketol-acid reductoisomerase (NADP(+))	ilvC	True	338	0.26627218934911245	7	0
+R0056	D8IRU1	Ketol-acid reductoisomerase (NADP(+))	ilvC	False	338	0.26627218934911245	7	0
+R0057	D8IR41	30S ribosomal protein S1	rpsA	True	585	0.11965811965811966	5	5
+R0058	D8IR48	Signal peptide protein	Hsero_3696	True	203	0.3497536945812808	7	7
+R0059	D8IRE4	Polyribonucleotide nucleotidyltransferase	pnp	True	712	0.16853932584269662	9	9
+R0060	D8IRG1	NADH-quinone oxidoreductase	nuoG	True	772	0.07383419689119171	3	3
+R0061	D8IRH3	ABC-type branched-chain amino acid transport system, periplasmic component protein	livK	True	383	0.4255874673629243	10	10
+R0062	D8IRM9	Glutathione-binding protein GsiB	ddpA	True	523	0.1586998087954111	5	5
+R0063	D8IRY4	Small ribosomal subunit protein uS9	rpsI	True	130	0.36923076923076925	4	4
+R0064	D8IRY9	ABC-type glutamate/aspartate transport system, ATPase component protein	gltL	True	242	0.128099173553719	2	2
+R0065	D8IRZ2	ABC-type glutamate/aspartate transport system, periplasmic component protein	Hsero_3857	True	315	0.5873015873015873	14	14
+R0066	D8IS13	Short-chain alcohol dehydrogenase protein	fabG	True	254	0.0984251968503937	2	2
+R0067	D8IS17	Universal stress protein	uspA	True	145	0.23448275862068965	3	3
+R0068	D8IS50	SPFH domain-containing protein	Hsero_3921	True	489	0.024539877300613498	1	1
+R0069	D8IS53	Glutamate synthase [NADPH] large chain	gltB	True	1558	0.018613607188703467	2	2
+R0070	D8IS60	Nitrogen regulatory P-II protein	glnB	True	112	0.15178571428571427	1	1
+R0071	D8IS61	NAD+ dependent acetaldehyde dehydrogenase protein	exaC	True	506	0.39723320158102765	16	16
+R0072	D8IS67	Thioredoxin reductase	trxB	True	318	0.059748427672955975	1	1
+R0073	D8IS96	Probable periplasmic serine endoprotease DegP-like	degQ	True	492	0.016260162601626018	1	1
+R0074	D8ISB7	Chemotaxis signal transduction protein	Hsero_1957	True	324	0.08950617283950617	2	2
+R0075	D8ISI8	L-asparaginase/archaeal Glu-tRNAGln amidotransferase subunit D protein	ansB	True	275	0.44	10	10
+R0076	D8ISU0	Type VI secretion system effector Hcp domain-containing protein	Hsero_4035	True	163	0.1656441717791411	2	0
+R0076	D8IZE2	Type VI secretion system effector Hcp domain-containing protein	Hsero_0743	False	163	0.1656441717791411	2	0
+R0077	D8ISU1	Type VI secretion system contractile sheath large subunit	Hsero_4036	True	497	0.11468812877263582	4	0
+R0077	D8IZE1	Type VI secretion system contractile sheath large subunit	Hsero_0742	False	495	0.11515151515151516	4	0
+R0078	D8ISV0	Stringent starvation transcription regulator A protein	sspA	True	203	0.04926108374384237	1	1
+R0079	D8ISV1	Cytochrome c1 transmembrane protein	petC	True	254	0.05905511811023622	1	1
+R0080	D8ISV2	Cytochrome b	petB	True	468	0.05982905982905983	2	2
+R0081	D8ISV3	Ubiquinol-cytochrome c reductase iron-sulfur subunit	petA	True	202	0.09405940594059406	1	1
+R0082	D8IT11	Flagellin	fliC	True	362	0.3867403314917127	13	13
+R0083	D8IT18	Large ribosomal subunit protein bL9	rplI	True	150	0.34	4	4
+R0084	D8IT23	ATPase, phosphate starvation-inducible, protein	phoH	True	566	0.028268551236749116	1	1
+R0085	D8IT51	Chaperone protein ClpB	clpB	True	861	0.22531939605110338	14	14
+R0086	D8IT53	4-hydroxy-4-methyl-2-oxoglutarate aldolase	menG	True	163	0.11042944785276074	1	1
+R0087	D8IT55	Isocitrate lyase	aceA	True	434	0.347926267281106	12	12
+R0088	D8IT97	ABC-type amino acid transport/signal transduction system, periplasmic component/domain protein	Hsero_2157	True	267	0.3146067415730337	5	5
+R0089	D8ITC0	Ribosome-binding ATPase YchF	ychF	True	364	0.054945054945054944	1	1
+R0090	D8ITK9	ABC-type uncharacterized transport system, periplasmic component protein	Hsero_4169	True	326	0.29754601226993865	6	6
+R0091	D8ITN4	Dehydrogenase protein	Hsero_4195	True	352	0.09375	3	3
+R0092	D8ITN6	Lipopolysaccharide biosynthesis protein	wecE	True	366	0.09836065573770492	2	2
+R0093	D8ITN7	NAD_dependent epimerase/dehydratase protein	Hsero_4198	True	333	0.43243243243243246	12	12
+R0094	D8ITN8	DegT/DnrJ/EryC1/StrS aminotransferase family protein	Hsero_4199	True	388	0.1211340206185567	3	3
+R0095	D8ITP1	Beta sliding clamp	dnaN	True	368	0.10326086956521739	3	3
+R0096	D8ITS8	Acyl-CoA transferase protein	Hsero_0039	True	500	0.058	1	1
+R0097	D8ITX2	Membrane protein	Hsero_0083	True	262	0.7595419847328244	14	14
+R0098	D8ITX3	Nitrogen regulatory PII-like protein	glnK	True	112	0.5535714285714286	6	6
+R0099	D8ITX4	Ammonium transporter	amtB	True	510	0.1627450980392157	4	4
+R0100	D8ITX6	Glutathione synthetase	gshB	True	316	0.05379746835443038	1	1
+R0101	D8ITY3	Elongation factor Tu	tufB	True	396	0.47474747474747475	14	14
+R0102	D8ITY7	Large ribosomal subunit protein uL1	rplA	True	231	0.329004329004329	7	7
+R0103	D8ITY8	Large ribosomal subunit protein uL10	rplJ	True	179	0.061452513966480445	1	1
+R0104	D8ITZ0	DNA-directed RNA polymerase subunit beta	rpoB	True	1368	0.024853801169590642	3	3
+R0105	D8ITZ1	DNA-directed RNA polymerase subunit beta'	rpoC	True	1413	0.012738853503184714	2	2
+R0106	D8ITZ6	Elongation factor G	fusA	True	701	0.024251069900142655	1	1
+R0107	D8ITZ6	Elongation factor G	fusA	True	701	0.039942938659058486	2	0
+R0107	D8IUR9	Elongation factor G	fusA	False	701	0.039942938659058486	2	0
+R0108	D8ITZ9	Large ribosomal subunit protein uL3	rplC	True	222	0.32432432432432434	5	5
+R0109	D8IU00	Large ribosomal subunit protein uL4	rplD	True	206	0.12135922330097088	2	2
+R0110	D8IU15	Small ribosomal subunit protein uS2	rpsB	True	246	0.23577235772357724	4	4
+R0111	D8IU16	Elongation factor Ts	tsf	True	295	0.1016949152542373	2	2
+R0112	D8IU23	Outer membrane protein assembly factor BamA	bamA	True	791	0.09608091024020228	6	6
+R0113	D8IU42	Inosine-5'-monophosphate dehydrogenase	guaB	True	489	0.04294478527607362	1	1
+R0114	D8IU65	Permease of the major facilitator superfamily protein	Hsero_2228	True	553	0.06148282097649186	2	2
+R0115	D8IU79	Outer membrane porin protein	ompC	True	374	0.48128342245989303	13	13
+R0116	D8IU79	Outer membrane porin protein	ompC	True	374	0.026737967914438502	1	0
+R0116	D8IWW0	Transmembrane outer membrane porin signal peptide protein	Hsero_4531	False	354	0.02824858757062147	1	0
+R0117	D8IUF6	UDP-glucose 4-epimerase	galT	True	336	0.07738095238095238	2	2
+R0118	D8IUF7	UDP-N-acetylglucosamine 2-epimerase protein	wecB	True	376	0.18085106382978725	6	6
+R0119	D8IUH8	Inorganic triphosphatase	Hsero_4241	True	520	0.025	1	1
+R0120	D8IUI7	ABC-type amino acid transport/signal transduction systems, periplasmic component/domain protein	Hsero_4250	True	260	0.08076923076923077	2	2
+R0121	D8IUJ1	Adenine deaminase	add	True	352	0.045454545454545456	1	1
+R0122	D8IUJ7	Porin transmembrane protein	Hsero_4260	True	360	0.5055555555555555	12	12
+R0123	D8IUJ8	Thiamine pyrimidine synthase	Hsero_4261	True	373	0.06166219839142091	2	2
+R0124	D8IUK4	ABC-type transport system, periplasmic component/surface lipoprotein	Hsero_4267	True	379	0.45118733509234826	13	13
+R0125	D8IUM6	Adenosylhomocysteinase	ahcY	True	468	0.09829059829059829	4	4
+R0126	D8IUN2	Outer membrane (Porin) protein	Hsero_4295	True	387	0.6847545219638242	19	19
+R0127	D8IUN2	Outer membrane (Porin) protein	Hsero_4295	False	387	0.041343669250646	1	0
+R0127	D8IUZ2	Outer membrane protein (Porin) signal peptide protein	Hsero_0185	True	390	0.041025641025641026	1	0
+R0128	D8IUN8	Acetylglutamate kinase	argB	True	297	0.04040404040404041	1	1
+R0129	D8IUP7	Alkyl hydroperoxide reductase C	ahpC	True	187	0.5454545454545454	8	8
+R0130	D8IUR9	Elongation factor G	fusA	True	701	0.06704707560627675	4	4
+R0131	D8IUS4	Large ribosomal subunit protein uL2	rplB	True	275	0.13818181818181818	3	3
+R0132	D8IUS6	Large ribosomal subunit protein uL22	rplV	True	110	0.11818181818181818	1	1
+R0133	D8IUS8	Large ribosomal subunit protein uL16	rplP	True	139	0.07194244604316546	1	1
+R0134	D8IUT1	Large ribosomal subunit protein uL14	rplN	True	122	0.26229508196721313	4	4
+R0135	D8IUT2	Large ribosomal subunit protein uL24	rplX	True	104	0.5865384615384616	4	4
+R0136	D8IUT6	Large ribosomal subunit protein uL6	rplF	True	177	0.2937853107344633	4	4
+R0137	D8IUT7	Large ribosomal subunit protein uL18	rplR	True	120	0.23333333333333334	1	1
+R0138	D8IUT8	Small ribosomal subunit protein uS5	rpsE	True	172	0.06976744186046512	1	1
+R0139	D8IUU7	DNA-directed RNA polymerase subunit alpha	rpoA	True	325	0.2153846153846154	5	5
+R0140	D8IUV1	Thioredoxin peroxidase	Hsero_0144	True	212	0.1650943396226415	3	3
+R0141	D8IUV8	Delta-aminolevulinic acid dehydratase	hemB	True	339	0.05014749262536873	1	1
+R0142	D8IUX2	Carboxy-terminal processing protease transmembrane protein	prc	True	498	0.13253012048192772	5	5
+R0143	D8IUY1	ABC-type branched-chain amino acid transport system, periplasmic component protein	livK	True	378	0.37566137566137564	11	11
+R0144	D8IUZ2	Outer membrane protein (Porin) signal peptide protein	Hsero_0185	True	390	0.46923076923076923	12	12
+R0145	D8IV06	Aspartate--tRNA(Asp/Asn) ligase	aspS	True	599	0.01669449081803005	1	1
+R0146	D8IV46	Acetyl-CoA acetyltransferase (Acetoacetyl-CoA thiolase) protein	phbA2	True	391	0.4040920716112532	11	11
+R0147	D8IVF2	Molecular chaperone, small heat shock protein	Hsero_2392	True	149	0.5838926174496645	7	7
+R0148	D8IVF9	Periplasmic or secreted lipoprotein	Hsero_2399	True	216	0.37962962962962965	7	7
+R0149	D8IVG0	Universal stress protein	Hsero_2400	True	157	0.16560509554140126	2	2
+R0150	D8IVG2	Phasin family protein	Hsero_2402	True	199	0.18592964824120603	3	3
+R0151	D8IVG6	Enoyl-[acyl-carrier-protein] reductase [NADH]	fabI	True	255	0.17647058823529413	3	3
+R0152	D8IVG7	Phosphate acetyl/butaryl transferase protein	Hsero_2407	True	484	0.128099173553719	5	5
+R0153	D8IVI1	Myo-inositol 2-dehydrogenase protein	Hsero_2421	True	330	0.18484848484848485	5	5
+R0154	D8IVI4	ABC-type sugar transport system, periplasmic component protein	Hsero_2424	True	347	0.4899135446685879	12	12
+R0155	D8IVI6	ABC-type sugar transport system, ATPase component protein	Hsero_2426	True	263	0.19391634980988592	3	3
+R0156	D8IVI7	Transferase kinase protein	iolC	True	657	0.2831050228310502	15	15
+R0157	D8IVI8	Acetolactate synthase protein	iolD	True	625	0.2512	11	11
+R0158	D8IVJ0	Myo-inositol catabolism protein	iolB	True	264	0.08712121212121213	2	2
+R0159	D8IVM2	ATP synthase subunit beta	atpD	True	466	0.6244635193133047	20	20
+R0160	D8IVM3	ATP synthase gamma chain	atpG	True	290	0.13793103448275862	3	3
+R0161	D8IVM4	ATP synthase subunit alpha	atpA	True	513	0.31773879142300193	13	13
+R0162	D8IVP7	OmpA family protein	Hsero_4388	True	241	0.3278008298755187	4	4
+R0163	D8IVQ4	Probable periplasmic serine endoprotease DegP-like	degQ	True	494	0.024291497975708502	1	1
+R0164	D8IVU9	Chaperonin GroEL	groEL	False	540	0.018518518518518517	1	0
+R0164	D8J0V8	Chaperonin GroEL	groEL	True	549	0.018214936247723135	1	0
+R0165	D8IVY3	3-hydroxyacyl-CoA dehydrogenase oxidoreductase protein	fadB	True	805	0.2236024844720497	12	12
+R0166	D8IVY4	acetyl-CoA C-acyltransferase	phbA	True	398	0.17336683417085427	6	6
+R0167	D8IW54	HU histone family DNA-binding protein	Hsero_0326	True	115	0.3652173913043478	3	3
+R0168	D8IW74	Protein translocase subunit SecA	secA	True	918	0.013071895424836602	1	1
+R0169	D8IW91	Large ribosomal subunit protein bL21	rplU	True	103	0.1941747572815534	1	1
+R0170	D8IW92	Large ribosomal subunit protein bL27	rpmA	True	85	0.17647058823529413	1	1
+R0171	D8IWG7	Universal stress protein	uspA	True	274	0.5291970802919708	11	11
+R0172	D8IWJ4	Isocitrate dehydrogenase [NADP]	icd	True	742	0.14150943396226415	8	8
+R0173	D8IWJ7	phosphoserine phosphatase	Hsero_2518	True	440	0.06136363636363636	2	2
+R0174	D8IWS3	D-xylose-binding periplasmic protein	xylF	True	338	0.5355029585798816	14	14
+R0175	D8IXC9	Acriflavin resistance lipoprotein A protein	acrA	True	402	0.029850746268656716	1	1
+R0176	D8IXD3	Protein-L-isoaspartate O-methyltransferase	pcm	True	221	0.13574660633484162	2	2
+R0177	D8IXH8	Trigger factor	tig	True	449	0.042316258351893093	2	2
+R0178	D8IXI5	Signal transduction protein	Hsero_2591	True	279	0.043010752688172046	1	1
+R0179	D8IXI8	L-lactate dehydrogenase protein	lldD	True	380	0.04736842105263158	1	1
+R0180	D8IXM9	ABC-type branched-chain amino acid transport system, periplasmic component protein	Hsero_2635	True	418	0.03588516746411483	1	1
+R0181	D8IXR1	Uncharacterized protein	Hsero_2667	True	136	0.07352941176470588	1	1
+R0182	D8IXV7	histidine kinase	baeS	True	475	0.021052631578947368	1	1
+R0183	D8IXY1	Acyl CoA:acetate/3-ketoacid CoA transferase, beta subunit protein	atoA	True	216	0.12037037037037036	2	2
+R0184	D8IXY2	Acyl CoA:acetate/3-ketoacid CoA transferase, alpha subunit protein	atoD	True	231	0.04329004329004329	1	1
+R0185	D8IXZ1	Omega-amino acid/pyruvate aminotransferase protein	Hsero_4647	True	442	0.03619909502262444	1	1
+R0186	D8IY16	Hemolysin protein	Hsero_4672	True	219	0.2009132420091324	3	3
+R0187	D8IY57	ABC-type urea transport system, periplasmic component protein	urtA	True	417	0.6354916067146283	18	18
+R0188	D8IYE8	N6-adenine-specific DNA methylase protein	Hsero_0589	True	418	0.0215311004784689	1	1
+R0189	D8IYH4	Chaperone protein DnaK	dnaK	True	646	0.0913312693498452	4	4
+R0190	D8IYL4	Protein RecA	recA	True	351	0.19943019943019943	5	5
+R0191	D8IYL6	Succinate--CoA ligase [ADP-forming] subunit beta	sucC	True	386	0.27979274611398963	7	7
+R0192	D8IYL7	Succinate--CoA ligase [ADP-forming] subunit alpha	sucD	True	293	0.27303754266211605	5	5
+R0193	D8IYT0	Enolase	eno	True	427	0.28337236533957844	8	8
+R0194	D8IYZ5	Electron transfer flavoprotein, alpha subunit, protein	fixB	True	364	0.04120879120879121	1	1
+R0195	D8IZ51	ABC-type amino acid transport system, periplasmic component protein	Hsero_4794	True	402	0.35323383084577115	10	10
+R0196	D8IZ55	methylmalonate-semialdehyde dehydrogenase (CoA acylating)	Hsero_4798	True	503	0.13320079522862824	4	4
+R0197	D8IZ71	Fructose-1,6-bisphosphate aldolase	fbaA	True	354	0.0423728813559322	1	1
+R0198	D8IZ76	Outer membrane W protein	ompW2	True	245	0.2571428571428571	4	4
+R0199	D8IZ82	Signal peptide protein	Hsero_0683	True	190	0.12105263157894737	2	2
+R0200	D8IZ85	Adenylosuccinate lyase	purB	True	455	0.01978021978021978	1	1
+R0201	D8IZC6	ABC-type sugar transport system, periplasmic component protein	Hsero_0727	True	316	0.10126582278481013	2	2
+R0202	D8IZE2	Type VI secretion system effector Hcp domain-containing protein	Hsero_0743	True	163	0.11042944785276074	1	1
+R0203	D8IZK3	Nitrogenase molybdenum-iron protein beta chain	nifK	True	519	0.35067437379576105	12	12
+R0204	D8IZK4	Nitrogenase protein alpha chain	nifD	True	484	0.15495867768595042	6	6
+R0205	D8IZK5	Nitrogenase iron protein	nifH	True	292	0.2979452054794521	7	7
+R0206	D8IZK8	Uncharacterized protein	Hsero_2856	True	195	0.05128205128205128	1	1
+R0207	D8IZM6	Molybdenum transport protein	modE1	True	269	0.03717472118959108	1	1
+R0208	D8IZS4	Phosphoenolpyruvate carboxylase	ppc	True	970	0.009278350515463918	1	1
+R0209	D8IZT0	ABC-type amino acid transport system, periplasmic component protein	Hsero_2931	True	385	0.12467532467532468	3	3
+R0210	D8IZU3	Protein HflC	hflC	True	297	0.030303030303030304	1	1
+R0211	D8IZU8	Outer membrane protein assembly factor BamB	bamB	True	399	0.02756892230576441	1	1
+R0212	D8IZV4	Nucleoside diphosphate kinase	ndk	True	141	0.16312056737588654	2	2
+R0213	D8IZW5	Dihydrolipoyl dehydrogenase	lpdA	True	475	0.3094736842105263	10	10
+R0214	D8IZW6	Dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex	sucB	True	413	0.3050847457627119	10	10
+R0215	D8IZW7	2-oxoglutarate dehydrogenase E1 component	sucA	True	954	0.21593291404612158	17	17
+R0216	D8IZW8	Citrate synthase	gltA	True	456	0.23026315789473684	8	8
+R0217	D8IZX1	Succinate dehydrogenase flavoprotein subunit	sdhA	True	592	0.1570945945945946	8	8
+R0218	D8IZX4	Malate dehydrogenase	mdh	True	329	0.44984802431610943	13	13
+R0219	D8IZX7	Aconitate hydratase	acnA	True	903	0.34219269102990035	21	21
+R0220	D8J0D0	Acetoacetyl-CoA reductase protein	phbB	True	246	0.26422764227642276	4	4
+R0221	D8J0D1	Poly(3-hydroxyalkanoate) synthetase protein	phbC	True	588	0.01870748299319728	1	1
+R0222	D8J0G1	Malate synthase	aceB	True	528	0.1590909090909091	6	6
+R0223	D8J0I9	Cytochrome bd-type quinol oxidase, subunit 1, protein	cydA	True	541	0.036968576709796676	2	2
+R0224	D8J0K2	Intracellular protease/amidase protein	Hsero_3070	True	195	0.17435897435897435	2	2
+R0225	D8J0N7	Probable cytosol aminopeptidase	pepA	True	506	0.18379446640316205	7	7
+R0226	D8J0N9	NADH:flavin oxidoreductase/NADH oxidase family protein	Hsero_3111	True	366	0.3825136612021858	8	8
+R0227	D8J0S6	alcohol dehydrogenase	adhA	True	341	0.7478005865102639	21	21
+R0228	D8J0T4	ABC-type sugar transport system, periplasmic component protein	Hsero_0972	True	582	0.058419243986254296	3	3
+R0229	D8J0V8	Chaperonin GroEL	groEL	True	549	0.6357012750455373	31	31
+R0230	D8J0Z5	ABC-type sugar transport system, periplasmic component protein	Hsero_1033	True	324	0.08333333333333333	2	2
+R0231	D8J0Z9	ABC-type sugar transport system, periplasmic component protein	Hsero_1037	True	357	0.29971988795518206	7	7
+R0232	D8J105	Outer membrane (Porin) protein	Hsero_1043	True	355	0.4	12	12
+R0233	D8J113	ABC-type sugar transport system, periplasmic component protein	Hsero_1051	True	312	0.15384615384615385	4	4
+R0234	D8J142	Glutamine synthetase	glnA	True	471	0.49256900212314225	15	15
+R0235	D8J163	Methyl-accepting chemotaxis transducer transmembrane protein	Hsero_3148	True	596	0.018456375838926176	1	1
+R0236	D8J170	Aminotransferase	tyrB	True	405	0.05185185185185185	2	2
+R0237	D8J1A7	Outer membrane W protein	ompW1	True	207	0.5893719806763285	12	12
+R0238	D8J1B4	Cbb3-type cytochrome c oxidase subunit	fixP	True	310	0.08709677419354839	2	2
+R0239	D8J1B5	Cbb3-type cytochrome c oxidase, subunit II transmembrane protein	fixO	True	204	0.08823529411764706	1	1
+R0240	D8J1B6	cytochrome-c oxidase	fixN	True	475	0.035789473684210524	1	1
+R0241	D8J1G8	PKHD-type hydroxylase protein	Hsero_3256	True	226	0.04424778761061947	1	1
+R0242	D8J1H6	ABC-type spermidine/putrescine transport system, periplasmic protein protein	potD	True	347	0.19020172910662825	6	6
+R0243	D8J1M6	ABC-type dipeptide transporter, periplasmic peptide-binding protein	Hsero_1130	True	540	0.04259259259259259	2	2
+R0244	D8J1P1	NADP-dependent malic enzyme oxidoreductase protein	maeB	True	758	0.05013192612137203	3	3
+R0245	D8J1R1	Superoxide dismutase	sodB	True	192	0.08333333333333333	1	1
+R0246	D8J1R7	Adenylate kinase	adk	True	218	0.06422018348623854	1	1
+R0247	D8J1S9	Large ribosomal subunit protein bL28	rpmB	True	78	0.19230769230769232	2	2
+R0248	D8J1U4	Osmotically-inducible protein Y	Hsero_1198	True	109	0.3853211009174312	3	3
+R0249	D8J1X3	Transmembrane lipoprotein	Hsero_3275	True	393	0.10687022900763359	4	4
+R0250	D8J1X4	4-hydroxy-tetrahydrodipicolinate synthase	dapA	True	292	0.17465753424657535	3	3
+R0251	D8J1Z4	Aspartate-semialdehyde dehydrogenase	asd	True	371	0.23450134770889489	6	6
+R0252	D8J209	Glutathione reductase protein	gor	True	458	0.03711790393013101	1	1
+R0253	D8J225	Acetylornithine aminotransferase	argM	True	400	0.1175	4	4
+R0254	D9YT79	Nucleotide pyrophosphatase/phosphodiesterase 1	NPP	True	476	0.07352941176470588	2	2
+R0255	F8RP11	Hsp70-Hsp90 organizing protein	HOP	True	581	0.2134251290877797	9	0
+R0256	O23979	Soluble inorganic pyrophosphatase	IPP	True	215	0.13488372093023257	2	0
+R0257	O24396	Adenylosuccinate synthetase, chloroplastic (Fragment)		True	476	0.04411764705882353	2	0
+R0258	O24473	Eukaryotic translation initiation factor 2 subunit beta		True	270	0.1	3	0
+R0259	O48604	4-hydroxyphenylpyruvate dioxygenase		True	434	0.055299539170506916	2	0
+R0260	O64393	Wheatwin-2	PR4B	True	148	0.08783783783783784	1	0
+R0260	P28814	Barwin		False	125	0.104	1	0
+R0261	O64394	Thioredoxin H-type		True	127	0.4409448818897638	4	0
+R0262	P00068	Cytochrome c		True	112	0.07142857142857142	1	0
+R0263	P00413	Cytochrome c oxidase subunit 2	COX2	True	260	0.06538461538461539	2	1
+R0264	P00693	Alpha-amylase type A isozyme	AMY1.1	True	438	0.02054794520547945	1	0
+R0264	P04063	Alpha-amylase type B isozyme	AMY1.2	False	427	0.02107728337236534	1	0
+R0264	P04747	Alpha-amylase type B isozyme (Fragment)	AMY1.3	False	368	0.024456521739130436	1	0
+R0264	P04750	Alpha-amylase type B isozyme	AMY1.6	False	429	0.02097902097902098	1	0
+R0265	P00828	ATP synthase subunit beta, chloroplastic	atpB	False	498	0.6606425702811245	26	0
+R0265	P20858	ATP synthase subunit beta, chloroplastic	atpB	True	498	0.6606425702811245	26	0
+R0265	P62614	ATP synthase subunit beta, chloroplastic	atpB	False	498	0.6606425702811245	26	0
+R0266	P00871	Ribulose bisphosphate carboxylase small subunit, chloroplastic 1	RBCS1	True	174	0.04597701149425287	1	0
+R0267	P00871	Ribulose bisphosphate carboxylase small subunit, chloroplastic 1	RBCS1	False	174	0.11494252873563218	2	0
+R0267	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	RBCS3	False	113	0.17699115044247787	2	0
+R0267	P26667	Ribulose bisphosphate carboxylase small subunit, chloroplastic 2	RBCS2	True	175	0.11428571428571428	2	0
+R0267	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	RBCS	False	174	0.11494252873563218	2	0
+R0268	P00871	Ribulose bisphosphate carboxylase small subunit, chloroplastic 1	RBCS1	False	174	0.06896551724137931	1	0
+R0268	P26667	Ribulose bisphosphate carboxylase small subunit, chloroplastic 2	RBCS2	True	175	0.06857142857142857	1	0
+R0269	P02275	Histone H2A.1	H2A-9	False	146	0.06164383561643835	1	0
+R0269	P02276	Histone H2A.2.1		True	151	0.059602649006622516	1	0
+R0269	P02277	Histone H2A.2.2		False	151	0.059602649006622516	1	0
+R0269	Q43208	Histone H2A.4	TH254	False	135	0.06666666666666667	1	0
+R0269	Q43213	Protein H2A.5	H2A-2	False	145	0.06206896551724138	1	0
+R0269	Q43214	Protein H2A.6	H2A-3	False	148	0.060810810810810814	1	0
+R0269	Q43312	Protein H2A.7	H2A-4	False	134	0.06716417910447761	1	0
+R0270	P02275	Histone H2A.1	H2A-9	False	146	0.15753424657534246	1	0
+R0270	Q43213	Protein H2A.5	H2A-2	False	145	0.15862068965517243	1	0
+R0270	Q43214	Protein H2A.6	H2A-3	True	148	0.1554054054054054	1	0
+R0271	P02276	Histone H2A.2.1		True	151	0.1986754966887417	2	0
+R0272	P02277	Histone H2A.2.2		True	151	0.152317880794702	1	0
+R0273	P04063	Alpha-amylase type B isozyme	AMY1.2	False	427	0.053864168618266976	2	0
+R0273	P04747	Alpha-amylase type B isozyme (Fragment)	AMY1.3	False	368	0.0625	2	0
+R0273	P04750	Alpha-amylase type B isozyme	AMY1.6	True	429	0.053613053613053616	2	0
+R0274	P04063	Alpha-amylase type B isozyme	AMY1.2	False	427	0.03278688524590164	1	0
+R0274	P04750	Alpha-amylase type B isozyme	AMY1.6	True	429	0.03263403263403263	1	0
+R0275	P04399	Protein synthesis inhibitor II	RIP30A	False	280	0.05714285714285714	1	0
+R0275	P22244	Protein synthesis inhibitor I	RIP30	True	281	0.05693950177935943	1	0
+R0276	P04464	Calmodulin		True	149	0.11409395973154363	1	0
+R0276	P62162	Calmodulin	CAM	False	149	0.11409395973154363	1	0
+R0277	P04784	Chlorophyll a-b binding protein, chloroplastic	WHAB1.6	True	266	0.03759398496240601	2	0
+R0278	P04784	Chlorophyll a-b binding protein, chloroplastic	WHAB1.6	True	266	0.06390977443609022	1	0
+R0278	P08963	Chlorophyll a-b binding protein 2, chloroplastic	CAB2	False	264	0.06439393939393939	1	0
+R0279	P04784	Chlorophyll a-b binding protein, chloroplastic	WHAB1.6	True	266	0.06766917293233082	1	0
+R0279	P08963	Chlorophyll a-b binding protein 2, chloroplastic	CAB2	False	264	0.06818181818181818	1	0
+R0279	P27523	Chlorophyll a-b binding protein of LHCII type III, chloroplastic	LHBC	False	268	0.06716417910447761	1	0
+R0280	P05167	Thiol protease aleurain		True	362	0.13259668508287292	3	1
+R0281	P05336	Alcohol dehydrogenase 1	ADH1	True	379	0.3562005277044855	9	0
+R0282	P05336	Alcohol dehydrogenase 1	ADH1	True	379	0.026385224274406333	1	0
+R0282	P10847	Alcohol dehydrogenase 2	ADH2	False	373	0.02680965147453083	1	0
+R0283	P05337	Photosystem II protein D1	psbA	False	353	0.24362606232294617	7	0
+R0283	P12463	Photosystem II protein D1	psbA	True	353	0.24362606232294617	7	0
+R0284	P05621	Histone H2B.2		False	150	0.20666666666666667	4	0
+R0284	P27807	Histone H2B.1		True	152	0.20394736842105263	4	0
+R0284	Q43215	Histone H2B.4	TH153	False	135	0.22962962962962963	4	0
+R0284	Q43216	Histone H2B.5		False	136	0.22794117647058823	4	0
+R0284	Q43217	Histone H2B.3		False	138	0.2246376811594203	4	0
+R0285	P05621	Histone H2B.2		False	150	0.1	1	0
+R0285	P27807	Histone H2B.1		True	152	0.09868421052631579	1	0
+R0285	Q43216	Histone H2B.5		False	136	0.11029411764705882	1	0
+R0285	Q43217	Histone H2B.3		False	138	0.10869565217391304	1	0
+R0286	P05621	Histone H2B.2		True	150	0.06666666666666667	1	0
+R0286	Q41575	Histone H2B.6	TH123	False	121	0.08264462809917356	1	0
+R0286	Q43215	Histone H2B.4	TH153	False	135	0.07407407407407407	1	0
+R0286	Q43216	Histone H2B.5		False	136	0.07352941176470588	1	0
+R0286	Q43217	Histone H2B.3		False	138	0.07246376811594203	1	0
+R0287	P05698	Ribulose bisphosphate carboxylase large chain	rbcL	False	479	0.12734864300626306	6	0
+R0287	P11383	Ribulose bisphosphate carboxylase large chain	rbcL	True	477	0.1278825995807128	6	0
+R0288	P05698	Ribulose bisphosphate carboxylase large chain	rbcL	False	479	0.3924843423799583	22	0
+R0288	P11383	Ribulose bisphosphate carboxylase large chain	rbcL	True	477	0.3941299790356394	22	0
+R0288	P25413	Ribulose bisphosphate carboxylase large chain (Fragment)	rbcL	False	421	0.44655581947743467	22	0
+R0288	P25414	Ribulose bisphosphate carboxylase large chain (Fragment)	rbcL	False	421	0.44655581947743467	22	0
+R0289	P06353	Histone H3.3 (Fragment)		True	80	0.4	1	0
+R0290	P06353	Histone H3.3 (Fragment)		False	80	0.2375	2	0
+R0290	P68428	Histone H3.2		True	136	0.13970588235294118	2	0
+R0291	P06528	ATP synthase subunit b, chloroplastic	atpF	True	183	0.25136612021857924	3	0
+R0292	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	RBCS3	True	113	0.18584070796460178	1	0
+R0293	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	RBCS3	True	113	0.07079646017699115	1	0
+R0293	Q38793	Ribulose bisphosphate carboxylase small subunit, chloroplastic	RBCS	False	175	0.045714285714285714	1	0
+R0293	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	RBCS	False	174	0.04597701149425287	1	0
+R0294	P07398	Ribulose bisphosphate carboxylase small subunit, chloroplastic 3 (Fragment)	RBCS3	True	113	0.10619469026548672	1	0
+R0294	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	RBCS	False	174	0.06896551724137931	1	0
+R0295	P07519	Serine carboxypeptidase 1	CBP1	True	499	0.026052104208416832	1	0
+R0296	P07747	Cytochrome b	MT-CYB	True	398	0.022613065326633167	1	0
+R0297	P08248	Plastocyanin, chloroplastic	PETE	True	155	0.2064516129032258	2	0
+R0298	P08477	Glyceraldehyde-3-phosphate dehydrogenase 2, cytosolic (Fragment)	GAPC	True	305	0.4426229508196721	14	0
+R0299	P08477	Glyceraldehyde-3-phosphate dehydrogenase 2, cytosolic (Fragment)	GAPC	False	305	0.14098360655737704	4	0
+R0299	P26517	Glyceraldehyde-3-phosphate dehydrogenase 1, cytosolic	GAPC	True	337	0.12759643916913946	4	0
+R0300	P08818	Serine carboxypeptidase 2	CBP2	False	476	0.10084033613445378	4	0
+R0300	P08819	Serine carboxypeptidase 2	CBP2	True	444	0.10810810810810811	4	0
+R0301	P08819	Serine carboxypeptidase 2	CBP2	True	444	0.07657657657657657	2	0
+R0302	P08823	RuBisCO large subunit-binding protein subunit alpha, chloroplastic (Fragment)		True	543	0.31675874769797424	15	0
+R0303	P08963	Chlorophyll a-b binding protein 2, chloroplastic	CAB2	True	264	0.14015151515151514	2	0
+R0304	P09195	Fructose-1,6-bisphosphatase, chloroplastic	FBP	True	409	0.05134474327628362	1	0
+R0305	P09447	Photosystem II CP47 reaction center protein	psbB	False	508	0.3484251968503937	11	0
+R0305	P10900	Photosystem II CP47 reaction center protein	psbB	False	508	0.3484251968503937	11	0
+R0305	P24065	Photosystem II CP47 reaction center protein	psbB	True	508	0.3484251968503937	11	0
+R0306	P0CG83	Polyubiquitin (Fragment)		False	171	0.6023391812865497	5	0
+R0306	P0CG86	Ubiquitin-ribosomal protein eS31z fusion protein	MUB1	False	155	0.3032258064516129	5	0
+R0306	P0CG87	Ubiquitin-ribosomal protein eS31y fusion protein	MUB2	False	155	0.3032258064516129	5	0
+R0306	P69326	Ubiquitin		True	77	0.6103896103896104	5	0
+R0307	P0CG86	Ubiquitin-ribosomal protein eS31z fusion protein	MUB1	True	155	0.05161290322580645	1	0
+R0307	P0CG87	Ubiquitin-ribosomal protein eS31y fusion protein	MUB2	False	155	0.05161290322580645	1	0
+R0308	P10803	Photosystem II D2 protein	psbD	False	353	0.24362606232294617	7	0
+R0308	P11849	Photosystem II D2 protein	psbD	False	353	0.24362606232294617	7	0
+R0308	Q36814	Photosystem II D2 protein	psbD	True	353	0.24362606232294617	7	0
+R0309	P10804	Photosystem II CP43 reaction center protein	psbC	True	473	0.03805496828752643	2	0
+R0309	P11095	Photosystem II CP43 reaction center protein	psbC	False	473	0.03805496828752643	2	0
+R0310	P10804	Photosystem II CP43 reaction center protein	psbC	False	473	0.24947145877378435	9	0
+R0310	P11095	Photosystem II CP43 reaction center protein	psbC	False	473	0.24947145877378435	9	0
+R0310	Q9XPS4	Photosystem II CP43 reaction center protein	psbC	True	473	0.24947145877378435	9	0
+R0311	P10847	Alcohol dehydrogenase 2	ADH2	False	373	0.1769436997319035	5	0
+R0311	P10848	Alcohol dehydrogenase 3	ADH3	True	379	0.1741424802110818	5	0
+R0312	P10848	Alcohol dehydrogenase 3	ADH3	True	379	0.31398416886543534	7	0
+R0313	P11383	Ribulose bisphosphate carboxylase large chain	rbcL	True	477	0.020964360587002098	1	1
+R0314	P11515	Serine carboxypeptidase 3	CBP3	True	500	0.028	1	0
+R0315	P11515	Serine carboxypeptidase 3	CBP3	True	500	0.164	6	0
+R0315	P21529	Serine carboxypeptidase 3	CBP3	False	508	0.16141732283464566	6	0
+R0316	P11534	Large ribosomal subunit protein uL2cz/uL2cy	rpl2-A	True	273	0.047619047619047616	1	0
+R0316	P41096	Large ribosomal subunit protein uL2cz/uL2cy	rpl2-A	False	273	0.047619047619047616	1	0
+R0317	P11955	26 kDa endochitinase 1		True	318	0.050314465408805034	1	1
+R0318	P11955	26 kDa endochitinase 1		False	318	0.050314465408805034	1	0
+R0318	P23951	26 kDa endochitinase 2		False	266	0.06015037593984962	1	0
+R0318	Q9FRV0	Basic endochitinase C	rscc	False	266	0.06015037593984962	1	0
+R0318	Q9FRV1	Basic endochitinase A	rsca	True	321	0.04984423676012461	1	0
+R0319	P11955	26 kDa endochitinase 1		False	318	0.10062893081761007	1	0
+R0319	P23951	26 kDa endochitinase 2		False	266	0.12030075187969924	1	0
+R0319	Q9FRV1	Basic endochitinase A	rsca	True	321	0.09968847352024922	1	0
+R0320	P11955	26 kDa endochitinase 1		False	318	0.06918238993710692	2	0
+R0320	Q9FRV0	Basic endochitinase C	rscc	False	266	0.08270676691729323	2	0
+R0320	Q9FRV1	Basic endochitinase A	rsca	True	321	0.06853582554517133	2	0
+R0321	P11955	26 kDa endochitinase 1		False	318	0.17295597484276728	3	0
+R0321	Q9FRV1	Basic endochitinase A	rsca	True	321	0.17133956386292834	3	0
+R0322	P12112	ATP synthase subunit alpha, chloroplastic	atpA	True	504	0.03968253968253968	1	0
+R0323	P12257	Lichenase-2 (Fragment)		True	312	0.07051282051282051	1	0
+R0324	P12782	Phosphoglycerate kinase, chloroplastic		True	480	0.5458333333333333	21	0
+R0325	P12782	Phosphoglycerate kinase, chloroplastic		True	480	0.06458333333333334	2	0
+R0325	P12783	Phosphoglycerate kinase, cytosolic		False	401	0.0773067331670823	2	0
+R0326	P12783	Phosphoglycerate kinase, cytosolic		True	401	0.6483790523690773	21	1
+R0327	P12810	16.9 kDa class I heat shock protein 1	hsp16.9A	True	151	0.2052980132450331	2	0
+R0328	P12810	16.9 kDa class I heat shock protein 1	hsp16.9A	True	151	0.19205298013245034	2	0
+R0328	Q41560	16.9 kDa class I heat shock protein 2	hsp16.9B	False	151	0.19205298013245034	2	0
+R0329	P12862	ATP synthase subunit alpha, mitochondrial	ATPA	True	509	0.4381139489194499	19	0
+R0330	P13192	Photosystem I reaction center subunit III, chloroplastic	PSAF	True	235	0.1702127659574468	3	0
+R0331	P13564	Glutamine synthetase leaf isozyme, chloroplastic		True	434	0.5092165898617511	16	0
+R0332	P15290	Oxalate oxidase GF-2.8		True	224	0.07142857142857142	1	0
+R0332	P26759	Oxalate oxidase GF-3.8		False	224	0.07142857142857142	1	0
+R0332	P45850	Oxalate oxidase 1		False	201	0.07960199004975124	1	0
+R0333	P15290	Oxalate oxidase GF-2.8		True	224	0.12053571428571429	2	0
+R0333	P26759	Oxalate oxidase GF-3.8		False	224	0.12053571428571429	2	0
+R0333	P45850	Oxalate oxidase 1		False	201	0.13432835820895522	2	0
+R0333	P45851	Oxalate oxidase 2		False	224	0.12053571428571429	2	0
+R0334	P15290	Oxalate oxidase GF-2.8		True	224	0.15178571428571427	3	0
+R0334	P26759	Oxalate oxidase GF-3.8		False	224	0.15178571428571427	3	0
+R0334	P45851	Oxalate oxidase 2		False	224	0.15178571428571427	3	0
+R0335	P15737	Glucan endo-1,3-beta-glucosidase GII		True	334	0.26646706586826346	7	0
+R0336	P15984	Peroxidase (Fragment)		True	80	0.1125	1	0
+R0336	P27337	Peroxidase 1		False	315	0.02857142857142857	1	0
+R0337	P15984	Peroxidase (Fragment)		False	80	0.2125	1	0
+R0337	P27337	Peroxidase 1		False	315	0.05396825396825397	1	0
+R0337	Q05855	Peroxidase		True	312	0.05448717948717949	1	0
+R0338	P16098	Beta-amylase	BMY1	True	535	0.020560747663551402	1	0
+R0338	P30271	Beta-amylase (Fragment)	BMY1	False	222	0.04954954954954955	1	0
+R0338	P82993	Beta-amylase	BMY1	False	535	0.020560747663551402	1	0
+R0339	P16098	Beta-amylase	BMY1	False	535	0.014953271028037384	1	0
+R0339	P30271	Beta-amylase (Fragment)	BMY1	False	222	0.036036036036036036	1	0
+R0339	P82993	Beta-amylase	BMY1	False	535	0.014953271028037384	1	0
+R0339	P93594	Beta-amylase Tri a 17	BMY1	True	503	0.015904572564612324	1	0
+R0340	P16098	Beta-amylase	BMY1	True	535	0.14766355140186915	6	0
+R0340	P82993	Beta-amylase	BMY1	False	535	0.14766355140186915	6	0
+R0341	P16347	Endogenous alpha-amylase/subtilisin inhibitor		True	180	0.06666666666666667	1	0
+R0342	P18492	Glutamate-1-semialdehyde 2,1-aminomutase, chloroplastic	GSA	True	469	0.24093816631130063	6	0
+R0343	P20858	ATP synthase subunit beta, chloroplastic	atpB	True	498	0.07429718875502007	2	1
+R0344	P20973	Ubiquitin-activating enzyme E1 1	UBA1	True	1051	0.029495718363463368	2	0
+R0345	P20973	Ubiquitin-activating enzyme E1 1	UBA1	True	1051	0.21027592768791628	15	0
+R0345	P31251	Ubiquitin-activating enzyme E1 2	UBA2	False	1051	0.21027592768791628	15	0
+R0346	P20973	Ubiquitin-activating enzyme E1 1	UBA1	False	1051	0.0390104662226451	3	0
+R0346	P31251	Ubiquitin-activating enzyme E1 2	UBA2	False	1051	0.0390104662226451	3	0
+R0346	P31252	Ubiquitin-activating enzyme E1 3	UBA3	True	1053	0.0389363722697056	3	0
+R0347	P21529	Serine carboxypeptidase 3	CBP3	True	508	0.04921259842519685	1	0
+R0348	P22988	L-lactate dehydrogenase A		True	356	0.16573033707865167	3	0
+R0349	P22988	L-lactate dehydrogenase A		True	356	0.11235955056179775	3	0
+R0349	P22989	L-lactate dehydrogenase B (Fragment)		False	344	0.11627906976744186	3	0
+R0350	P23902	3-oxoacyl-[acyl-carrier-protein] synthase I, chloroplastic	KAS12	True	462	0.09523809523809523	3	0
+R0351	P23951	26 kDa endochitinase 2		True	266	0.09022556390977443	1	0
+R0352	P23993	Photosystem I reaction center subunit XI, chloroplastic	PSAL	True	209	0.14832535885167464	2	0
+R0353	P26302	Phosphoribulokinase, chloroplastic		True	404	0.21534653465346534	6	0
+R0354	P26517	Glyceraldehyde-3-phosphate dehydrogenase 1, cytosolic	GAPC	True	337	0.5816023738872403	17	0
+R0355	P26667	Ribulose bisphosphate carboxylase small subunit, chloroplastic 2	RBCS2	True	175	0.10285714285714286	2	0
+R0355	Q40004	Ribulose bisphosphate carboxylase small subunit, chloroplastic	RBCS	False	174	0.10344827586206896	2	0
+R0356	P26759	Oxalate oxidase GF-3.8		True	224	0.05803571428571429	2	0
+R0356	P45850	Oxalate oxidase 1		False	201	0.06467661691542288	2	0
+R0356	P45851	Oxalate oxidase 2		False	224	0.05803571428571429	2	0
+R0357	P27337	Peroxidase 1		True	315	0.20317460317460317	3	0
+R0358	P27337	Peroxidase 1		False	315	0.06666666666666667	2	0
+R0358	Q05855	Peroxidase		True	312	0.0673076923076923	2	0
+R0359	P27523	Chlorophyll a-b binding protein of LHCII type III, chloroplastic	LHBC	True	268	0.23134328358208955	4	0
+R0360	P27665	Oxygen-evolving enhancer protein 1, chloroplastic	PSBO	True	325	0.2676923076923077	8	0
+R0361	P27806	Histone H1		True	238	0.18907563025210083	4	0
+R0362	P29114	Linoleate 9S-lipoxygenase 1	LOX1.1	True	862	0.12412993039443156	9	0
+R0363	P29305	14-3-3-like protein A		True	262	0.36259541984732824	8	0
+R0364	P29305	14-3-3-like protein A		True	262	0.17938931297709923	6	0
+R0364	Q43470	14-3-3-like protein B		False	262	0.17938931297709923	6	0
+R0365	P29546	Elongation factor 1-beta		True	216	0.10185185185185185	2	0
+R0366	P30110	Glutathione S-transferase 1	GSTA1	True	229	0.06550218340611354	1	0
+R0367	P30110	Glutathione S-transferase 1	GSTA1	False	229	0.13100436681222707	3	0
+R0367	P30111	Glutathione S-transferase 2	GSTA2	True	291	0.10309278350515463	3	0
+R0368	P30111	Glutathione S-transferase 2	GSTA2	True	291	0.09621993127147767	1	0
+R0369	P30271	Beta-amylase (Fragment)	BMY1	True	222	0.05855855855855856	1	0
+R0370	P30523	Glucose-1-phosphate adenylyltransferase small subunit, chloroplastic/amyloplastic	AGP-S	True	473	0.06342494714587738	2	0
+R0370	P55238	Glucose-1-phosphate adenylyltransferase small subunit, chloroplastic/amyloplastic		False	513	0.05847953216374269	2	0
+R0371	P31922	Sucrose synthase 1	SS1	True	807	0.5315985130111525	37	0
+R0372	P31922	Sucrose synthase 1	SS1	False	807	0.04708798017348203	5	0
+R0372	P31923	Sucrose synthase 2	SS2	True	816	0.04656862745098039	5	0
+R0373	P31923	Sucrose synthase 2	SS2	True	816	0.061274509803921566	5	0
+R0374	P32112	Adenosylhomocysteinase	SAHH	True	485	0.46804123711340206	21	0
+R0375	P34742	Glucan endo-1,3-beta-glucosidase GI		True	310	0.3709677419354839	8	0
+R0376	P34824	Elongation factor 1-alpha		False	447	0.17002237136465326	6	0
+R0376	Q03033	Elongation factor 1-alpha	TEF1	True	447	0.17002237136465326	6	0
+R0376	Q40034	Elongation factor 1-alpha	BLT63	False	447	0.17002237136465326	6	0
+R0377	P34824	Elongation factor 1-alpha		True	447	0.15212527964205816	5	0
+R0377	Q40034	Elongation factor 1-alpha	BLT63	False	447	0.15212527964205816	5	0
+R0378	P34937	Triosephosphate isomerase, cytosolic		True	253	0.05928853754940711	1	0
+R0379	P34937	Triosephosphate isomerase, cytosolic		False	253	0.03162055335968379	1	0
+R0379	P46225	Triosephosphate isomerase, chloroplastic		True	298	0.026845637583892617	1	0
+R0379	P46226	Triosephosphate isomerase, cytosolic		False	253	0.03162055335968379	1	0
+R0380	P34937	Triosephosphate isomerase, cytosolic		True	253	0.30039525691699603	6	0
+R0380	P46226	Triosephosphate isomerase, cytosolic		False	253	0.30039525691699603	6	0
+R0381	P35266	Large ribosomal subunit protein uL22z		True	170	0.15294117647058825	2	0
+R0382	P35266	Large ribosomal subunit protein uL22z		False	170	0.052941176470588235	1	0
+R0382	P35267	Large ribosomal subunit protein uL22y		True	172	0.05232558139534884	1	0
+R0383	P35267	Large ribosomal subunit protein uL22y		True	172	0.1686046511627907	2	0
+R0384	P35792	Pathogenesis-related protein PRB1-2		True	164	0.06707317073170732	1	0
+R0384	P35793	Pathogenesis-related protein PRB1-3		False	164	0.06707317073170732	1	0
+R0384	Q05968	Pathogenesis-related protein 1		False	164	0.06707317073170732	1	0
+R0385	P36183	Endoplasmin homolog		True	809	0.3473423980222497	26	0
+R0386	P36886	Photosystem I reaction center subunit psaK, chloroplastic	PSAK	True	131	0.06870229007633588	1	0
+R0387	P38076	Cysteine synthase	CYS1	True	325	0.5507692307692308	12	0
+R0388	P40621	HMG1/2-like protein		True	161	0.2732919254658385	4	0
+R0389	P40880	Carbonic anhydrase, chloroplastic		True	324	0.10802469135802469	2	0
+R0390	P41378	Eukaryotic initiation factor 4A		True	414	0.4420289855072464	18	0
+R0391	P42210	Phytepsin		True	508	0.3720472440944882	13	0
+R0392	P43650	Putative ATP synthase protein YMF19	YMF19	True	156	0.09615384615384616	2	0
+R0393	P45851	Oxalate oxidase 2		True	224	0.07142857142857142	1	0
+R0394	P46225	Triosephosphate isomerase, chloroplastic		True	298	0.47315436241610737	10	0
+R0395	P46226	Triosephosphate isomerase, cytosolic		True	253	0.20948616600790515	3	0
+R0396	P46274	Mitochondrial outer membrane porin	VDAC1	True	275	0.49454545454545457	9	0
+R0397	P46285	Sedoheptulose-1,7-bisphosphatase, chloroplastic		True	393	0.2595419847328244	8	0
+R0398	P46524	Dehydrin COR410	COR410	True	262	0.22519083969465647	4	0
+R0399	P47815	Eukaryotic translation initiation factor 1A		True	144	0.08333333333333333	1	0
+R0400	P49232	Profilin-1	PRO1	True	131	0.1450381679389313	1	0
+R0400	P49233	Profilin-2	PRO2	False	131	0.1450381679389313	1	0
+R0400	P49234	Profilin-3	PRO3	False	131	0.1450381679389313	1	0
+R0401	P49232	Profilin-1	PRO1	True	131	0.09923664122137404	1	0
+R0401	P49233	Profilin-2	PRO2	False	131	0.09923664122137404	1	0
+R0401	P49234	Profilin-3	PRO3	False	131	0.09923664122137404	1	0
+R0401	P52184	Profilin-1	PRO1	False	131	0.09923664122137404	1	0
+R0402	P50299	S-adenosylmethionine synthase 1	SAM1	True	394	0.09390862944162437	3	0
+R0402	Q4LB22	S-adenosylmethionine synthase 3	SAM3	False	394	0.09390862944162437	3	0
+R0402	Q4LB23	S-adenosylmethionine synthase 2	SAM2	False	394	0.09390862944162437	3	0
+R0403	P50299	S-adenosylmethionine synthase 1	SAM1	True	394	0.07360406091370558	2	0
+R0403	Q4LB23	S-adenosylmethionine synthase 2	SAM2	False	394	0.07360406091370558	2	0
+R0404	P50888	Large ribosomal subunit protein eL24	RPL24	True	162	0.14814814814814814	2	0
+R0405	P52184	Profilin-1	PRO1	True	131	0.1450381679389313	1	1
+R0406	P52409	Glucan endo-1,3-beta-glucosidase	GLC1	True	461	0.04121475054229935	1	0
+R0407	P52589	Protein disulfide-isomerase	PDI	True	515	0.14563106796116504	8	0
+R0408	P52589	Protein disulfide-isomerase	PDI	True	515	0.23883495145631067	13	0
+R0408	P80284	Protein disulfide-isomerase	PDI	False	513	0.23976608187134502	13	0
+R0409	P52894	Alanine aminotransferase 2		True	482	0.3112033195020747	12	1
+R0410	P55238	Glucose-1-phosphate adenylyltransferase small subunit, chloroplastic/amyloplastic		True	513	0.02729044834307992	1	0
+R0411	P55307	Catalase isozyme 1	CAT1	False	492	0.028455284552845527	1	0
+R0411	P55308	Catalase isozyme 2	CAT2	False	494	0.02834008097165992	1	0
+R0411	P55310	Catalase		False	492	0.028455284552845527	1	0
+R0411	P55313	Catalase	CATA	True	492	0.028455284552845527	1	0
+R0412	P55307	Catalase isozyme 1	CAT1	False	492	0.16463414634146342	6	0
+R0412	P55313	Catalase	CATA	True	492	0.16463414634146342	6	0
+R0413	P55307	Catalase isozyme 1	CAT1	False	492	0.022357723577235773	1	0
+R0413	P55313	Catalase	CATA	True	492	0.022357723577235773	1	0
+R0413	Q43206	Catalase-1	CAT1	False	492	0.022357723577235773	1	0
+R0414	P55308	Catalase isozyme 2	CAT2	True	494	0.11336032388663968	3	0
+R0415	P55308	Catalase isozyme 2	CAT2	True	494	0.2165991902834008	10	0
+R0415	P55310	Catalase		False	492	0.21747967479674796	10	0
+R0416	P55748	Serine carboxypeptidase II-2 (Fragment)	CXP;2-2	True	436	0.19495412844036697	7	0
+R0417	P60162	Cytochrome b6	petB	True	215	0.21395348837209302	3	0
+R0418	P62785	Histone H4 variant TH011		True	103	0.5728155339805825	10	0
+R0418	P62786	Histone H4 variant TH091		False	103	0.5728155339805825	10	0
+R0419	P68428	Histone H3.2		True	136	0.3897058823529412	5	0
+R0420	P68538	ATP synthase protein MI25		True	192	0.2708333333333333	5	0
+R0421	P69443	ATP synthase epsilon chain, chloroplastic	atpE	True	137	0.08029197080291971	1	0
+R0422	P80284	Protein disulfide-isomerase	PDI	True	513	0.025341130604288498	1	0
+R0423	P80602	2-Cys peroxiredoxin BAS1, chloroplastic (Fragment)	TSA	True	210	0.5619047619047619	11	0
+R0423	Q96468	2-Cys peroxiredoxin BAS1, chloroplastic (Fragment)	BAS1	False	210	0.5619047619047619	11	0
+R0424	P83970	Plasma membrane ATPase	ha1	True	951	0.33648790746582546	27	0
+R0425	P93176	Tubulin beta chain	TUBB	False	447	0.27069351230425054	12	0
+R0425	Q9ZRA8	Tubulin beta-5 chain	TUBB5	True	447	0.27069351230425054	12	0
+R0425	Q9ZRA9	Tubulin beta-4 chain	TUBB4	False	445	0.27191011235955054	12	0
+R0425	Q9ZRB0	Tubulin beta-3 chain	TUBB3	False	445	0.27191011235955054	12	0
+R0425	Q9ZRB1	Tubulin beta-2 chain	TUBB2	False	447	0.27069351230425054	12	0
+R0425	Q9ZRB2	Tubulin beta-1 chain	TUBB1	False	445	0.27191011235955054	12	0
+R0426	P93176	Tubulin beta chain	TUBB	False	447	0.024608501118568233	2	0
+R0426	Q9ZRA8	Tubulin beta-5 chain	TUBB5	True	447	0.024608501118568233	2	0
+R0426	Q9ZRA9	Tubulin beta-4 chain	TUBB4	False	445	0.024719101123595506	2	0
+R0426	Q9ZRB0	Tubulin beta-3 chain	TUBB3	False	445	0.024719101123595506	2	0
+R0426	Q9ZRB2	Tubulin beta-1 chain	TUBB1	False	445	0.024719101123595506	2	0
+R0427	P93176	Tubulin beta chain	TUBB	False	447	0.03355704697986577	1	0
+R0427	Q9ZRA8	Tubulin beta-5 chain	TUBB5	True	447	0.03355704697986577	1	0
+R0427	Q9ZRA9	Tubulin beta-4 chain	TUBB4	False	445	0.033707865168539325	1	0
+R0427	Q9ZRB1	Tubulin beta-2 chain	TUBB2	False	447	0.03355704697986577	1	0
+R0427	Q9ZRB2	Tubulin beta-1 chain	TUBB1	False	445	0.033707865168539325	1	0
+R0428	P93176	Tubulin beta chain	TUBB	False	447	0.020134228187919462	1	0
+R0428	Q9ZRA8	Tubulin beta-5 chain	TUBB5	True	447	0.020134228187919462	1	0
+R0428	Q9ZRB0	Tubulin beta-3 chain	TUBB3	False	445	0.020224719101123594	1	0
+R0428	Q9ZRB1	Tubulin beta-2 chain	TUBB2	False	447	0.020134228187919462	1	0
+R0428	Q9ZRB2	Tubulin beta-1 chain	TUBB1	False	445	0.020224719101123594	1	0
+R0429	P93176	Tubulin beta chain	TUBB	False	447	0.203579418344519	5	0
+R0429	Q9ZRA8	Tubulin beta-5 chain	TUBB5	True	447	0.203579418344519	5	0
+R0429	Q9ZRB1	Tubulin beta-2 chain	TUBB2	False	447	0.203579418344519	5	0
+R0429	Q9ZRB2	Tubulin beta-1 chain	TUBB1	False	445	0.20449438202247192	5	0
+R0430	P93176	Tubulin beta chain	TUBB	False	447	0.042505592841163314	2	0
+R0430	Q9ZRA9	Tubulin beta-4 chain	TUBB4	False	445	0.04269662921348315	2	0
+R0430	Q9ZRB0	Tubulin beta-3 chain	TUBB3	False	445	0.04269662921348315	2	0
+R0430	Q9ZRB1	Tubulin beta-2 chain	TUBB2	True	447	0.042505592841163314	2	0
+R0431	P93176	Tubulin beta chain	TUBB	False	447	0.03355704697986577	1	0
+R0431	Q9ZRA9	Tubulin beta-4 chain	TUBB4	False	445	0.033707865168539325	1	0
+R0431	Q9ZRB1	Tubulin beta-2 chain	TUBB2	True	447	0.03355704697986577	1	0
+R0432	P93176	Tubulin beta chain	TUBB	False	447	0.024608501118568233	1	0
+R0432	Q9ZRB1	Tubulin beta-2 chain	TUBB2	True	447	0.024608501118568233	1	0
+R0433	P93594	Beta-amylase Tri a 17	BMY1	True	503	0.06759443339960239	2	0
+R0434	P93596	Obtusifoliol 14-alpha demethylase (Fragment)	CYP51	True	453	0.09271523178807947	4	0
+R0435	P93693	Serpin-Z1B		True	399	0.07268170426065163	1	0
+R0436	P93693	Serpin-Z1B		True	399	0.03258145363408521	1	0
+R0436	Q41593	Serpin-Z1A	WZCI	False	398	0.032663316582914576	1	0
+R0437	P93693	Serpin-Z1B		True	399	0.05012531328320802	2	0
+R0437	Q41593	Serpin-Z1A	WZCI	False	398	0.05025125628140704	2	0
+R0437	Q9ST58	Serpin-Z1C		False	398	0.05025125628140704	2	0
+R0438	Q00327	Photosystem I reaction center subunit V, chloroplastic	PSAG	True	143	0.11888111888111888	2	0
+R0439	Q00434	Oxygen-evolving enhancer protein 2, chloroplastic	PSBP	True	258	0.5193798449612403	11	0
+R0440	Q01148	NADH-ubiquinone oxidoreductase chain 1	ND1	True	325	0.08	2	0
+R0441	Q01548	Peroxidase 2 (Fragment)		True	170	0.5	9	0
+R0442	Q02066	Abscisic acid-inducible protein kinase (Fragment)		True	332	0.04819277108433735	1	0
+R0443	Q02438	Glucan endo-1,3-beta-glucosidase GV		True	316	0.2848101265822785	8	0
+R0444	Q03033	Elongation factor 1-alpha	TEF1	True	447	0.25279642058165547	8	0
+R0445	Q03033	Elongation factor 1-alpha	TEF1	True	447	0.16554809843400448	5	0
+R0445	Q40034	Elongation factor 1-alpha	BLT63	False	447	0.16554809843400448	5	0
+R0446	Q03387	Eukaryotic translation initiation factor isoform 4G-1		True	788	0.03299492385786802	2	0
+R0447	Q03387	Eukaryotic translation initiation factor isoform 4G-1		True	788	0.06091370558375635	5	0
+R0447	Q41583	Eukaryotic translation initiation factor isoform 4G-2		False	787	0.060991105463786534	5	0
+R0448	Q05855	Peroxidase		True	312	0.391025641025641	11	0
+R0449	Q06378	Glutamine synthetase		True	356	0.19382022471910113	7	0
+R0450	Q06572	Pyrophosphate-energized vacuolar membrane proton pump		True	762	0.16535433070866143	12	0
+R0451	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	GLU1C	True	570	0.015789473684210527	1	1
+R0452	Q1XH04	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1c, chloroplastic	GLU1C	True	570	0.03859649122807018	2	0
+R0452	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	GLU1A	False	569	0.03866432337434095	2	0
+R0453	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	GLU1B	True	569	0.07908611599297012	3	0
+R0454	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	GLU1B	True	569	0.06854130052724078	2	0
+R0454	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	GLU1A	False	569	0.06854130052724078	2	0
+R0455	Q1XH05	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1b, chloroplastic	GLU1B	True	569	0.026362038664323375	1	0
+R0455	Q9FYS3	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase, chloroplastic		False	568	0.02640845070422535	1	0
+R0456	Q1XIR9	4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl glucoside beta-D-glucosidase 1a, chloroplastic	GLU1A	True	569	0.03163444639718805	2	0
+R0457	Q2QKB4	Splicing factor U2af large subunit B	U2AF65B	True	543	0.01841620626151013	1	0
+R0458	Q38J50	Tricetin 3',4',5'-O-trimethyltransferase	OMT2	True	356	0.21348314606741572	3	0
+R0459	Q38J50	Tricetin 3',4',5'-O-trimethyltransferase	OMT2	False	356	0.3061797752808989	9	0
+R0459	Q84N28	Flavone O-methyltransferase 1	OMT1	True	360	0.30277777777777776	9	0
+R0460	Q40002	V-type proton ATPase catalytic subunit A (Fragment)		True	580	0.6172413793103448	28	0
+R0461	Q40024	Betaine aldehyde dehydrogenase		True	505	0.0891089108910891	4	0
+R0462	Q40073	Ribulose bisphosphate carboxylase/oxygenase activase A, chloroplastic	RCAA	True	464	0.33620689655172414	13	0
+R0463	Q40073	Ribulose bisphosphate carboxylase/oxygenase activase A, chloroplastic	RCAA	True	464	0.1206896551724138	5	0
+R0463	Q42450	Ribulose bisphosphate carboxylase/oxygenase activase B, chloroplastic	RCAB	False	425	0.13176470588235295	5	0
+R0464	Q40078	V-type proton ATPase subunit B 1		True	488	0.09221311475409837	2	0
+R0465	Q40078	V-type proton ATPase subunit B 1		True	488	0.6127049180327869	22	0
+R0465	Q40079	V-type proton ATPase subunit B 2		False	483	0.6190476190476191	22	0
+R0466	Q40082	Xylose isomerase	XYLA	True	479	0.2985386221294363	11	0
+R0467	Q41629	ADP/ATP translocase 1, mitochondrial	ANT-G1	True	331	0.11782477341389729	3	0
+R0468	Q41629	ADP/ATP translocase 1, mitochondrial	ANT-G1	True	331	0.4078549848942598	14	0
+R0468	Q41630	ADP/ATP translocase 2	ANT-G2	False	331	0.4078549848942598	14	0
+R0469	Q42450	Ribulose bisphosphate carboxylase/oxygenase activase B, chloroplastic	RCAB	True	425	0.1411764705882353	5	0
+R0470	Q42831	Anaerobic nitrite reductase GLB1	HB	True	162	0.5246913580246914	7	0
+R0471	Q42836	Delta-aminolevulinic acid dehydratase, chloroplastic	HEMB	True	428	0.1261682242990654	3	0
+R0472	Q42840	Oxygen-dependent coproporphyrinogen-III oxidase, chloroplastic	CPX	True	391	0.03324808184143223	1	0
+R0473	Q43199	Adenine phosphoribosyltransferase 1	APT1	True	181	0.32044198895027626	4	0
+R0474	Q43206	Catalase-1	CAT1	True	492	0.18699186991869918	7	0
+R0475	Q43207	70 kDa peptidyl-prolyl isomerase	FKBP70	True	559	0.13416815742397137	6	0
+R0476	Q43210	Phenylalanine ammonia-lyase	PAL	True	700	0.06142857142857143	3	0
+R0477	Q43470	14-3-3-like protein B		True	262	0.25190839694656486	6	1
+R0478	Q43472	Glycine-rich RNA-binding protein blt801	blt801	True	161	0.19875776397515527	3	0
+R0479	Q43473	Tubulin alpha-1 chain	TUBA1	True	450	0.17777777777777778	5	0
+R0480	Q43473	Tubulin alpha-1 chain	TUBA1	False	450	0.24444444444444444	11	0
+R0480	Q96460	Tubulin alpha-2 chain	TUBA2	False	451	0.24390243902439024	11	0
+R0480	Q9ZRB7	Tubulin alpha chain	TUBA	True	451	0.24390243902439024	11	0
+R0480	Q9ZRR5	Tubulin alpha-3 chain	TUBA3	False	451	0.24390243902439024	11	0
+R0481	Q43473	Tubulin alpha-1 chain	TUBA1	False	450	0.11333333333333333	2	0
+R0481	Q9ZRR5	Tubulin alpha-3 chain	TUBA3	True	451	0.1130820399113082	2	0
+R0482	Q43772	UTP--glucose-1-phosphate uridylyltransferase		True	473	0.5835095137420718	25	0
+R0483	Q43831	RuBisCO large subunit-binding protein subunit beta, chloroplastic (Fragment)	CPN60	True	499	0.36472945891783565	15	0
+R0484	Q4LB22	S-adenosylmethionine synthase 3	SAM3	True	394	0.19289340101522842	4	3
+R0485	Q5I7K9	Large ribosomal subunit protein eL30		True	112	0.10714285714285714	1	0
+R0486	Q687E1	Nucleotide pyrophosphatase/phosphodiesterase (Fragment)	npp	True	368	0.03260869565217391	1	0
+R0487	Q84N28	Flavone O-methyltransferase 1	OMT1	True	360	0.28888888888888886	7	0
+R0488	Q84XW5	Daphnetin O-methyltransferase 1	OMT1	True	355	0.09295774647887324	4	0
+R0489	Q8L5C6	Xylanase inhibitor protein 1	XIPI	True	304	0.618421052631579	18	7
+R0490	Q8LRM8	Translationally-controlled tumor protein homolog	TCTP	True	168	0.06547619047619048	2	0
+R0491	Q8LRM8	Translationally-controlled tumor protein homolog	TCTP	True	168	0.2916666666666667	4	0
+R0491	Q9M5G3	Translationally-controlled tumor protein homolog	TCTP	False	168	0.2916666666666667	4	0
+R0492	Q8VYX1	Phosphoethanolamine N-methyltransferase 1	PEAMT1	True	498	0.1566265060240964	6	0
+R0493	Q949H0	Small ribosomal subunit protein eS7	RPS7	True	191	0.3717277486910995	5	0
+R0494	Q949H0	Small ribosomal subunit protein eS7	RPS7	False	191	0.05235602094240838	2	0
+R0494	Q9XET4	Small ribosomal subunit protein eS7	RPS7	True	192	0.052083333333333336	2	0
+R0495	Q96460	Tubulin alpha-2 chain	TUBA2	False	451	0.21951219512195122	3	0
+R0495	Q9ZRB7	Tubulin alpha chain	TUBA	True	451	0.21951219512195122	3	0
+R0496	Q96460	Tubulin alpha-2 chain	TUBA2	False	451	0.2749445676274945	7	0
+R0496	Q9ZRB7	Tubulin alpha chain	TUBA	True	451	0.2749445676274945	7	0
+R0496	Q9ZRR5	Tubulin alpha-3 chain	TUBA3	False	451	0.2749445676274945	7	0
+R0497	Q96564	Small ribosomal subunit protein eS27	RPS27	True	86	0.2441860465116279	2	0
+R0498	Q9FRV0	Basic endochitinase C	rscc	True	266	0.08270676691729323	1	0
+R0499	Q9LKJ3	Alpha-glucan phosphorylase, H isozyme		True	832	0.018028846153846152	1	0
+R0500	Q9MBC2	Methionine S-methyltransferase	MMT1	True	1088	0.0818014705882353	7	0
+R0501	Q9SCB9	V-type proton ATPase subunit C	VATC	True	354	0.5112994350282486	12	0
+R0502	Q9SDM1	Chlorophyll a-b binding protein 1B-21, chloroplastic	LHC	True	245	0.21224489795918366	3	0
+R0503	Q9XET4	Small ribosomal subunit protein eS7	RPS7	True	192	0.08854166666666667	2	0
+R0504	Q9XHS0	Small ribosomal subunit protein eS12	RPS12	True	143	0.1888111888111888	2	0
+R0505	Q9XPT0	ATP synthase subunit a, chloroplastic	atpI	True	247	0.10526315789473684	1	1
+R0506	Q9ZRA8	Tubulin beta-5 chain	TUBB5	True	447	0.053691275167785234	2	1
+R0507	Q9ZRA8	Tubulin beta-5 chain	TUBB5	True	447	0.10738255033557047	3	0
+R0507	Q9ZRB2	Tubulin beta-1 chain	TUBB1	False	445	0.10786516853932585	3	0
+R0508	Q9ZRA9	Tubulin beta-4 chain	TUBB4	True	445	0.15280898876404495	4	0
+R0509	Q9ZRA9	Tubulin beta-4 chain	TUBB4	True	445	0.07865168539325842	3	0
+R0509	Q9ZRB0	Tubulin beta-3 chain	TUBB3	False	445	0.07865168539325842	3	0
+R0510	Q9ZRB0	Tubulin beta-3 chain	TUBB3	True	445	0.21797752808988763	5	0
