@@ -19,6 +19,12 @@ def restore(z, member, base):
         try:
             with z.open(member) as src: shutil.copyfileobj(src, f, 2**20)
             f.close()
+            # The released report points at the pre-publication location of the atlas.
+            # Map that link only. Never alter scientific tables or spectra.
+            if member.filename == 'resultados/interpretacao.md':
+                tmp.write_bytes(tmp.read_bytes().replace(
+                    b'../outputs/01a26c48-7951-7003-9fb3-df7e65ade99c/CD104.html',
+                    b'../docs/index.html'))
             if path.exists():
                 if digest(tmp)!=digest(path): raise ValueError('Existing file differs: '+str(path))
             else: tmp.replace(path)
@@ -62,6 +68,9 @@ def main():
     if args.rebuild_zip:
         dst=target/'originais/MSRaizCD104extraído.zip'
         dst.parent.mkdir(exist_ok=True)
+        if dst.exists():
+            print('Preserving existing ZIP. Use scripts/validar.py to verify its contents.')
+            return
         with (ROOT/'metadata/runs.tsv').open() as f,zipfile.ZipFile(dst,'x',allowZip64=True) as z:
             for row in csv.DictReader(f,delimiter='\t'):
                 rel=row['raw_path']
